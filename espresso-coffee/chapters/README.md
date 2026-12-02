@@ -13,3 +13,5 @@ The audit checks the printed page index and total. Complete numbered sets have e
 - [Chapter 6 — Storage and Packaging](06_Storage_and_Packaging/README.md)
 
 Recovered ZIP packages were CRC-tested and every archived PNG was decoded. Page numbering was read using OCR, with composite and ambiguous variants visually checked. This recovery does not constitute a new scientific review of every claim. Source book photographs and presenter video packages are outside this public image archive.
+
+Navigation follows Chapter → Section. Detailed topics such as §§3.11.1–3.11.11 are collected on the §3.11 page, with their original titles and complete image series.

@@ -1,14 +1,12 @@
 # Espresso Coffee
 
-Illustrated notes from *Espresso Coffee: The Science of Quality*, organized by the archived chapter and subsection numbers.
+Illustrated notes from *Espresso Coffee: The Science of Quality*. Each section brings its topics and image series together on one page.
 
-[Browse the full chapter archive](chapters/README.md) · [Image series and page-count audit](chapters/00_Index_and_Registers/Page_Completeness_Audit.md)
+[Browse the chapter archive](chapters/README.md) · [Image series and page-count audit](chapters/00_Index_and_Registers/Page_Completeness_Audit.md)
 
 ### [Chapter 2 — The plant](chapters/02_The_Plant/README.md)
 
-- **2.3 — Agronomy**
-  - [2.3.5 — Agronomy across origins](chapters/02_The_Plant/2.3_Agronomy/2.3.5_Agronomy_Across_Origins/README.md)
-  - [2.3.6 — Green bean quality](chapters/02_The_Plant/Unassigned_20261105/README.md)
+- [2.3 — Agronomy](chapters/02_The_Plant/2.3_Agronomy/README.md)
 - [2.4 — Biochemical ecology](chapters/02_The_Plant/2.4_Biochemical_Ecology/README.md)
 - [2.5 — Molecular genetics of coffee](chapters/02_The_Plant/2.5_Molecular_Genetics/README.md)
 
@@ -20,26 +18,11 @@ Illustrated notes from *Espresso Coffee: The Science of Quality*, organized by t
 - [3.4 — Drying](chapters/03_The_Raw_Bean/3.4_Drying/README.md)
 - [3.5 — Final processing](chapters/03_The_Raw_Bean/3.5_Final_Processing/README.md)
 - [3.6 — Storage and transport of green coffee](chapters/03_The_Raw_Bean/3.6_Storage_and_Transport/README.md)
-- **3.7 — Defects**
-  - [3.7.1 — Characterization of defects](chapters/03_The_Raw_Bean/3.7_Defects/3.7.1_Characterization/README.md)
-  - [3.7.2 — Individual defects](chapters/03_The_Raw_Bean/3.7_Defects/3.7.2_Individual_Defects/README.md)
+- [3.7 — Defects](chapters/03_The_Raw_Bean/3.7_Defects/README.md)
 - [3.8 — Green coffee quality](chapters/03_The_Raw_Bean/3.8_Quality/README.md)
 - [3.9 — Blending](chapters/03_The_Raw_Bean/3.9/README.md)
 - [3.10 — Decaffeination](chapters/03_The_Raw_Bean/3.10/README.md)
-- **3.11 — Chemical composition**
-  - [3.11.1 — Water Content](chapters/03_The_Raw_Bean/3.11_Chemical_Composition/3.11.1_Water_Content/README.md)
-  - [3.11.2 — Ash and Minerals](chapters/03_The_Raw_Bean/3.11_Chemical_Composition/3.11.2_Ash_and_Minerals/README.md)
-  - [3.11.3 — Carbohydrates](chapters/03_The_Raw_Bean/3.11_Chemical_Composition/3.11.3_Carbohydrates/README.md)
-  - [3.11.4 — Glycosides](chapters/03_The_Raw_Bean/3.11_Chemical_Composition/3.11.4_Glycosides/README.md)
-  - [3.11.5 — Carboxylic Acids](chapters/03_The_Raw_Bean/3.11_Chemical_Composition/3.11.5_Carboxylic_Acids/README.md)
-  - [3.11.6 — Chlorogenic Acids](chapters/03_The_Raw_Bean/3.11_Chemical_Composition/3.11.6_Chlorogenic_Acids/README.md)
-  - [3.11.7 — Amino acids, peptides and proteins](chapters/03_The_Raw_Bean/3.11_Chemical_Composition/3.11.7_Amino_Acids_Peptides_and_Proteins/README.md)
-  - [3.11.8 — Alkaloids](chapters/03_The_Raw_Bean/3.11_Chemical_Composition/3.11.8_Alkaloids/README.md)
-    - [3.11.8.1 — Trigonelline](chapters/03_The_Raw_Bean/3.11_Chemical_Composition/3.11.8_Alkaloids/3.11.8.1_Trigonelline/README.md)
-    - [3.11.8.2 — Caffeine and trace purine alkaloids](chapters/03_The_Raw_Bean/3.11_Chemical_Composition/3.11.8_Alkaloids/3.11.8.2_Caffeine/README.md)
-  - [3.11.9 — Lipids](chapters/03_The_Raw_Bean/3.11_Chemical_Composition/3.11.9/README.md)
-  - [3.11.10 — Volatile compounds](chapters/03_The_Raw_Bean/3.11_Chemical_Composition/3.11.10/README.md)
-  - [3.11.11 — Contaminants](chapters/03_The_Raw_Bean/3.11_Chemical_Composition/3.11.11/README.md)
+- [3.11 — Chemical composition](chapters/03_The_Raw_Bean/3.11_Chemical_Composition/README.md)
 
 ### [Chapter 4 — Roasting](chapters/04_Roasting/README.md)
 

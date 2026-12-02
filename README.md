@@ -20,15 +20,13 @@ Visual stories about the rituals, places, and people around a cup of coffee. Eac
 
 ## Espresso Coffee
 
-Illustrated notes from *Espresso Coffee: The Science of Quality*, organized by the archived chapter and subsection numbers.
+Illustrated notes from *Espresso Coffee: The Science of Quality*. Each section brings its topics and image series together on one page.
 
-[Browse the full chapter archive](espresso-coffee/chapters/README.md) · [Image series and page-count audit](espresso-coffee/chapters/00_Index_and_Registers/Page_Completeness_Audit.md)
+[Browse the chapter archive](espresso-coffee/chapters/README.md) · [Image series and page-count audit](espresso-coffee/chapters/00_Index_and_Registers/Page_Completeness_Audit.md)
 
 ### [Chapter 2 — The plant](espresso-coffee/chapters/02_The_Plant/README.md)
 
-- **2.3 — Agronomy**
-  - [2.3.5 — Agronomy across origins](espresso-coffee/chapters/02_The_Plant/2.3_Agronomy/2.3.5_Agronomy_Across_Origins/README.md)
-  - [2.3.6 — Green bean quality](espresso-coffee/chapters/02_The_Plant/Unassigned_20261105/README.md)
+- [2.3 — Agronomy](espresso-coffee/chapters/02_The_Plant/2.3_Agronomy/README.md)
 - [2.4 — Biochemical ecology](espresso-coffee/chapters/02_The_Plant/2.4_Biochemical_Ecology/README.md)
 - [2.5 — Molecular genetics of coffee](espresso-coffee/chapters/02_The_Plant/2.5_Molecular_Genetics/README.md)
 
@@ -40,26 +38,11 @@ Illustrated notes from *Espresso Coffee: The Science of Quality*, organized by t
 - [3.4 — Drying](espresso-coffee/chapters/03_The_Raw_Bean/3.4_Drying/README.md)
 - [3.5 — Final processing](espresso-coffee/chapters/03_The_Raw_Bean/3.5_Final_Processing/README.md)
 - [3.6 — Storage and transport of green coffee](espresso-coffee/chapters/03_The_Raw_Bean/3.6_Storage_and_Transport/README.md)
-- **3.7 — Defects**
-  - [3.7.1 — Characterization of defects](espresso-coffee/chapters/03_The_Raw_Bean/3.7_Defects/3.7.1_Characterization/README.md)
-  - [3.7.2 — Individual defects](espresso-coffee/chapters/03_The_Raw_Bean/3.7_Defects/3.7.2_Individual_Defects/README.md)
+- [3.7 — Defects](espresso-coffee/chapters/03_The_Raw_Bean/3.7_Defects/README.md)
 - [3.8 — Green coffee quality](espresso-coffee/chapters/03_The_Raw_Bean/3.8_Quality/README.md)
 - [3.9 — Blending](espresso-coffee/chapters/03_The_Raw_Bean/3.9/README.md)
 - [3.10 — Decaffeination](espresso-coffee/chapters/03_The_Raw_Bean/3.10/README.md)
-- **3.11 — Chemical composition**
-  - [3.11.1 — Water Content](espresso-coffee/chapters/03_The_Raw_Bean/3.11_Chemical_Composition/3.11.1_Water_Content/README.md)
-  - [3.11.2 — Ash and Minerals](espresso-coffee/chapters/03_The_Raw_Bean/3.11_Chemical_Composition/3.11.2_Ash_and_Minerals/README.md)
-  - [3.11.3 — Carbohydrates](espresso-coffee/chapters/03_The_Raw_Bean/3.11_Chemical_Composition/3.11.3_Carbohydrates/README.md)
-  - [3.11.4 — Glycosides](espresso-coffee/chapters/03_The_Raw_Bean/3.11_Chemical_Composition/3.11.4_Glycosides/README.md)
-  - [3.11.5 — Carboxylic Acids](espresso-coffee/chapters/03_The_Raw_Bean/3.11_Chemical_Composition/3.11.5_Carboxylic_Acids/README.md)
-  - [3.11.6 — Chlorogenic Acids](espresso-coffee/chapters/03_The_Raw_Bean/3.11_Chemical_Composition/3.11.6_Chlorogenic_Acids/README.md)
-  - [3.11.7 — Amino acids, peptides and proteins](espresso-coffee/chapters/03_The_Raw_Bean/3.11_Chemical_Composition/3.11.7_Amino_Acids_Peptides_and_Proteins/README.md)
-  - [3.11.8 — Alkaloids](espresso-coffee/chapters/03_The_Raw_Bean/3.11_Chemical_Composition/3.11.8_Alkaloids/README.md)
-    - [3.11.8.1 — Trigonelline](espresso-coffee/chapters/03_The_Raw_Bean/3.11_Chemical_Composition/3.11.8_Alkaloids/3.11.8.1_Trigonelline/README.md)
-    - [3.11.8.2 — Caffeine and trace purine alkaloids](espresso-coffee/chapters/03_The_Raw_Bean/3.11_Chemical_Composition/3.11.8_Alkaloids/3.11.8.2_Caffeine/README.md)
-  - [3.11.9 — Lipids](espresso-coffee/chapters/03_The_Raw_Bean/3.11_Chemical_Composition/3.11.9/README.md)
-  - [3.11.10 — Volatile compounds](espresso-coffee/chapters/03_The_Raw_Bean/3.11_Chemical_Composition/3.11.10/README.md)
-  - [3.11.11 — Contaminants](espresso-coffee/chapters/03_The_Raw_Bean/3.11_Chemical_Composition/3.11.11/README.md)
+- [3.11 — Chemical composition](espresso-coffee/chapters/03_The_Raw_Bean/3.11_Chemical_Composition/README.md)
 
 ### [Chapter 4 — Roasting](espresso-coffee/chapters/04_Roasting/README.md)
 
