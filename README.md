@@ -1,10 +1,28 @@
 # Coffee Editorial Portfolio
 
-Two series on how coffee is made, experienced, and understood. Each piece starts with a specific question, draws on published sources, and uses writing and visual design to make the answer easier to follow.
+Two series by Wilson Weng on how coffee is made, experienced, and understood. The work combines research, editorial writing, and visual storytelling.
 
-| Series | First piece | Medium |
-| --- | --- | --- |
-| **Coffee Scenery** | [After the last sip](coffee-scenery/turkiye/README.md) follows the turn of a Turkish coffee cup and the conversation it starts. | Six-panel carousel with a design case study |
-| **Espresso Coffee** | [A little cup, a big aroma](espresso-coffee/aroma/README.md) explains how a trace compound can shape the aroma of roasted coffee. | Science explainer with a worked example |
+## Coffee Scenery
 
-The two projects document my approach to research, editorial direction, visual storytelling, and AI-assisted production. Each case study shows how source material informed the finished work.
+Visual stories about the rituals, places, and people around a cup of coffee. Each piece includes the finished carousel, captions, and source notes.
+
+| Place | Story |
+| --- | --- |
+| Türkiye | [After the last sip](coffee-scenery/turkiye/README.md) |
+| United Arab Emirates | [A small cup. A large welcome.](coffee-scenery/uae/a-small-cup-a-large-welcome/README.md) |
+| United Arab Emirates | [The language of hospitality](coffee-scenery/uae/the-language-of-hospitality/README.md) |
+| India | [First, wait. Then, pour.](coffee-scenery/india/README.md) |
+| Japan | [A regional breakfast custom](coffee-scenery/japan/README.md) |
+| Vietnam | [Inside Vietnamese iced milk coffee](coffee-scenery/vietnam/README.md) |
+| Italy | [An espresso for someone you’ll never meet](coffee-scenery/italy-naples/README.md) |
+| Ethiopia | [Coffee makes time to talk](coffee-scenery/ethiopia/README.md) |
+| Costa Rica | [Through the cloth](coffee-scenery/costa-rica/README.md) |
+
+## Espresso Coffee
+
+Research-based explainers on what changes between the roaster and the cup.
+
+- [A little cup, a big aroma](espresso-coffee/aroma/README.md)
+- [What roasting changes in coffee aroma](espresso-coffee/roasting-and-aroma/README.md)
+- [How grinding shapes an espresso shot](espresso-coffee/grinding/README.md)
+- [What changes after coffee leaves the roaster](espresso-coffee/degassing-and-storage/README.md)
