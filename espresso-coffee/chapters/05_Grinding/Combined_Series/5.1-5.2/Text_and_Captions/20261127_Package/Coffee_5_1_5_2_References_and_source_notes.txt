@@ -1,0 +1,101 @@
+GRINDING: SURFACE, FRACTURE & FLOW
+References and source notes for the 18-image series
+Prepared 27 November 2026
+
+SCOPE AND FORMAT
+
+This installment covers the Chapter 5 introduction, Section 5.1 (Theory of Fracture Mechanics), and Section 5.2 (Coffee Grinders), including 5.2.1 Impact Grinding, 5.2.2 Gap Grinding and 5.2.3 Homogenization Step. The source is the seven supplied photographs of pages 215–221. The installment ends before Section 5.3, which begins later on page 221.
+
+The 18 PNGs are square, 1254 × 1254 pixels, and numbered in reading order. Chapter 5 uses an ivory drafting-paper appearance, charcoal typography, olive and copper accents, and mechanical schematics. It retains the previous series’ serif headings, boxed explanations and source footers. The generated coffee still life is decorative. All text, equations and mechanical diagrams are typeset or drawn separately for accuracy.
+
+MAIN BOOK SOURCE
+
+Petracco, M. (2005). “Grinding.” Chapter 5 introduction and Sections 5.1–5.2.3, pp. 215–221. In Illy, A. and Viani, R. (eds.), Espresso Coffee: The Science of Quality, second edition. Elsevier Academic Press.
+
+Page guide:
+215 — Grinding as comminution; increased water–coffee interface; the extraction/flow argument.
+216 — Compression, shear, elastic response, flaws and fracture.
+217 — The bean’s macrostructure and cellular structure; Figure 5.1 SEM; cellular-network modelling.
+218 — Figure 5.2 simulation; pre-breaking and finishing; introduction to coffee grinders.
+219 — Impact grinding, gap grinding and roller cutters; Figure 5.3 cutter geometries.
+220 — Conical and flat cutters; integrated tooth features and industrial stages; historical capacities.
+221, first paragraph — Section 5.2.3: homogenization and onward transport.
+
+CARD-BY-CARD SOURCE MAP
+
+01. Grinding: Surface, Fracture & Flow — Book introduction through Section 5.2.3.
+02. More Surface from the Same Material — Introduction, p. 215; original cube calculation.
+03. The Particles Shape the Brewing Bed — Introduction, p. 215; contextual interpretation of the espresso argument.
+04. Two Ways to Load a Bean — Section 5.1, p. 216; original force diagrams.
+05. Deformation Before Fracture — Section 5.1, p. 216, with the equation correction documented below.
+06. Where Cracks Begin — Section 5.1, pp. 216–218; Figures 5.1–5.2 interpreted as microscopy and model evidence, respectively.
+07. First Break. Then Finish. — Section 5.1, p. 218, and Section 5.2.2, p. 220.
+08. Bean Temperature Changes the Grind — Uman et al. (2016); explicitly marked research addition.
+09. Repeated Impacts — Sections 5.2 and 5.2.1, pp. 218–219.
+10. A Path Between Cutting Tools — Section 5.2.2, p. 219.
+11. Rollers: Draw Coffee into the Gap — Section 5.2.2, pp. 219–220; Figure 5.3.
+12. Conical Burrs: A Cone Inside a Ring — Section 5.2.2, pp. 219–220; Figure 5.3.
+13. Flat Burrs: From Centre to Edge — Section 5.2.2, pp. 219–220; Figure 5.3.
+14. One Burr Set or Several Stages? — Section 5.2.2, p. 220.
+15. After Grinding: Blend & Transfer — Section 5.2.3, first paragraph of p. 221.
+16. Finer Can Reach a Turning Point — Cameron et al. (2020); explicitly marked research addition.
+17. Think About the Grinding System — Synthesis of the supplied chapter material and the labelled research context.
+18. Sources & Reading Guide — Bibliographic guide.
+
+EDITORIAL CORRECTIONS AND QUALIFICATIONS
+
+Hooke’s law on page 216
+The supplied page prints ε = σE. Card 5 instead uses the standard uniaxial linear elastic relation σ = Eε, equivalently ε = σ/E. Stress and Young’s modulus both have pressure units; strain is dimensionless. The printed product σE would not have the units of strain. Elastic response and fracture are treated separately: Hooke’s law is not itself a failure criterion.
+
+Verification source:
+Roylance, David (2000). Introduction to Elasticity. MIT teaching notes, dated 21 January 2000; distributed through MIT OpenCourseWare, 3.11 Mechanics of Materials. See the stiffness discussion and equations 4–6.
+https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/e8b60e8a1efb6e7275372cc77f23ae9b_MIT3_11F99_elas_1.pdf
+
+The extraction/flow argument
+The introduction argues for a mixture of fine and coarse particles in espresso. The cards retain the underlying surface/flow tradeoff without presenting a particular plurimodal distribution as a universal requirement. Water pathways are the connected spaces between particles; coarse particles are not drawn as hollow pipes.
+
+Bean structure and fracture
+The book’s microscopic descriptions are summarized as transformation of a porous cellular material. The series does not interpret a change in microscopic appearance as destruction of all sugars, proteins and lipids. Compression and shear are two useful loading modes, not an exhaustive list of stresses or a universal prediction of how many fragments form.
+
+The intermediate 1 mm example
+Page 218 describes fragments of approximately one millimetre after pre-breaking. The cards identify this as the chapter’s intermediate example. It is not a final espresso target, an exact burr gap, or a universal dividing line between two machines. One burr set can combine pre-breaking and finishing features.
+
+Dry processing and impact grinding
+The cards focus on the chapter’s two common dry-grinding principles. They do not extend the book’s wet-processing discussion into a general prohibition on ball mills. The blade illustration represents the described batch design, where particles remain available for further impacts. Running time is relevant, but it is not the only influence on the result.
+
+Gap grinding and cutter geometry
+Relative motion permits one cutting surface to remain stationary. Local openings between teeth change as the surfaces move; this does not imply the machine progressively closes its overall burr spacing during operation. The diagrams show representative arrangements, not every possible feeding, drive or orientation choice. Flat and conical are geometric descriptions, not universal flavour rankings.
+
+Historical industrial outputs
+Page 220 reports a pre-breaking roller pair followed by one or two finishing pairs, giving two or three pairs in total, with outputs from 100 kg/h to several tons per hour. It also describes conical pre-breaking followed by flat finishing at 50–500 kg/h. Card 14 reports these as historical examples, not current equipment specifications or intrinsic limits of the shapes.
+
+Homogenization
+The word means blending the ground product in the supplied industrial context. It does not mean making all particles the same size, removing fines, or requiring a separate blending stage in every home or café grinder.
+
+RESEARCH ADDITIONS
+
+Uman, E., et al. (2016). The effect of bean origin and temperature on grinding roasted coffee. Scientific Reports 6, 24483.
+https://doi.org/10.1038/srep24483
+Publisher: https://www.nature.com/articles/srep24483
+Author-hosted full text: https://pages.uoregon.edu/chendon/publications/2016/26.%20Sci.%20Rep.%2C%20Grinding.pdf
+
+Card 8 summarizes the temperature result. The experiment used Turkish burrs, a fixed setting, 1,480 rpm and room-temperature burrs. It measured particle distributions, not consumer preference; the result should not become a universal freezing or flavour prescription.
+
+Cameron, M. I., et al. (2020). Systematically Improving Espresso: Insights from Mathematical Modeling and Experiment. Matter 2(3), 631–648.
+https://doi.org/10.1016/j.matt.2019.12.019
+Publisher: https://www.sciencedirect.com/science/article/pii/S2590238519304102
+Author-hosted full text: https://pages.uoregon.edu/chendon/publications/2020/74.%20Matter%2C%20Espresso%20extraction.pdf
+
+Card 16 distinguishes observation from inference. The central comparison used EK43 coffee burrs and a San Remo Opera: 20 g in, 40 g out, 6 bar, 92°C. Uneven flow was inferred; preferred flavour was not established.
+
+VISUAL AND NUMERICAL BASES
+
+The surface-area example is exact arithmetic for separated, equal-density, nonporous cubes. Original volume: a³. Each of eight smaller cubes has side a/2, volume a³/8 and surface area 6(a/2)². The eight volumes sum to a³; their external areas sum to 12a², twice the original 6a². Real coffee adds irregularity, roughness and internal pore structure.
+
+Compression and shear arrows show ideal applied-force directions. The crack-tip illustration is a qualitative explanatory drawing, with no numerical stress scale. It is not a recreated micrograph.
+
+The two-stage sequence illustrates a conceptual process. Fragment sizes, counts and proportions are not measurements.
+
+The roller arrows draw coffee downward into the nip. The conical view shows a common rotating-inner-cone arrangement. The flat view shows centre feeding and outward travel, with an inset to identify the pair of facing discs. Gaps are exaggerated for legibility. These are principle diagrams, not machine drawings suitable for manufacturing.
+
+No empirical particle-size or extraction curve has been invented. The research findings are presented in words with their experimental limits.

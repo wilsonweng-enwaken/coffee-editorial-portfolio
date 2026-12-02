@@ -1,0 +1,46 @@
+# Page completeness audit
+
+Reviewed 2 December 2026. Printed indices were read with macOS Vision and composite/ambiguous variants visually inspected. A source file count is not proof of a complete carousel. Original artwork is unchanged.
+
+| Section | Version | Files | Printed total | Status | Missing / repeated |
+|---|---|---:|---:|---|---|
+| 2.3.5 | 20261104 | 5 | Not printed | UNNUMBERED_SOURCE_SET | Missing []; repeated [] |
+| 2.3.6 · Green bean quality (number confirmed by artwork) | 20261105 | 4 | Not printed | UNNUMBERED_SOURCE_SET | Missing []; repeated [] |
+| 2.4 | 20261106 / numbered_carousel | 1 | 7 | INCOMPLETE_NUMBERED | Missing [2, 3, 4, 5, 6, 7]; repeated [] |
+| 2.4 | 20261106 / overview | 1 | Not printed | UNNUMBERED_SOURCE_SET | Missing []; repeated [] |
+| 2.5 | 20261107_Initial / composite_55cc | 1 | 5 | COMPLETE_COMPOSITE | Missing []; repeated [] |
+| 2.5 | 20261107_Expanded / composite_5538 | 1 | 5 | COMPLETE_COMPOSITE | Missing []; repeated [] |
+| 2.5 | 20261107_Expanded / composite_4854 | 1 | 5 | COMPLETE_COMPOSITE | Missing []; repeated [] |
+| 2.5 | 20261107_Expanded / composite_6af8 | 1 | 5 | COMPLETE_COMPOSITE | Missing []; repeated [] |
+| 2.5 | 20261107_Expanded / composite_e874 | 1 | 5 | COMPLETE_COMPOSITE | Missing []; repeated [] |
+| 3.1-3.2 | 20261109 | 5 | 5 | COMPLETE_NUMBERED | Missing []; repeated [] |
+| 3.3 · Processing of the harvest (with separate 3.4 preview) | 20261110_Drying_Preview / supplemental | 1 | Not printed | UNNUMBERED_SOURCE_SET | Missing []; repeated [] |
+| 3.3 · Processing of the harvest (with separate 3.4 preview) | 20261110_Processing / five_page_carousel | 5 | 5 | COMPLETE_NUMBERED | Missing []; repeated [] |
+| 3.3 · Processing of the harvest (with separate 3.4 preview) | 20261110_Processing / two_page_cover_variants | 2 | 2 | INCOMPLETE_NUMBERED | Missing [2]; repeated [1] |
+| 3.3 · Processing of the harvest (with separate 3.4 preview) | 20261110_Processing / composite_b01c | 1 | 6 | COMPLETE_COMPOSITE | Missing []; repeated [] |
+| 3.3 · Processing of the harvest (with separate 3.4 preview) | 20261110_Processing / supplemental | 4 | Not printed | UNNUMBERED_SOURCE_SET | Missing []; repeated [] |
+| 3.3 · Processing of the harvest (with separate 3.4 preview) | 20261110_Processing / composite_0a60 | 1 | 6 | COMPLETE_COMPOSITE | Missing []; repeated [] |
+| 3.3 · Processing of the harvest (with separate 3.4 preview) | 20261110_Processing / composite_180c | 1 | 4 | COMPLETE_COMPOSITE | Missing []; repeated [] |
+| 3.4 | 20261110_Drying | 5 | 5 | COMPLETE_NUMBERED | Missing []; repeated [] |
+| 3.5 | 20261112 / five_page_cover_variants | 5 | 5 | INCOMPLETE_NUMBERED | Missing [2, 3, 4, 5]; repeated [1] |
+| 3.5 | 20261112 / composite_e330 | 1 | 6 | COMPLETE_COMPOSITE | Missing []; repeated [] |
+| 3.6 | 20261113 | 6 | 6 | COMPLETE_NUMBERED | Missing []; repeated [] |
+| 3.7.1 | 20261114_Initial | 2 | Not printed | UNNUMBERED_SOURCE_SET | Missing []; repeated [] |
+| 3.7.1 | 20261114_Table | 1 | Not printed | UNNUMBERED_SOURCE_SET | Missing []; repeated [] |
+| 3.7.1 | 20261114_Expanded | 5 | 5 | NUMBERING_INCONSISTENT | Missing [1, 3, 4, 5]; repeated [] |
+| 3.7.2 | 20261116 | 6 | Not printed | UNNUMBERED_SOURCE_SET | Missing []; repeated [] |
+| 3.8 | 20261117 | 6 | Not printed | UNNUMBERED_SOURCE_SET | Missing []; repeated [] |
+| 3.9-3.10 | 20261118 | 6 | Not printed | UNNUMBERED_SOURCE_SET | Missing []; repeated [] |
+| 3.11.1-3.11.8 | 20261119 | 12 | 12 | COMPLETE_NUMBERED | Missing []; repeated [] |
+| 5.3-5.4 | 20261128 | 8 | 8 | COMPLETE_NUMBERED | Missing []; repeated [] |
+| 5.5 | 20261201 | 6 | 6 | COMPLETE_NUMBERED | Missing []; repeated [] |
+| 6.1 | 20261202 | 6 | 6 | COMPLETE_NUMBERED | Missing []; repeated [] |
+| 3.11.9-3.11.11 | 20261120_Package | 15 | 15 | COMPLETE_NUMBERED | Missing []; repeated [] |
+| 4.1 | 20261121_Package | 14 | 14 | COMPLETE_NUMBERED | Missing []; repeated [] |
+| 4.2 | 20261123_Package | 16 | 16 | COMPLETE_NUMBERED | Missing []; repeated [] |
+| 4.3 | 20261124_Package | 18 | 18 | COMPLETE_NUMBERED | Missing []; repeated [] |
+| 4.4 | 20261125_Package | 18 | 18 | COMPLETE_NUMBERED | Missing []; repeated [] |
+| 4.5-4.6 | 20261126_Package | 18 | 18 | COMPLETE_NUMBERED | Missing []; repeated [] |
+| 5.1-5.2 | 20261127_Package | 18 | 18 | COMPLETE_NUMBERED | Missing []; repeated [] |
+
+§2.4 retains a 1/7 cover and a separate unnumbered overview. Pages 2–7 remain absent from the recovered originals. §3.5 retains five alternate 1/5 covers plus a distinct six-panel composite; those are not six consecutive carousel pages. §2.5 contains five alternate five-panel composites, not five individual slides. §3.3 includes a complete five-page carousel, with printed 04/05 and 05/05 shown in numerical order in the directory, plus separately retained drafts and composites. §3.7.1 has inconsistent page/category numbering, so it is not certified as a numbered sequence. A pending decorative frame in §§3.11.1–3.11.8 does not affect the verified 1–12 carousel.

@@ -1,0 +1,137 @@
+COFFEE SCIENCE — SECTION 4.3: CHANGES PRODUCED BY ROASTING
+References and source notes
+Prepared: 24 November 2026
+
+SCOPE AND BASE BOOK
+
+18 square image cards based on the seven supplied photographs of pp. 191–197. The series begins at §4.3 and covers §4.3.1 and §4.3.2.1–4.3.2.8. Material above the §4.3 heading on p. 191 belongs to §4.2. The series ends before §4.4 on p. 197.
+
+Maier, H. G. (2005). “Changes Produced by Roasting,” §4.3, pp. 191–197. In Illy, A., & Viani, R. (editors), Espresso Coffee: The Science of Quality, second edition. Elsevier Academic Press.
+
+Chapter-wide authors are B. Bonnländer, R. Eggers, U. H. Engelhardt and H. G. Maier; §4.3 is credited to H. G. Maier. The book’s experimental figures are presented as reported historical examples, with their measurement bases and limitations preserved.
+
+CARD AND SOURCE MAP
+
+01 — Overview: physical structure and chemical composition; §4.3, pp. 191–197.
+02 — Expansion, porosity and brittleness; §4.3.1, Tables 4.3–4.4 and Figure 4.10.
+03 — Bulk density, volume and moisture; p. 191 and Table 4.4, p. 193.
+04 — Historical within-bean temperature bands; Table 4.3, p. 192.
+05 — Total batch loss versus organic loss; Table 4.4 and §4.3.2.1.
+06 — Gas formation and subsequent release; pp. 192–193, with Smrke et al. (2018).
+07 — A qualitative Maillard reaction network; §4.3.2.1–4.3.2.2, pp. 192–194.
+08 — Small sugars, polysaccharides and foam; §4.3.2.2, pp. 192–194.
+09 — Nonvolatile lipids and surface oil; Table 4.4 and §4.3.2.3, pp. 193–195.
+10 — Proteins, amino acids and amino nitrogen; §4.3.2.4, p. 195.
+11 — Chlorogenic-acid transformations; §4.3.2.5, pp. 195–196, with Frank et al. (2007).
+12 — Other acids, pH and perceived sourness; pp. 193, 196–197, with Batali et al. (2021).
+13 — Caffeine, roasting and brewing comparisons; §4.3.2.8, p. 197, with Lindsey et al. (2024).
+14 — Trigonelline transformation; §4.3.2.8, p. 197.
+15 — Mineral retention and composition denominators; §4.3.2.1, Figure 4.11 and §4.3.2.7.
+16 — Practical recording suggestions synthesized from the chapter.
+17 — Book citation and figure guide.
+18 — Primary research references; abbreviated titles on the image, full citations below.
+
+PRIMARY RESEARCH
+
+1. Smrke, S., Wellinger, M., Suzuki, T., Balsiger, F., Opitz, S. E. W., & Yeretzian, C. (2018).
+Time-Resolved Gravimetric Method To Assess Degassing of Roasted Coffee.
+Journal of Agricultural and Food Chemistry, 66(21), 5293–5300.
+https://doi.org/10.1021/acs.jafc.7b03310
+https://pubs.acs.org/doi/full/10.1021/acs.jafc.7b03310
+University-hosted paper:
+https://digitalcollection.zhaw.ch/server/api/core/bitstreams/abc4b227-23d0-45f5-9e75-b17fc2f5e571/content
+Used on card 06. The authors measured time-resolved mass changes associated with degassing of whole and ground coffee. Roast degree, roasting speed and grinding affected release. The method measures gas-associated mass loss rather than selectively assaying CO₂. Its controlled storage experiments, including whole-bean work at 35°C, do not establish a universal resting schedule. The journal citation is 2018 although the article first appeared online in 2017.
+
+2. Frank, O., Blumberg, S., Kunert, C., Zehentbauer, G., & Hofmann, T. (2007).
+Structure Determination and Sensory Analysis of Bitter-Tasting 4-Vinylcatechol Oligomers and Their Identification in Roasted Coffee by Means of LC-MS/MS.
+Journal of Agricultural and Food Chemistry, 55(5), 1945–1954.
+https://doi.org/10.1021/jf0632280
+https://pubs.acs.org/doi/10.1021/jf0632280
+https://pubmed.ncbi.nlm.nih.gov/17269788/
+Used on card 11. Thermal model work identified bitter caffeic-acid-derived products, including phenylindanes, and analysis confirmed their presence in coffee brew. This supports explaining bitterness through multiple transformation products. It does not imply that every chlorogenic-acid molecule follows one obligatory sequence, or that a fixed proportion of every coffee’s bitterness comes from these products.
+
+3. Lindsey, Z. R., Williams, J. R., Burgess, J. S., Moore, N. T., & Splichal, P. M. (2024).
+Caffeine content in filter coffee brews as a function of degree of roast and extraction yield.
+Scientific Reports, 14, 29126.
+https://doi.org/10.1038/s41598-024-80385-3
+https://www.nature.com/articles/s41598-024-80385-3
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11586412/
+Used on card 13. The study compared two Ethiopian coffees, five roast levels and three brewing durations using a controlled filter-brewing setup. Darker roasts generally yielded less caffeine under identical brewing conditions but more at matched overall extraction yield. This is a brewing comparison, not an original-batch caffeine mass balance or a direct measurement of sublimation. It does not establish a universal caffeine ranking by roast name.
+
+4. Batali, M. E., Cotter, A. R., Frost, S. C., Ristenpart, W. D., & Guinard, J.-X. (2021).
+Titratable Acidity, Perceived Sourness, and Liking of Acidity in Drip Brewed Coffee.
+ACS Food Science & Technology, 1(4), 559–569.
+https://doi.org/10.1021/acsfoodscitech.0c00078
+https://pubs.acs.org/doi/10.1021/acsfoodscitech.0c00078
+Used on card 12. This controlled drip-coffee study varied brewing strength and extraction across roast levels and brewing temperatures. Perceived sourness correlated more strongly with titratable acidity than with pH. The result concerns the study’s coffees and conditions; it is not a universal conversion from a chemical reading to sensory quality, nor an individual-acid profile of every roast.
+
+TABLE 4.3 — TEMPERATURE BANDS USED
+
+The table heading refers to temperature change within the bean. These values are different from the roasting-gas temperatures in §4.2. The summarized effects are:
+
+20–130°C — Water evaporation, drying and fading colour.
+130–140°C — Yellowing, swelling and the beginning of nonenzymatic browning.
+140–160°C — Light browning, expansion, pores and small surface fissures.
+160–190°C — Roasting reactions move toward the inner dry structure.
+190–220°C — Internal fissures, gas release, a porous bean and roasted flavour.
+
+These are the book’s descriptive historical bands. They are not five isolated reaction switches. Reactions overlap, beans develop internal temperature differences, and measurements depend on sensor position and method. No universal first-crack temperature or roaster setting is assigned by the carousel.
+
+PHYSICAL MEASUREMENT NOTES
+
+Bulk density: the reported ranges are 550–700 g/L for green coffee and 300–450 g/L for roasted coffee. Bulk volume includes spaces between beans. It must not be confused with the density of an individual bean or its solid cell-wall material.
+
+Volume: the book describes an increase of up to 100% at dark roasting. An increase of 100% means approximately twice the starting volume; it does not mean that the final volume is 100% of the original. The carousel does not promise that every roast doubles.
+
+Moisture: p. 191 describes a value near 1%, while Table 4.4 describes below 1%, unless water quenching is applied. The cards retain that context and do not present the values as universal home-roasting targets.
+
+Surface oil: the visible shine described by the chapter reflects existing oil reaching the surface. Surface appearance alone does not measure the total lipid pool or demonstrate that roasting has produced additional oil.
+
+MASS LOSS AND DENOMINATORS
+
+Table 4.4 labels its figures “organic losses”: 1–5% for the lightest commercial roasts, 5–8% for medium roasts, and above 12% for dark roasts. Those figures must not be relabeled total batch weight loss. The table does not fully restate the percentage denominator in that row, so this series does not invent one or add these numbers to a moisture percentage expressed on another basis.
+
+Card 05 uses explicitly hypothetical arithmetic:
+Starting mass = 100 g; final cooled mass = 85 g.
+Total loss = (100 − 85) / 100 × 100 = 15% of starting mass.
+That scale reading includes water and other losses. It does not separately quantify destruction of sugars or other organic constituents.
+
+Card 15 uses another hypothetical comparison:
+An unchanged 1.00 g component in 100 g coffee is 1.00% by mass.
+The same 1.00 g in 85 g coffee is 1 / 85 × 100 = 1.176…%, rounded to 1.18%.
+The component’s amount has not increased. The denominator has decreased. The example is not a measured mineral or caffeine result.
+
+Figure 4.11 uses grams per 100 g of original dry green coffee. Its roasted-coffee bars are normalized to that original basis, enabling a different comparison from percentages per 100 g of the remaining roasted product. The printed bars have no individual numerical labels; this series does not convert their heights into falsely precise analytical values.
+
+CHEMICAL INTERPRETATION NOTES
+
+Carbohydrates: the chapter describes extensive depletion of free sugars. Some larger polysaccharides become more soluble, while the total soluble-carbohydrate pool can still decrease. Galactomannans and arabinogalactans are discussed in relation to espresso foam stability. These observations concern different carbohydrate fractions and should not be collapsed into one “sugar” number.
+
+Maillard chemistry: the illustration links reducing sugars and reactive amino groups with a reaction network that produces, among other products, volatile aroma compounds and brown melanoidins. It is not a balanced equation or a complete pathway map. Other thermal reactions contribute, including sugar breakdown and caramelization.
+
+Lipids: the chapter describes comparatively small changes in the bulk lipid fraction but changes within particular compounds. The reported losses of up to 20% of tocopherols and 25–50% of fatty-acid 5-hydroxytryptamides are losses within those compound pools. They are not percentages of whole-bean mass. No quantitative dietary trans-fat claim is made.
+
+Proteins: Kjeldahl nitrogen multiplied by 6.25 is the chapter’s crude-protein estimate. Total nitrogen, intact protein, free amino acids and amino nitrogen are different analytical quantities. The cited 20–40% loss, rising to about 50% in a dark-espresso example, refers to amino nitrogen. It must not be read as that fraction of all protein disappearing. Protein denaturation and chemical reactions can be substantial while an estimate based on total nitrogen changes little.
+
+Chlorogenic acids: the chapter describes hydrolysis, isomerization, lactone formation and association with melanoidins. The cards present multiple transformations rather than implying complete disappearance or a single reaction sequence. The book’s tentative physiological suggestion about some quinides is not used to make a health or caffeine-effect claim.
+
+Other acids: pre-existing acids can decompose while new acids form. Table 4.4’s beverage pH example, 4.9 at light roast to 5.4 at dark roast, is specifically framed around washed Arabicas. It is not a universal range. pH is a logarithmic measure of hydrogen-ion activity; titratable acidity measures base required to a specified endpoint; sourness is perceived. A pH change is not a percentage change in all acids.
+
+Minerals: mineral elements are largely retained, although their chemical forms and reported proportions may change. Liberation of phosphate from bound forms does not create new phosphorus atoms.
+
+Alkaloids: caffeine is comparatively stable, with some loss possible, while trigonelline is substantially transformed. The book’s approximately 50% trigonelline retention in light roasting and traces in very dark roasting are historical cited examples, not universal roast endpoints. Its niacin yield is discussed relative to degraded trigonelline, not whole-bean mass or a brewed serving. The carousel therefore makes no vitamin-content promise. Percentages of pyridines and pyrroles from model roasting are not presented as universal coffee-aroma composition.
+
+EDITORIAL AND ILLUSTRATION NOTES
+
+The Figure 4.10 caption appears to describe its intermediate specimen as heated to approximately 70°C. That ambiguous caption is not used as a browning threshold and has not been silently changed to 170°C. The original schematic instead illustrates compact and porous structures without attaching a temperature to either image.
+
+The book’s phrase “carbonic acid 5-hydroxytryptamides” is rendered more clearly as long-chain fatty-acid 5-hydroxytryptamides. This is a nomenclature clarification, not a newly measured result.
+
+The cover’s three beans are an original AI-generated decorative illustration. They are not calibrated roast-colour samples. The bean cross-sections and Maillard network are original, precisely typeset qualitative diagrams; they are not microscopy images, measured pore distributions, atom-balanced reactions or quantitative charts. Numerical comparisons are laid out separately with their source or hypothetical status stated.
+
+FILES AND USE
+
+Use the 18 numbered PNGs in order. Each is 1254 × 1254 pixels. Cards 17–18 contain the reference guide. Coffee_4_3_Instagram_caption.txt supplies a ready-to-use caption, and the ZIP includes all images and both text files.
+
+No new roasting experiments, chemical analyses or sensory tests were conducted for this series. Card 16 offers a practical record of observations to support comparisons; it does not prescribe a roast profile or claim that a scale alone predicts cup quality.
+

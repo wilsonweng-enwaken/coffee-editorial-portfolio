@@ -1,0 +1,134 @@
+COFFEE SCIENCE — SECTION 4.2: ROASTING TECHNIQUES
+References and source notes
+Prepared: 23 November 2026
+
+SCOPE
+16 square Instagram cards based on the eight supplied photographs covering pp. 184–191. The source begins at the heading §4.2 and ends before §4.3. The top portion of p. 184 belongs to the previous section and is not re-presented here.
+
+The three equipment/flow illustrations are original qualitative vector schematics. They do not reproduce a particular manufacturer’s engineering drawings, measured airflow fields or heat-transfer percentages.
+
+BASE BOOK
+Eggers, R. (2005). “Roasting Techniques,” §4.2, pp. 184–191.
+In Illy, A., & Viani, R. (editors), Espresso Coffee: The Science of Quality, second edition. Elsevier Academic Press.
+Chapter-wide authors: B. Bonnländer, R. Eggers, U. H. Engelhardt and H. G. Maier. Section 4.2 is credited to R. Eggers.
+
+CARD MAP
+01 — Three connected design choices: bean movement, heat delivery and operation.
+02 — Mechanical movement: rotating cylinder, fixed chamber with paddles, and bowl.
+03 — Gas-driven movement: fluidized, spouted and swirling beds.
+04 — Historical operating examples for mechanically moved coffee.
+05 — Historical operating examples for gas-driven beds.
+06 — Batch versus continuous operation.
+07 — Particle separation, gas treatment, recirculation and heat recovery.
+08 — Energy accounting and specific energy.
+09 — A simplified convective heat-transfer-rate relationship.
+10 — Airflow, heat-transfer coefficients and limitations.
+11 — LTLT versus HTST in a historical fluidized-bed experiment.
+12 — Volume, bulk density and relative extraction-yield changes.
+13 — The book’s espresso judgement and newer sensory research.
+14 — An electric heating example and calibrated process models.
+15 — Book citation and figure-reading guide.
+16 — Research and equipment references.
+
+PRIMARY RESEARCH AND OFFICIAL EQUIPMENT SOURCE
+
+1. Pantaleo, A. M., Fordham, J., Oyewunmi, O. A., De Palma, P., & Markides, C. N. (2018).
+Integrating cogeneration and intermittent waste-heat recovery in food processing: Microturbines vs. ORC systems in the coffee roasting industry.
+Applied Energy, 225, 782–796.
+https://doi.org/10.1016/j.apenergy.2018.04.097
+https://www.sciencedirect.com/science/article/pii/S030626191830655X
+University-deposited final paper:
+https://ricerca.uniba.it/bitstream/11586/227475/1/final%20paper.pdf
+Used on card 08.
+Scope: a technical and economic assessment of proposed configurations for a real Italian industrial plant. The results depend on operating schedules and energy-price assumptions. The carousel does not claim that every proposed configuration was installed, that all roasteries would obtain the same savings, or that the study measured a universal fan-energy reduction.
+
+2. Münchow, M., Alstrup, J., Steen, I., & Giacalone, D. (2020).
+Roasting Conditions and Coffee Flavor: A Multi-Study Empirical Investigation.
+Beverages, 6(2), 29.
+https://doi.org/10.3390/beverages6020029
+https://www.mdpi.com/2306-5710/6/2/29
+Used on card 13; also confirms the conventional expansion of LTLT.
+Scope: eight sensory datasets support considering roast colour and timing together. These experiments do not establish a universally best roasting duration or a technology-wide ranking of cup quality. “Development time” in this study means the interval from first crack to the end of roasting; that definition does not mean all flavour chemistry begins at first crack.
+
+3. Al-Shemmeri, M., Fryer, P. J., Farr, R., & Lopez-Quiroga, E. (2025).
+Batch-Scale Simulation of Heat and Mass Transfer of Coffee Roasting in Spouted Bed Roasters.
+Beverages, 11(6), 162.
+https://doi.org/10.3390/beverages11060162
+https://www.mdpi.com/2306-5710/11/6/162
+Used on cards 03 and 14.
+Scope: a batch-scale model calibrated to pilot spouted-bed experiments. Inlet-air temperature, airflow and batch size affect the modeled response. Calibration is system-specific. This is not a universal airflow recipe, a direct measurement of every bean’s core temperature, or a complete model of sensory quality.
+
+4. PROBAT (19 January 2023).
+P12e: PROBAT continues to drive electrical roasting forward.
+Official manufacturer announcement.
+https://www.probat.com/newsroom/news/p12e-probat-continues-to-drive-electrical-roasting-forward/
+Used on card 14.
+Scope: documentation of a commercial electric hot-air heating design. The carousel uses it as an equipment example and does not repeat the manufacturer’s comparative response-time, sensory-equivalence or environmental-performance claims as independent findings.
+
+TABLE 4.2 — EXACT VALUES USED
+All temperatures below are roasting-gas temperatures. They are historical reported operating examples from pp. 186–187, not recommended bean endpoints.
+
+Equipment / Gas temperature / Roasting time
+Rotating cylinder / 400–550°C / 8.5–20 min
+Bowl / 480–550°C / 3–6 min
+Fixed drum / 400–450°C / 3–6 min
+Fluidized bed / 240–270°C / 5 min
+Spouted bed, fast / 310–360°C / 1.5–6 min
+Spouted bed, slow / 230–275°C / 10–20 min
+Swirling bed / 280°C / 1.5–3 min
+
+The table does not standardize all roaster geometry, load, gas-measurement position or heat-transfer conditions. It should not be used to rank energy efficiency or taste from temperature alone.
+
+CLASSIFICATION AND DIAGRAM NOTES
+Figure 4.6 classifies equipment along three axes: mechanical arrangement, heat transfer and operating mode. These overlap; they are not competing labels for one characteristic.
+• “Drum” describes a physical arrangement. It does not imply that all heat arrives by wall contact.
+• Batch versus continuous describes how coffee moves through the operation.
+• Gas or electricity describes an energy source. Convection describes a heat-transfer mechanism.
+• Fluidized, spouted and swirling beds have different gas/particle movement patterns.
+The exhaust schematic distinguishes the gas path from heat exchange. A particle separator does not perform the same job as a gas-treatment unit. The optional return/recovery routes do not imply that every roaster recirculates its exhaust, or that all cleaning stages have identical performance.
+
+HEAT-TRANSFER AND ENERGY NOTES
+Card 09 is an original simplified rate formulation adapted from the chapter’s Eq. 4.1:
+Heat-transfer rate ≈ h × A × (Tgas − Tsurface).
+Here h is an effective convective heat-transfer coefficient, A is exchanging surface area, and the temperatures refer to gas and bean surface. With h in W/(m²·K), A in m² and temperature difference in K, the rate has units of W (J/s). Integrating a rate in W over time in seconds gives J; divide by 1000 for kJ. This formulation covers convection, not the full internal temperature distribution or every mode of heat transfer.
+
+The numerical example on card 10 uses the book’s stated assumptions: spheres of fixed 6 mm diameter in air at 250°C. Its approximate coefficients are 14 W/(m²·K) for the motionless example and 75 W/(m²·K) near Reynolds number 300. Figure 4.7 compares single-sphere and packed-bed correlations, not measured ratings for commercial roasters. Real beans change size and properties during roasting.
+
+Specific energy means energy per stated product mass. For a comparison per kilogram of roasted coffee, use the final roasted mass. State whether the energy total includes heating, fan/motor electricity, exhaust treatment, warm-up and idle operation. These are comparison choices, not performance numbers supplied by the book. Fan work and pressure drop matter to the total energy calculation; the chapter’s thermal argument alone cannot prove that more airflow always reduces total energy use.
+
+EDITORIAL CORRECTIONS TO THE PRINTED TEXT
+• Page 190 expands LTLT as “Low Temperature Low Time.” The carousel uses the standard “Low Temperature Long Time,” also used by Münchow et al. (2020).
+• Figure 4.6 contains the confusing phrase “convective radiation.” The carousel uses convection, contact conduction and radiation as distinct mechanisms, consistent with the surrounding explanation.
+• Eq. 4.1 needs consistent energy units: W and seconds produce J, although the prose calls Q kJ.
+• The printed coffee-outlet term in Eq. 4.2 appears to omit heat capacity.
+• Eqs. 4.3–4.4 place a heat-loss rate inside brackets added to a temperature difference, which is dimensionally inconsistent as printed.
+The latter equations are not reproduced. Moving one term would not, by itself, define a complete and correct system balance; the slides instead explain the energy flows and use the explicitly scoped convection relationship.
+
+FAST-ROASTING NUMERICAL NOTES
+The historical LTLT/HTST experiment on p. 190 uses 100 g of Arabica and airflow 0.01885 m³/s (18.85 L/s):
+• LTLT: gas at 220°C, 9–12 minutes.
+• HTST: gas at 260°C, 2.6–3 minutes.
+The book separately discusses much shorter industrial roasting, around 90 seconds or less, and mentions 60 seconds as a contemporary extreme. These are not combined into one recipe. Matching the 100 g mass in a home setup does not reproduce the gas flow or heat transfer.
+
+The reported fast-roast changes are:
+• Bean volume 10–15% greater than conventional roasting, not 10–15% greater than green coffee.
+• Bulk density below 300 g/L, including interbean voids, not the individual bean density reported in §4.1.
+• Brewing extraction yield about 20% higher, a relative increase.
+Card 12’s hypothetical 20% → 24% extraction example is arithmetic:
+(24 − 20) / 20 × 100 = 20% relative increase.
+24% − 20% = 4 percentage points.
+The example is not a measured result, a universal extraction target or a baseline stated in the book.
+
+FIGURE-READING GUIDE
+Figure 4.6: equipment classification.
+Figure 4.7: simplified heat-transfer correlations versus Reynolds number.
+Figure 4.8: gas and coffee energy streams in a continuously operated chamber.
+Figure 4.9: a compilation of roast mass-loss fraction versus bean temperature from different studies/processes. A fraction of 0.20 is 20% loss. It is not extraction yield or a guaranteed mass loss at a universal gas setting.
+
+The last paragraph of §4.2 evaluates high-yield roasting in the book’s Italian espresso context. The carousel preserves that context and does not turn it into a rule that all fast or air-driven roasting produces undesirable coffee.
+
+FILES AND POSTING
+Use the numbered PNGs in order. Cards 15–16 provide references and the figure guide.
+Instagram_caption.txt contains a ready-to-use caption.
+No new roasting experiments, direct airflow measurements or equipment-performance tests were conducted for this carousel.
+

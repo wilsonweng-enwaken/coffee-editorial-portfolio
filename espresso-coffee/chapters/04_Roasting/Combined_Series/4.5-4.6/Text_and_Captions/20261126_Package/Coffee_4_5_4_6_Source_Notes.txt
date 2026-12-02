@@ -1,0 +1,149 @@
+COFFEE SCIENCE — SECTIONS 4.5 AND 4.6
+Source notes for the 18-card image series
+Prepared 26 November 2026
+
+SCOPE AND ORIGINAL SOURCE
+
+Illy, Andrea, and Rinantonio Viani, editors. Espresso Coffee: The Science of Quality. Second edition. Elsevier Academic Press, 2005.
+
+The user supplied photographs of pages 204–209:
+• Section 4.5, “Melanoidins,” by U. H. Engelhardt, pp. 204–208.
+• Section 4.5.1, “Chemistry,” pp. 204–207.
+• Section 4.5.2, “Physiological effects of melanoidins,” pp. 207–208.
+• Section 4.5.3, “Summary and outlook,” p. 208.
+• Section 4.6, “Contaminants,” by H. G. Maier, p. 209.
+• Section 4.6.1, “Mycotoxins,” p. 209.
+• Section 4.6.2, “Polycyclic aromatic hydrocarbons,” p. 209.
+
+The carousel uses original paraphrases and conceptual diagrams. It is an educational reading series, not a reproduction of the book's page layouts. Later evidence is dated and identified on the relevant cards. The assessments cited below provide scientific context; the cards do not state current jurisdiction-specific legal limits or certify any coffee lot.
+
+CARD MAP
+
+01  Brown coffee, complex chemistry — series introduction.
+02  One name, many structures — the heterogeneous material described in §4.5.
+03  How brown products form — simplified Maillard network and caramelization distinction.
+04  Proteins join the reaction — Böhm et al. (2023).
+05  How much is melanoidin? — historical fractions, percentages and measurement basis.
+06  CROSSPY: a proposed pathway — conceptual adaptation of Figure 4.14.
+07  Brown compounds change aroma — book p. 207 and Gigl et al. (2021).
+08  Antioxidants in the lab — laboratory assays discussed on pp. 207–208.
+09  What gut microbes can ferment — Machado et al. (2024).
+10  Contaminants: where they enter — source categories and later context.
+11  Roasting changes mycotoxin levels — historical studies and EFSA (2020).
+12  Control starts before the roaster — Codex CXC 69-2009.
+13  PAHs: more than one marker — book p. 209 and EFSA (2008).
+14  From beans to the brew — units, amount and the historical transfer example.
+15  Two more products of heating — EFSA acrylamide and furan assessments.
+16  Read the colour. Measure the chemistry. — interpretive synthesis.
+17  The book behind the series — bibliography and reading map.
+18  Further reading and research updates — abbreviated source guide.
+
+HOW THE BOOK'S NUMBERS AND CLAIMS WERE HANDLED
+
+Melanoidin identity and formation — pp. 204–205
+
+The chapter emphasizes that melanoidins differ in molecular mass, composition and properties. The series therefore describes a family of materials and avoids assigning a single molecular formula or a universal repeating structure. Some sugars and amino compounds feed browning pathways; the disappearance of these precursors during roasting does not mean all of them become melanoidins. Sugar-only caramelization also creates brown products, which the chapter later calls melanoidin-like pigments. The simplified diagram preserves this distinction.
+
+Molecular mass and percentages — p. 205
+
+The 3–100 kDa range converts the chapter's reported 3,000–100,000 Da fractions into kilodaltons. It describes historical chromatographic findings, not a universal definition or a hard lower and upper boundary for every material called a melanoidin. Other fractions discussed later in the chapter are smaller.
+
+Approximately 23% refers to a cited estimate for roasted coffee on a dry-weight basis. The chapter explicitly cautions that these composition estimates were obtained by difference, rather than direct determination of all the compounds themselves. An unassigned remainder may contain other unidentified material. The carousel does not turn this estimate into a precise pie chart or present it as the percentage of a liquid cup. Other percentages in the chapter were omitted to avoid mixing denominators.
+
+CROSSPY and aroma interactions — pp. 206–207
+
+Figure 4.14 is a proposed reaction scheme involving CROSSPY radical cations, oxidation products and subsequent routes toward coloured products. Card 6 gives a conceptual pathway rather than an exact chemical structure. It should be read as one model route within a wider reaction network.
+
+The chapter's odorant experiments used isolated coffee fractions and selected aroma compounds. Decreases in free odorants and proposed binding mechanisms help explain changes in aroma availability. They do not establish a universal rate of aroma loss for every coffee, temperature or storage condition. Card 7 adds later experiments with different interaction modes, cited below.
+
+Physiological research — pp. 207–208
+
+The ABTS radical-cation assay follows an optical response at 734 nm, with Trolox used as a comparison standard. The wavelength is an instrument setting. It is not a quantity of antioxidant in a serving of coffee.
+
+Some studies cited in the chapter found stronger antioxidant responses for medium-roasted coffee under their test conditions. Other observations varied with molecular fraction or assay. The series preserves the distinction between chemical assay response, colour and effects in a human body. The chapter's older anti-adhesion and other physiological hypotheses were not converted into claims of disease prevention. Its assessment of what was unknown in 2005 was also not presented as a complete description of research in 2026.
+
+Mycotoxin reductions — p. 209
+
+The reported 90–100% reduction concerns aflatoxin B₁ in artificially contaminated green beans in experiments cited by the book. It is not a general performance guarantee for every mycotoxin or commercial lot.
+
+The reported OTA decrease from roughly half to almost all concerns the naturally contaminated beans and roasting conditions described in the chapter's cited studies. Contamination can be heterogeneous; a representative sample is part of a meaningful analytical result. Card 11 keeps the experimental context next to the numbers and does not equate reduced parent-compound measurement with guaranteed elimination.
+
+Benzo[a]pyrene transfer — p. 209
+
+The approximately 5% figure is the chapter's historical average for transfer of benzo[a]pyrene from roasted coffee into the brew, with dependence on starting concentration and the water-to-coffee ratio. It is not a percentage of the drink, a fixed transfer coefficient for all PAHs, or a safety threshold. The book's broad conclusion about insignificant brew levels was not carried forward as a universal statement.
+
+Card 14 separates concentration in solid coffee (µg/kg), concentration in a beverage (µg/L), and amount per cup (µg). For the same measured compound, concentration in µg/L multiplied by cup volume in litres gives µg per cup. This dimensional relation contains no assumed contamination level or exposure estimate.
+
+PRIMARY RESEARCH UPDATES
+
+1. Protein involvement and molecular diversity
+
+Böhm, W.; Zinke, L.; Rehle, A.-K.; Henle, T. (2023). Role of Proteins in the Formation of Melanoidins during Coffee Roasting. Journal of Agricultural and Food Chemistry, 71(47), 18499–18509.
+DOI: https://doi.org/10.1021/acs.jafc.3c05425
+Primary record: https://pubmed.ncbi.nlm.nih.gov/37962901/
+
+Used on card 4. Protein-associated changes across the studied roast samples support multiple formation routes and a broad molecular-mass distribution. The study does not provide one complete structure for all coffee melanoidins.
+
+2. Odorant interactions
+
+Gigl, M.; Hofmann, T.; Frank, O. (2021). NMR-Based Studies on Odorant–Melanoidin Interactions in Coffee Beverages. Journal of Agricultural and Food Chemistry, 69(50), 15334–15344.
+DOI: https://doi.org/10.1021/acs.jafc.1c06163
+Primary university record: https://portal.fis.tum.de/en/publications/nmr-based-studies-on-odorant-melanoidin-interactions-in-coffee-be/
+
+Used on card 7. The NMR and aroma-reconstitution experiments distinguish selected odorants' interaction behaviour. The diagram summarizes interaction modes; it does not imply that every aroma compound binds equally.
+
+3. Fermentation of coffee fractions
+
+Machado, F.; Gómez-Domínguez, I.; Hurtado-Ribeira, R.; Martin, D.; Coimbra, M. A.; del Castillo, M. D.; Coreta-Gomes, F. (2024). In vitro human colonic fermentation of coffee arabinogalactan and melanoidin-rich fractions. International Journal of Biological Macromolecules, 275, Part 2, 133740.
+DOI: https://doi.org/10.1016/j.ijbiomac.2024.133740
+Primary record: https://pubmed.ncbi.nlm.nih.gov/38986986/
+
+Used on card 9. Isolated fractions were incubated with human faecal microbiota. The measured metabolites and fermentability are laboratory outcomes; drinking-coffee interventions and clinical health benefits were not tested.
+
+OFFICIAL FOOD-CONTAMINANT CONTEXT
+
+4. Ochratoxin A assessment
+
+EFSA Panel on Contaminants in the Food Chain (CONTAM) (2020). Risk assessment of ochratoxin A in food. EFSA Journal, 18(5), 6113.
+DOI and full text: https://efsa.onlinelibrary.wiley.com/doi/full/10.2903/j.efsa.2020.6113
+
+Used on cards 10–11. Section 4.7.3 discusses processing effects, including conditional reductions during coffee roasting and chemical transformation or binding. This supports qualified interpretation rather than a universal destruction percentage.
+
+5. Prevention along the coffee chain
+
+Codex Alimentarius Commission (2009). Code of Practice for the Prevention and Reduction of Ochratoxin A Contamination in Coffee. CXC 69-2009; older copies use CAC/RCP 69-2009.
+Official PDF: https://www.fao.org/input/download/standards/11250/CXP_069e.pdf
+Official code directory: https://www.fao.org/fao-who-codexalimentarius/codex-texts/codes-of-practice/en/
+
+Used on card 12. The diagram condenses the guidance on harvesting, sorting, drying and moisture control in storage and transport. It is a high-level educational summary rather than an operational specification for a facility.
+
+6. PAH indicators
+
+European Food Safety Authority (2008). Polycyclic Aromatic Hydrocarbons in Food: Scientific Opinion of the Panel on Contaminants in the Food Chain. EFSA Journal, 6(8), 724, 1–114.
+DOI: https://doi.org/10.2903/j.efsa.2008.724
+Official PDF: https://efsa.onlinelibrary.wiley.com/doi/pdf/10.2903/j.efsa.2008.724
+
+Used on cards 10 and 13. The opinion defines PAH4 and evaluates its usefulness relative to a single marker. The carousel uses the assessment's indicator concept, not a coffee-specific regulatory maximum.
+
+7. Acrylamide
+
+EFSA CONTAM Panel (2015). Scientific Opinion on acrylamide in food. EFSA Journal, 13(6), 4104.
+DOI: https://doi.org/10.2903/j.efsa.2015.4104
+Official topic summary: https://www.efsa.europa.eu/en/topics/topic/acrylamide
+
+Used on cards 10 and 15. The formation pathway and coffee-roast trend are qualitative summaries. EFSA also notes limits in evaluating every reported mitigation measure; the series does not prescribe a roast profile from the trend.
+
+8. Furan and methylfurans
+
+EFSA CONTAM Panel (2017). Risks for public health related to the presence of furan and methylfurans in food. EFSA Journal, 15(10), 5005.
+DOI and full text: https://efsa.onlinelibrary.wiley.com/doi/full/10.2903/j.efsa.2017.5005
+
+Used on cards 10 and 15. Formation and volatility both affect final levels, including during preparation. Furan is a named compound; its assessment should not be transferred indiscriminately to every aroma compound with a furan ring.
+
+VISUAL AND EDITORIAL NOTES
+
+The square cards continue the parchment background, botanical coffee foliage, brown serif typography, framed sections and numbered footers of the earlier series. The cup illustration is decorative. All text, numerical examples, diagrams and references were composed separately so the illustration does not supply scientific measurements.
+
+The Maillard diagram shows selected branches, not every product. The CROSSPY diagram represents a proposed route, not an exact atom-by-atom reaction. The aroma diagram distinguishes interaction modes. The prevention chain summarizes stages and does not promise that any single stage guarantees a contaminant-free lot.
+
+The set contains 18 PNG cards at 1254 × 1254 pixels, a suggested caption and these source notes.

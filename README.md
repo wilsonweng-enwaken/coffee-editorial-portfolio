@@ -26,3 +26,7 @@ Research-based explainers on what changes between the roaster and the cup.
 - [What roasting changes in coffee aroma](espresso-coffee/roasting-and-aroma/README.md)
 - [How grinding shapes an espresso shot](espresso-coffee/grinding/README.md)
 - [What changes after coffee leaves the roaster](espresso-coffee/degassing-and-storage/README.md)
+
+## Espresso Coffee chapter archive
+
+[Chapters 2–6, original image series and page-count audit](espresso-coffee/chapters/README.md).

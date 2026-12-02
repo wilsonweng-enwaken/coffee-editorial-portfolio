@@ -1,0 +1,164 @@
+COFFEE SCIENCE — SECTION 4.4: VOLATILE AROMA COMPOUNDS
+References and source notes
+Prepared: 25 November 2026
+
+SCOPE AND BASE BOOK
+
+18 square image cards based on the seven supplied photographs of pp. 197–203. The series begins at the §4.4 heading on p. 197; the material above it belongs to §4.3. It covers aroma generation, precursors, identification, extraction, instrumental sensory analysis, impact compounds, green-coffee quality, roasting, preparation and staling.
+
+Bonnländer, B. (2005). “Volatile Aroma Compounds,” §4.4, pp. 197–203. In Illy, A., & Viani, R. (editors), Espresso Coffee: The Science of Quality, second edition. Elsevier Academic Press.
+
+The chapter-wide authors are B. Bonnländer, R. Eggers, U. H. Engelhardt and H. G. Maier; §4.4 is specifically credited to B. Bonnländer. Reported book values remain historical examples, with units and context retained.
+
+CARD AND SOURCE MAP
+
+01 — Overview: volatile compounds and aroma perception; §4.4, pp. 197–203.
+02 — Historical compound counts and a smaller set of key odorants; pp. 197–198.
+03 — Precursors and green-coffee quality; §4.4.2 and §4.4.5.1, pp. 198–199 and 202.
+04 — Sampling, extracts, headspace and analytical losses; §4.4.3.1, p. 199.
+05 — GC–MS and GC–O as complementary evidence; §4.4.3, pp. 199–200.
+06 — Aroma extract dilution analysis and FD factors; §4.4.3.2 and Table 4.5.
+07 — Odour activity value and hypothetical arithmetic; §4.4.3.2, p. 200.
+08 — Recombination and omission tests; Chen et al. (2025).
+09 — Selected compound descriptors; Table 4.5, p. 201.
+10 — Trace concentrations and measurement bases; §4.4.4 and Table 4.5, pp. 200–201.
+11 — Roasting history and aroma formation; §4.4.5.2 and Baggenstoss et al. (2008).
+12 — Brewing, extraction and headspace; §4.4.5.3 and Figure 4.13, pp. 202–203.
+13 — Milk, perception and release during drinking; §4.4.5.3 and Cleve et al. (2025).
+14 — Staling mechanisms and the historical ten-day observation; §4.4.5.4, p. 203.
+15 — Storage and freezing; §4.4.5.4 and Cotter & Hopfer (2018).
+16 — A practical observation exercise synthesized from the chapter.
+17 — Book reference and section guide.
+18 — Research references, with abbreviated titles on the image and full citations below.
+
+PRIMARY RESEARCH
+
+1. Chen, X., Wu, P., Wang, S., Sun, J., & Chen, H. (2025).
+Identification of Key Aroma-Active Compounds in Commercial Coffee Using GC-O/AEDA and OAV Analysis.
+Foods, 14(18), 3192.
+https://doi.org/10.3390/foods14183192
+https://www.mdpi.com/2304-8158/14/18/3192
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12469716/
+Used on card 08 as a contemporary example of combining chemical analysis, screening and sensory model tests. Four commercial washed Arabica coffees were compared. Reconstructed aromas were approximate, with some attributes weaker than in the originals. The carousel does not infer geographical causation: the coffees had different roasting histories. No compound-count totals or numerical OAV rankings from this paper are reproduced.
+
+2. Baggenstoss, J., Poisson, L., Kaegi, R., Perren, R., & Escher, F. (2008).
+Coffee Roasting and Aroma Formation: Application of Different Time–Temperature Conditions.
+Journal of Agricultural and Food Chemistry, 56(14), 5836–5846.
+https://doi.org/10.1021/jf800327j
+https://pubs.acs.org/doi/10.1021/jf800327j
+https://pubmed.ncbi.nlm.nih.gov/18572953/
+Used on card 11. The work tracked sixteen compounds in drum and fluidized-bed systems, including trials ending at equal bean lightness and trials with matched temperature histories. It supports considering the roasting path alongside colour. It does not rank every technology or profile by sensory quality, nor establish that every odorant follows the same development curve.
+
+3. Cleve, N., Gonzalez-Estanol, K., Khomenko, I., Pedrotti, M., Cappellin, L., Biasioli, F., & Beauchamp, J. (2025).
+Effects of Roasting Level and Milk Addition on In Vivo Aroma Release and Perception of Coffee.
+Journal of Agricultural and Food Chemistry, 73(22), 13792–13808.
+https://doi.org/10.1021/acs.jafc.4c12852
+https://pubs.acs.org/doi/10.1021/acs.jafc.4c12852
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12147775/
+Used on card 13. Thirteen participants; one cow milk and one oat product. PTR-MS assignments were tentative; serving temperature was controlled. Sensory dominance does not measure absolute intensity.
+
+4. Cotter, A. R., & Hopfer, H. (2018).
+The Effects of Storage Temperature on the Aroma of Whole Bean Arabica Coffee Evaluated by Coffee Consumers and HS-SPME-GC-MS.
+Beverages, 4(3), 68.
+https://doi.org/10.3390/beverages4030068
+https://www.mdpi.com/2306-5710/4/3/68
+Used on card 15. One green-coffee lot and two roast levels were stored for nine weeks; 48 consumers assessed freshly ground samples by smell. Beans were stored undisturbed in glass containers and brought to room temperature before evaluation. The study does not establish brewed-cup preference, repeated freeze–thaw performance or a universal deadline. The freezer is described differently in the design and methods, so the graphic omits an exact temperature.
+
+HOW TO READ THE HISTORICAL COUNTS
+
+The book reports approximately 300 volatiles in green coffee, around 650 newly identified upon roasting, and more than 850 in roasted coffee. The first two are not an addition problem: some green-coffee compounds disappear or change. These are inventories from the sources available when the book was prepared, not a current exhaustive count or a count in every individual cup.
+
+The separate statement of more than 1000 compounds on p. 198 includes both volatile and nonvolatile compounds. It describes a different category. The approximately 25 potent compounds are a historical description of a smaller influential mixture; that number is not a universal boundary between important and unimportant molecules.
+
+No new total count is substituted simply to make the number larger. Different extraction methods, identification criteria and sample populations change what an analytical catalogue contains. More detected compounds do not automatically imply a better aroma.
+
+PRECURSORS AND STARTING COFFEE
+
+The four groups on card 03 simplify the chapter’s precursor discussion. They do not imply exclusive, one-to-one reactions. Carbohydrates can participate in multiple thermal pathways, including reactions with amino compounds. Protein denaturation is distinct from Maillard chemistry, although both occur during roasting. Chlorogenic acids and trigonelline also undergo transformations that contribute products.
+
+The book discusses glycosides as stores of bound compounds released or transformed during processing. This does not imply that enzymes remain active throughout high-temperature roasting. Its sulfur-odorant model reactions involve prenyl alcohol together with sulfur-containing amino acids; prenyl alcohol alone does not supply sulfur.
+
+Growing conditions, post-harvest treatment and storage can change the starting material. The chapter describes correlations with origin and species, which are not infallible chemical fingerprints or a basis for declaring all coffees of one species harsh or inferior.
+
+ANALYTICAL METHODS AND THEIR LIMITS
+
+GC: gas chromatography separates compounds before detection. Retention time is elapsed analytical separation time; it is not brewing time.
+
+GC–MS: mass spectrometry supplies chemical evidence. Identification depends on evidence such as mass spectra, retention information and authentic standards. A library match or a large total-ion peak alone does not establish sensory importance.
+
+GC–O: trained assessors smell separated compounds at an olfactory port. The resulting observations identify odour-active regions under the test conditions. Chemical and olfactory evidence can be obtained in coupled or separate analyses, as qualified on card 05.
+
+SAFE: solvent-assisted flavour evaporation. SPME: solid-phase microextraction. HS-SPME samples headspace, the gas above the material. HSSE means headspace sorptive extraction. The chapter also discusses distillation methods and stir-bar techniques. Each method selects a portion of the volatile profile and may cause losses or artifacts. Stable-isotope internal standards assist quantification and recovery correction when appropriately applied; they do not automatically remove all sampling bias.
+
+AEDA AND FD
+
+Aroma extract dilution analysis repeatedly analyzes diluted extracts with GC–O. The flavour dilution factor records the highest tested dilution at which an odorant remains detectable under the specified procedure. Card 06 shows a hypothetical twofold sequence, undiluted to 1:2, 1:4 and 1:8. No detection endpoint or measured FD result is assigned to that drawing.
+
+FD depends on concentration, potency and analytical conditions. It is not itself a concentration, OAV, hedonic rating or absolute cup-intensity scale. Table 4.5 combines separate studies, so values from different columns should not be treated as directly standardized measurements. An FD of 2048 cannot be interpreted as a cup smell being approximately four times as intense as one with FD 500.
+
+OAV AND THE HYPOTHETICAL EXAMPLE
+
+Odour activity value = concentration / odour threshold.
+The ratio is dimensionless only when the quantities have compatible units and an appropriate medium and sensory basis. A threshold measured in air, water or another matrix is not automatically interchangeable with the others.
+
+Card 07 assumes compatible conditions for each hypothetical compound:
+A: 10 µg/L divided by 1 µg/L = OAV 10.
+B: 10 µg/L divided by 100 µg/L = OAV 0.1.
+The examples demonstrate why equal concentrations need not produce equal threshold-relative values. They are not measured concentrations or thresholds of named coffee molecules.
+
+OAV screens potential contribution. It is not a percentage of total aroma, a measure of liking, or a complete prediction of a mixture. Recombination and omission experiments can test whether the proposed compounds reproduce relevant sensory features and whether removing one changes the model’s perceived aroma.
+
+TABLE 4.5 — VALUES AND DESCRIPTORS USED
+
+The table concerns roasted coffee powder. Its concentration column is attributed to Mayer and Grosch (2001) and uses µg/kg coffee powder. Card 10 uses:
+
+3-Methyl-2-buten-1-thiol — 13 µg/kg.
+3-Mercapto-3-methylbutyl formate (MMBF) — 130 µg/kg.
+2-Furfurylthiol — 1350 µg/kg.
+
+These are reported sample values, not universal concentrations. The adjacent 6000 µg/kg value in the book belongs to 2,3,5-trimethylpyrazine, not 2-furfurylthiol.
+
+Card 09’s selected odour descriptions are:
+2-Furfurylthiol — roasty, coffee-like.
+2-Ethyl-3,5-dimethylpyrazine — roasty, musty.
+2,3-Butanedione — buttery.
+(E)-β-Damascenone — honey-like, fruity.
+Guaiacol — phenolic, burnt.
+Vanillin — vanilla-like; printed as “Vanilline” in the book.
+
+These are individual-odorant descriptors, not proof of added ingredients or complete predictions of a coffee’s smell. Table 4.5 is ordered by retention time on a DB-wax column, not by aroma importance. Dashes mean unreported values in the reproduced columns, not zero concentration or absence.
+
+The FD columns cite Holscher et al. (1990), Czerny and Grosch (2000), and Schenker et al. (2002). The Schenker ranges relate to isothermal high- and low-temperature roasting. The table footnote’s FD ≥32 selection wording does not mean every individual cell is at least 32; some printed values are lower.
+
+THE MMBF OAV PASSAGE
+
+Page 200 juxtaposes 130 µg/kg MMBF in coffee powder, an air threshold of 0.003 ng/L, and an OAV of 37,000. Those printed quantities alone do not permit a dimensionally valid direct OAV calculation. Converting micrograms to nanograms still leaves a coffee-mass basis divided by an air-volume basis, rather than a dimensionless ratio. The carousel therefore retains the clearly labeled concentration but does not repeat 37,000 as if it were derived directly from those numbers.
+
+BREWING, MILK AND FIGURE 4.13
+
+Extraction into liquid, partitioning into cup headspace, release during drinking and sensory perception are distinct stages. They should not be replaced by one another in an explanation.
+
+Figure 4.13 compares headspace sorptive extraction of espresso, upper trace, and drip coffee, lower trace, analyzed by thermal-desorption GC–MS. The horizontal axis is chromatographic time and the vertical axis is detector abundance. Two peaks are explicitly labeled “From stir bar,” illustrating why artifacts must be recognized. Peak heights cannot establish an espresso-to-drip ratio of perceived aroma strength or consumer preference.
+
+STALING AND STORAGE
+
+The chapter’s “about 10 days” statement concerns roast-and-ground coffee in a discussion of exposure to air. It is not a universal expiry date for every bean, package or environment. Physical escape, oxidation and interactions that reduce availability of potent odorants all affect the changing aroma balance.
+
+Whole-bean structure offers partial protection. It does not make coffee oxygen-proof. Inert-gas packaging with low residual oxygen can help preserve aroma, but the book’s wording should not be read as a guarantee of indefinite shelf life. Its methylfuran/butanone ratio is a cited analytical indicator rather than a universal freshness meter.
+
+Practical suggestions on the cards—closed containers, avoiding unnecessary exposure, recording storage conditions and comparing matched preparations—are applications of these principles. The freezing study did not test all consumer packaging or repeated thawing routines. The series does not assign a fixed number of extra shelf-life days.
+
+ILLUSTRATION AND EDITORIAL NOTES
+
+The cover cup is original AI-generated decorative artwork, not a representation of individual aroma molecules. The chromatography and dilution illustrations use precisely placed text and qualitative vector geometry. They contain no invented chromatogram peaks or measured detection results.
+
+The book’s 170–230°C, 10–15-minute roasting description and pressure up to 25 atmospheres are not presented as operating instructions. The pressure refers to inside the bean, not the roaster chamber or espresso brewing pressure. The approximately 1 g/kg aroma-compound sentence is omitted because its denominator should not be assumed to be coffee oil.
+
+The Chen paper contains different total compound counts in its abstract and main results, so the series uses its model-testing approach without reproducing those totals or numerical OAV rankings. Its sensory comparisons are not treated as proof that origin alone caused the differences.
+
+FILES AND USE
+
+Use the 18 numbered PNGs in order. Each is 1254 × 1254 pixels. Cards 17–18 supply the reference guide. Coffee_4_4_Instagram_caption.txt contains a ready-to-use caption; the ZIP contains all images and both text files.
+
+No new roasting trials, chemical analyses, odour-threshold measurements or sensory experiments were conducted for this series. Card 16 is an observation exercise for comparing coffees under recorded conditions.
+

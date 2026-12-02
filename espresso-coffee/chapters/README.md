@@ -1,0 +1,15 @@
+# Espresso Coffee — Chapters 2–6
+
+228 original image files, organized by chapter and subsection. This is a preservation archive: individual pages, alternate versions and composite sheets retain their original artwork. Source dates run from 4 November to 2 December 2026.
+
+[Page completeness audit](00_Index_and_Registers/Page_Completeness_Audit.md) · [Image inventory](00_Index_and_Registers/Image_Register.csv) · [Downloadable visual directory](Directory.html)
+
+The audit checks the printed page index and total. Complete numbered sets have every page from 1 to the printed total, exactly once. Composite panels and alternate covers are counted separately. §2.4 still has only its 1/7 cover and an unnumbered overview; §3.5 has repeated 1/5 covers and a separate six-panel composite. Those are explicitly incomplete as standalone numbered carousels. §3.7.1 has inconsistent category/page numbering. No missing page has been silently renumbered or invented.
+
+- [Chapter 2 — The Plant](02_The_Plant/README.md)
+- [Chapter 3 — The Raw Bean](03_The_Raw_Bean/README.md)
+- [Chapter 4 — Roasting](04_Roasting/README.md)
+- [Chapter 5 — Grinding](05_Grinding/README.md)
+- [Chapter 6 — Storage and Packaging](06_Storage_and_Packaging/README.md)
+
+Recovered ZIP packages were CRC-tested and every archived PNG was decoded. Page numbering was read using OCR, with composite and ambiguous variants visually checked. This recovery does not constitute a new scientific review of every claim. Source book photographs and presenter video packages are outside this public image archive.

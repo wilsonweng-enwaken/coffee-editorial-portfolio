@@ -1,0 +1,115 @@
+COFFEE SCIENCE — SECTIONS 3.11.9–3.11.11
+References and source notes
+Prepared: 20 November 2026
+
+SCOPE
+15 square Instagram cards covering all five lipid subsections, volatile constituents and all three contaminant groups. Based on the supplied photographs of pages 156–166. Cards paraphrase and synthesize the material; they do not reproduce the photographed pages or chemical figures.
+
+BASE BOOK
+Illy, A., & Viani, R. (editors). (2005).
+Espresso Coffee: The Science of Quality. Second edition. Elsevier Academic Press.
+Sections 3.11.9–3.11.11, pp. 156–166.
+Composition: I. Kölling-Speer and K. Speer.
+Mycotoxins (§3.11.11.1): R. Viani.
+PAHs and pesticide residues (§§3.11.11.2–3): I. Kölling-Speer and K. Speer.
+
+CARD MAP
+01 — Lipids, aroma and contaminants: overview; Arabica/Robusta lipid averages.
+02 — Composition of the lipid fraction: Table 3.18.
+03 — Fatty acids: §3.11.9.1 plus Moon et al. (2022).
+04 — Diterpenes and authenticity: §3.11.9.2 plus Portaluri et al. (2020).
+05 — Sterols: §3.11.9.3 and Table 3.20.
+06 — Tocopherols: §3.11.9.4 plus Ismaiel et al. (2023).
+07 — Coffee wax: §3.11.9.5.
+08 — Volatile compounds: §3.11.10 plus Vezzulli et al. (2023).
+09 — Contaminant groups: overview of §3.11.11.
+10 — Ochratoxin A: §3.11.11.1 and EU product limits.
+11 — Prevention and rewetting: §3.11.11.1 and Codex CXC 69-2009.
+12 — PAHs: §3.11.11.2 plus Huang et al. (2023).
+13 — Pesticide residues: §3.11.11.3 and European Commission guidance.
+14–15 — Reference cards.
+
+NEWER PRIMARY RESEARCH
+
+1. Moon, S. A., Wongsakul, S., Kitazawa, H., & Saengrayap, R. (2022).
+Lipid Oxidation Changes of Arabica Green Coffee Beans during Accelerated Storage with Different Packaging Types.
+Foods, 11(19), 3040.
+https://doi.org/10.3390/foods11193040
+https://www.mdpi.com/2304-8158/11/19/3040
+Used on card 03.
+Scope: Thai Arabica under accelerated storage for 20 days, at 30, 40 or 50°C and 50% relative humidity. Packaging performance is specific to those experimental conditions; it is not a direct prediction of a normal storage lifespan.
+
+2. Portaluri, V., Thomas, F., Guyader, S., Jamin, E., Bertrand, B., Remaud, G. S., Schievano, E., Mammi, S., Guercia, E., & Navarini, L. (2020).
+Limited genotypic and geographic variability of 16-O-methylated diterpene content in Coffea arabica green beans.
+Food Chemistry, 329, 127129.
+https://doi.org/10.1016/j.foodchem.2020.127129
+https://pubmed.ncbi.nlm.nih.gov/32497844/
+Used on card 04.
+Scope: 248 green Arabica samples. The analysis quantified 16-O-methylated diterpenes as a mixture. Low natural Arabica concentrations qualify the book’s absolute-absence claim without removing the compounds’ value as concentration-based Robusta markers.
+
+3. Ismaiel, L., Fanesi, B., Kuhalskaya, A., Barp, L., Moret, S., Pacetti, D., & Lucci, P. (2023).
+The Determination of Triacylglycerols and Tocopherols Using UHPLC–CAD/FLD Methods for Assessing the Authenticity of Coffee Beans.
+Foods, 12(23), 4197.
+https://doi.org/10.3390/foods12234197
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10706131/
+Used on card 06.
+Scope: combined lipid profiles distinguished the sampled species and showed variation among origins. These are analytical findings from the study’s samples, not a universal nutritional or origin-certification rule.
+
+4. Vezzulli, F., Lambri, M., & Bertuzzi, T. (2023).
+Volatile Compounds in Green and Roasted Arabica Specialty Coffee: Discrimination of Origins, Post-Harvesting Processes, and Roasting Level.
+Foods, 12(3), 489.
+https://doi.org/10.3390/foods12030489
+https://www.mdpi.com/2304-8158/12/3/489
+Used on card 08.
+Scope: 46 specialty Arabica lots, green and at three roast levels, analyzed using headspace extraction and gas chromatography–mass spectrometry. A volatile profile is not itself a sensory quality score.
+
+5. Huang, Y.-F., Liao, P.-L., Lin, Y.-J., Huang, S.-H., Wu, Y.-H. S., Teng, C.-F., & Yang, D.-J. (2023).
+Assessment of various conditions for the simultaneous determination of US EPA and EU priority PAHs in coffee samples and their PAHs consumption risk.
+Food Research International, 169, 112947.
+https://doi.org/10.1016/j.foodres.2023.112947
+https://pubmed.ncbi.nlm.nih.gov/37254371/
+Used on card 12.
+Scope: tested coffee and brewing conditions. Measured PAH content and transfer varied with processing; the findings should not be generalized into a safety ranking for every light or dark roast.
+
+OFFICIAL GUIDANCE AND REGULATORY REFERENCES
+
+6. FAO / WHO Codex Alimentarius. CXC 69-2009.
+Code of Practice for the Prevention and Reduction of Ochratoxin A Contamination in Coffee.
+Official code directory:
+https://www.fao.org/fao-who-codexalimentarius/codex-texts/codes-of-practice/en/
+Official document:
+https://www.fao.org/fao-who-codexalimentarius/sh-proxy/fr/?lnk=1&url=https%253A%252F%252Fworkspace.fao.org%252Fsites%252Fcodex%252FStandards%252FCXC%2B69-2009%252FCXC_069e.pdf
+Used on cards 09 and 11.
+Focus: preventive controls across drying, storage and transport, particularly avoiding rewetting and condensation. This is a code of practice; a moisture target alone cannot certify that a lot has no pre-existing OTA.
+
+7. Commission Regulation (EU) 2023/915, Annex I, entries 1.2.14–1.2.15.
+Current consolidated text verified: 19 August 2026.
+https://eur-lex.europa.eu/eli/reg/2023/915/eng
+https://eur-lex.europa.eu/eli/reg/2023/915/2026-08-19/eng
+Used on card 10.
+Ochratoxin A maximum levels: 3.0 micrograms/kg for roasted coffee beans and ground roasted coffee excluding soluble coffee; 5.0 micrograms/kg for soluble coffee. These are product-specific EU limits, not universal green-coffee targets or beverage concentrations. Consult the applicable legal acts for compliance decisions.
+
+8. European Commission — Maximum Residue Levels and EU Pesticides Database.
+https://food.ec.europa.eu/plants/pesticides/maximum-residue-levels_en
+https://food.ec.europa.eu/plants/pesticides/eu-pesticides-database_en
+Used on card 13.
+MRLs are specific to pesticide and product. Database entries help locate relevant requirements; the applicable published legal text is authoritative. The carousel does not assign one universal pesticide limit to coffee.
+
+EDITORIAL ACCURACY NOTES
+
+• Approximate Arabica 15% / Robusta 10% lipid values refer to bean composition. Extraction yields also depend on the analytical method.
+• Table 3.18 values are percentages of TOTAL LIPIDS. The historical averages and ranges were not normalized into a 100% pie chart.
+• Table 3.20 describes the distribution WITHIN DESMETHYLSTEROLS. The β-sitosterol values are not percentages of whole beans or total oil.
+• The book’s α-tocopherol range is 89–188 mg/kg OIL. The printed β + γ range on p. 161 appears malformed (“252–53 mg/kg oil”) and was omitted rather than guessed.
+• Wax at 2–3% refers to TOTAL LIPIDS.
+• “Long-chain fatty-acid 5-hydroxytryptamides” is used for C-5-HT, matching the depicted structures; the book’s “carbonic acid” wording was not carried forward.
+• The book’s approximately 180 green-coffee volatiles is explicitly presented as a historical count.
+• The pesticide non-detection result concerns the 1988 study cited in the book, its samples and its tested substances. The original Cetinkaya paper was not independently re-analyzed.
+• Historical examples of problematic sack oils were not presented as a description of all current coffee packaging.
+• Updated research and legal context are marked separately from the book’s findings.
+• No specific batch of coffee was tested for this carousel.
+
+POSTING
+Use the numbered PNGs in order. Reference cards 14–15 are part of the series.
+The caption is in Instagram_caption.txt.
+

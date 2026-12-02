@@ -1,0 +1,996 @@
+[
+  {
+    "section": "2.3.5",
+    "version": "20261104",
+    "file_count": 5,
+    "printed_total": null,
+    "unique_printed_indices": [],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "UNNUMBERED_SOURCE_SET",
+    "note": "All observed source files recovered; no printed index/total sequence to verify.",
+    "files": [
+      "02_The_Plant/2.3_Agronomy/2.3.5_Agronomy_Across_Origins/Images/20261104/01_2634.png",
+      "02_The_Plant/2.3_Agronomy/2.3.5_Agronomy_Across_Origins/Images/20261104/02_cfac.png",
+      "02_The_Plant/2.3_Agronomy/2.3.5_Agronomy_Across_Origins/Images/20261104/03_efe4.png",
+      "02_The_Plant/2.3_Agronomy/2.3.5_Agronomy_Across_Origins/Images/20261104/04_e028.png",
+      "02_The_Plant/2.3_Agronomy/2.3.5_Agronomy_Across_Origins/Images/20261104/05_9cbc.png"
+    ]
+  },
+  {
+    "section": "2.unassigned",
+    "version": "20261105",
+    "file_count": 4,
+    "printed_total": null,
+    "unique_printed_indices": [],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "UNNUMBERED_SOURCE_SET",
+    "note": "All observed source files recovered; no printed index/total sequence to verify.",
+    "files": [
+      "02_The_Plant/Unassigned_20261105/Images/20261105/01_2e2c.png",
+      "02_The_Plant/Unassigned_20261105/Images/20261105/02_5ecc.png",
+      "02_The_Plant/Unassigned_20261105/Images/20261105/03_fe88.png",
+      "02_The_Plant/Unassigned_20261105/Images/20261105/04_f904.png"
+    ]
+  },
+  {
+    "section": "2.4",
+    "version": "20261106 / numbered_carousel",
+    "file_count": 1,
+    "printed_total": 7,
+    "unique_printed_indices": [
+      1
+    ],
+    "missing_indices": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "duplicate_indices": [],
+    "status": "INCOMPLETE_NUMBERED",
+    "note": "Missing page numbers or repeated cover variants; not a complete carousel.",
+    "files": [
+      "02_The_Plant/2.4_Biochemical_Ecology/Images/20261106/01_5430.png"
+    ]
+  },
+  {
+    "section": "2.4",
+    "version": "20261106 / overview",
+    "file_count": 1,
+    "printed_total": null,
+    "unique_printed_indices": [],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "UNNUMBERED_SOURCE_SET",
+    "note": "All observed source files recovered; no printed index/total sequence to verify.",
+    "files": [
+      "02_The_Plant/2.4_Biochemical_Ecology/Images/20261106/02_6f5c.png"
+    ]
+  },
+  {
+    "section": "2.5",
+    "version": "20261107_Initial / composite_55cc",
+    "file_count": 1,
+    "printed_total": 5,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_COMPOSITE",
+    "note": "Numbered panels are contained in one original image; standalone page files were not supplied. This is not a separate-page carousel.",
+    "files": [
+      "02_The_Plant/2.5_Molecular_Genetics/Images/20261107_Initial/01_55cc.png"
+    ]
+  },
+  {
+    "section": "2.5",
+    "version": "20261107_Expanded / composite_5538",
+    "file_count": 1,
+    "printed_total": 5,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_COMPOSITE",
+    "note": "Numbered panels are contained in one original image; standalone page files were not supplied. This is not a separate-page carousel.",
+    "files": [
+      "02_The_Plant/2.5_Molecular_Genetics/Images/20261107_Expanded/01_5538.png"
+    ]
+  },
+  {
+    "section": "2.5",
+    "version": "20261107_Expanded / composite_4854",
+    "file_count": 1,
+    "printed_total": 5,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_COMPOSITE",
+    "note": "Numbered panels are contained in one original image; standalone page files were not supplied. This is not a separate-page carousel.",
+    "files": [
+      "02_The_Plant/2.5_Molecular_Genetics/Images/20261107_Expanded/02_4854.png"
+    ]
+  },
+  {
+    "section": "2.5",
+    "version": "20261107_Expanded / composite_6af8",
+    "file_count": 1,
+    "printed_total": 5,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_COMPOSITE",
+    "note": "Numbered panels are contained in one original image; standalone page files were not supplied. This is not a separate-page carousel.",
+    "files": [
+      "02_The_Plant/2.5_Molecular_Genetics/Images/20261107_Expanded/03_6af8.png"
+    ]
+  },
+  {
+    "section": "2.5",
+    "version": "20261107_Expanded / composite_e874",
+    "file_count": 1,
+    "printed_total": 5,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_COMPOSITE",
+    "note": "Numbered panels are contained in one original image; standalone page files were not supplied. This is not a separate-page carousel.",
+    "files": [
+      "02_The_Plant/2.5_Molecular_Genetics/Images/20261107_Expanded/04_e874.png"
+    ]
+  },
+  {
+    "section": "3.1-3.2",
+    "version": "20261109",
+    "file_count": 5,
+    "printed_total": 5,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_NUMBERED",
+    "note": "Every printed index from 1 through the printed total is present exactly once.",
+    "files": [
+      "03_The_Raw_Bean/Combined_Series/3.1-3.2/Images/20261109/01_4534.png",
+      "03_The_Raw_Bean/Combined_Series/3.1-3.2/Images/20261109/02_a388.png",
+      "03_The_Raw_Bean/Combined_Series/3.1-3.2/Images/20261109/03_4210.png",
+      "03_The_Raw_Bean/Combined_Series/3.1-3.2/Images/20261109/04_0e64.png",
+      "03_The_Raw_Bean/Combined_Series/3.1-3.2/Images/20261109/05_443c.png"
+    ]
+  },
+  {
+    "section": "3.processing",
+    "version": "20261110_Drying_Preview / supplemental",
+    "file_count": 1,
+    "printed_total": null,
+    "unique_printed_indices": [],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "UNNUMBERED_SOURCE_SET",
+    "note": "All observed source files recovered; no printed index/total sequence to verify.",
+    "files": [
+      "03_The_Raw_Bean/Processing_Harvest_Number_Unconfirmed/Images/20261110_Drying_Preview/01_73c0.png"
+    ]
+  },
+  {
+    "section": "3.processing",
+    "version": "20261110_Processing / five_page_carousel",
+    "file_count": 5,
+    "printed_total": 5,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_NUMBERED",
+    "note": "Every printed index from 1 through the printed total is present exactly once.",
+    "files": [
+      "03_The_Raw_Bean/Processing_Harvest_Number_Unconfirmed/Images/20261110_Processing/01_241c.png",
+      "03_The_Raw_Bean/Processing_Harvest_Number_Unconfirmed/Images/20261110_Processing/02_b44c.png",
+      "03_The_Raw_Bean/Processing_Harvest_Number_Unconfirmed/Images/20261110_Processing/03_f308.png",
+      "03_The_Raw_Bean/Processing_Harvest_Number_Unconfirmed/Images/20261110_Processing/05_3154.png",
+      "03_The_Raw_Bean/Processing_Harvest_Number_Unconfirmed/Images/20261110_Processing/04_a2c0.png"
+    ]
+  },
+  {
+    "section": "3.processing",
+    "version": "20261110_Processing / two_page_cover_variants",
+    "file_count": 2,
+    "printed_total": 2,
+    "unique_printed_indices": [
+      1
+    ],
+    "missing_indices": [
+      2
+    ],
+    "duplicate_indices": [
+      1
+    ],
+    "status": "INCOMPLETE_NUMBERED",
+    "note": "Missing page numbers or repeated cover variants; not a complete carousel.",
+    "files": [
+      "03_The_Raw_Bean/Processing_Harvest_Number_Unconfirmed/Images/20261110_Processing/06_31b8.png",
+      "03_The_Raw_Bean/Processing_Harvest_Number_Unconfirmed/Images/20261110_Processing/11_e9d8.png"
+    ]
+  },
+  {
+    "section": "3.processing",
+    "version": "20261110_Processing / composite_b01c",
+    "file_count": 1,
+    "printed_total": 6,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_COMPOSITE",
+    "note": "Numbered panels are contained in one original image; standalone page files were not supplied. This is not a separate-page carousel.",
+    "files": [
+      "03_The_Raw_Bean/Processing_Harvest_Number_Unconfirmed/Images/20261110_Processing/07_b01c.png"
+    ]
+  },
+  {
+    "section": "3.processing",
+    "version": "20261110_Processing / supplemental",
+    "file_count": 4,
+    "printed_total": null,
+    "unique_printed_indices": [],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "UNNUMBERED_SOURCE_SET",
+    "note": "All observed source files recovered; no printed index/total sequence to verify.",
+    "files": [
+      "03_The_Raw_Bean/Processing_Harvest_Number_Unconfirmed/Images/20261110_Processing/08_7c10.png",
+      "03_The_Raw_Bean/Processing_Harvest_Number_Unconfirmed/Images/20261110_Processing/10_1838.png",
+      "03_The_Raw_Bean/Processing_Harvest_Number_Unconfirmed/Images/20261110_Processing/12_d43c.png",
+      "03_The_Raw_Bean/Processing_Harvest_Number_Unconfirmed/Images/20261110_Processing/14_92f8.png"
+    ]
+  },
+  {
+    "section": "3.processing",
+    "version": "20261110_Processing / composite_0a60",
+    "file_count": 1,
+    "printed_total": 6,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_COMPOSITE",
+    "note": "Numbered panels are contained in one original image; standalone page files were not supplied. This is not a separate-page carousel.",
+    "files": [
+      "03_The_Raw_Bean/Processing_Harvest_Number_Unconfirmed/Images/20261110_Processing/09_0a60.png"
+    ]
+  },
+  {
+    "section": "3.processing",
+    "version": "20261110_Processing / composite_180c",
+    "file_count": 1,
+    "printed_total": 4,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_COMPOSITE",
+    "note": "Numbered panels are contained in one original image; standalone page files were not supplied. This is not a separate-page carousel.",
+    "files": [
+      "03_The_Raw_Bean/Processing_Harvest_Number_Unconfirmed/Images/20261110_Processing/13_180c.png"
+    ]
+  },
+  {
+    "section": "3.4",
+    "version": "20261110_Drying",
+    "file_count": 5,
+    "printed_total": 5,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_NUMBERED",
+    "note": "Every printed index from 1 through the printed total is present exactly once.",
+    "files": [
+      "03_The_Raw_Bean/3.4_Drying/Images/20261110_Drying/01_e3b0.png",
+      "03_The_Raw_Bean/3.4_Drying/Images/20261110_Drying/02_7074.png",
+      "03_The_Raw_Bean/3.4_Drying/Images/20261110_Drying/03_1774.png",
+      "03_The_Raw_Bean/3.4_Drying/Images/20261110_Drying/04_f2f8.png",
+      "03_The_Raw_Bean/3.4_Drying/Images/20261110_Drying/05_7420.png"
+    ]
+  },
+  {
+    "section": "3.5",
+    "version": "20261112 / five_page_cover_variants",
+    "file_count": 5,
+    "printed_total": 5,
+    "unique_printed_indices": [
+      1
+    ],
+    "missing_indices": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "duplicate_indices": [
+      1
+    ],
+    "status": "INCOMPLETE_NUMBERED",
+    "note": "Missing page numbers or repeated cover variants; not a complete carousel.",
+    "files": [
+      "03_The_Raw_Bean/3.5_Final_Processing/Images/20261112/01_f07c.png",
+      "03_The_Raw_Bean/3.5_Final_Processing/Images/20261112/03_9798.png",
+      "03_The_Raw_Bean/3.5_Final_Processing/Images/20261112/04_2d9c.png",
+      "03_The_Raw_Bean/3.5_Final_Processing/Images/20261112/05_5234.png",
+      "03_The_Raw_Bean/3.5_Final_Processing/Images/20261112/06_db3c.png"
+    ]
+  },
+  {
+    "section": "3.5",
+    "version": "20261112 / composite_e330",
+    "file_count": 1,
+    "printed_total": 6,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_COMPOSITE",
+    "note": "Numbered panels are contained in one original image; standalone page files were not supplied. This is not a separate-page carousel.",
+    "files": [
+      "03_The_Raw_Bean/3.5_Final_Processing/Images/20261112/02_e330.png"
+    ]
+  },
+  {
+    "section": "3.6",
+    "version": "20261113",
+    "file_count": 6,
+    "printed_total": 6,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_NUMBERED",
+    "note": "Every printed index from 1 through the printed total is present exactly once.",
+    "files": [
+      "03_The_Raw_Bean/3.6_Storage_and_Transport/Images/20261113/01_baec.png",
+      "03_The_Raw_Bean/3.6_Storage_and_Transport/Images/20261113/02_e344.png",
+      "03_The_Raw_Bean/3.6_Storage_and_Transport/Images/20261113/03_004c.png",
+      "03_The_Raw_Bean/3.6_Storage_and_Transport/Images/20261113/04_f958.png",
+      "03_The_Raw_Bean/3.6_Storage_and_Transport/Images/20261113/05_f4dc.png",
+      "03_The_Raw_Bean/3.6_Storage_and_Transport/Images/20261113/06_6fa0.png"
+    ]
+  },
+  {
+    "section": "3.7.1",
+    "version": "20261114_Initial",
+    "file_count": 2,
+    "printed_total": null,
+    "unique_printed_indices": [],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "UNNUMBERED_SOURCE_SET",
+    "note": "All observed source files recovered; no printed index/total sequence to verify.",
+    "files": [
+      "03_The_Raw_Bean/3.7_Defects/3.7.1_Characterization/Images/20261114_Initial/01_c6cc.png",
+      "03_The_Raw_Bean/3.7_Defects/3.7.1_Characterization/Images/20261114_Initial/02_2970.png"
+    ]
+  },
+  {
+    "section": "3.7.1",
+    "version": "20261114_Table",
+    "file_count": 1,
+    "printed_total": null,
+    "unique_printed_indices": [],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "UNNUMBERED_SOURCE_SET",
+    "note": "All observed source files recovered; no printed index/total sequence to verify.",
+    "files": [
+      "03_The_Raw_Bean/3.7_Defects/3.7.1_Characterization/Images/20261114_Table/01_86ec.png"
+    ]
+  },
+  {
+    "section": "3.7.1",
+    "version": "20261114_Expanded",
+    "file_count": 5,
+    "printed_total": 5,
+    "unique_printed_indices": [
+      2
+    ],
+    "missing_indices": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "duplicate_indices": [],
+    "status": "NUMBERING_INCONSISTENT",
+    "note": "Five files cover an overview and categories 1\u20135, with categories 4\u20135 combined. Only the category-2 card prints 2/5. Page order cannot be certified from consistent labels.",
+    "files": [
+      "03_The_Raw_Bean/3.7_Defects/3.7.1_Characterization/Images/20261114_Expanded/01_bae0.png",
+      "03_The_Raw_Bean/3.7_Defects/3.7.1_Characterization/Images/20261114_Expanded/02_8628.png",
+      "03_The_Raw_Bean/3.7_Defects/3.7.1_Characterization/Images/20261114_Expanded/04_c164.png",
+      "03_The_Raw_Bean/3.7_Defects/3.7.1_Characterization/Images/20261114_Expanded/05_662c.png",
+      "03_The_Raw_Bean/3.7_Defects/3.7.1_Characterization/Images/20261114_Expanded/03_9238.png"
+    ]
+  },
+  {
+    "section": "3.7.2",
+    "version": "20261116",
+    "file_count": 6,
+    "printed_total": null,
+    "unique_printed_indices": [],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "UNNUMBERED_SOURCE_SET",
+    "note": "All observed source files recovered; no printed index/total sequence to verify.",
+    "files": [
+      "03_The_Raw_Bean/3.7_Defects/3.7.2_Individual_Defects/Images/20261116/01_74e0.png",
+      "03_The_Raw_Bean/3.7_Defects/3.7.2_Individual_Defects/Images/20261116/02_c804.png",
+      "03_The_Raw_Bean/3.7_Defects/3.7.2_Individual_Defects/Images/20261116/03_cdc8.png",
+      "03_The_Raw_Bean/3.7_Defects/3.7.2_Individual_Defects/Images/20261116/04_2e28.png",
+      "03_The_Raw_Bean/3.7_Defects/3.7.2_Individual_Defects/Images/20261116/05_d908.png",
+      "03_The_Raw_Bean/3.7_Defects/3.7.2_Individual_Defects/Images/20261116/06_8364.png"
+    ]
+  },
+  {
+    "section": "3.8",
+    "version": "20261117",
+    "file_count": 6,
+    "printed_total": null,
+    "unique_printed_indices": [],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "UNNUMBERED_SOURCE_SET",
+    "note": "All observed source files recovered; no printed index/total sequence to verify.",
+    "files": [
+      "03_The_Raw_Bean/3.8_Quality/Images/20261117/01_ad4c.png",
+      "03_The_Raw_Bean/3.8_Quality/Images/20261117/02_d1fc.png",
+      "03_The_Raw_Bean/3.8_Quality/Images/20261117/03_f140.png",
+      "03_The_Raw_Bean/3.8_Quality/Images/20261117/04_d120.png",
+      "03_The_Raw_Bean/3.8_Quality/Images/20261117/05_af34.png",
+      "03_The_Raw_Bean/3.8_Quality/Images/20261117/06_a13c.png"
+    ]
+  },
+  {
+    "section": "3.9-3.10",
+    "version": "20261118",
+    "file_count": 6,
+    "printed_total": null,
+    "unique_printed_indices": [],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "UNNUMBERED_SOURCE_SET",
+    "note": "All observed source files recovered; no printed index/total sequence to verify.",
+    "files": [
+      "03_The_Raw_Bean/Combined_Series/3.9-3.10/Images/20261118/01_aa38.png",
+      "03_The_Raw_Bean/Combined_Series/3.9-3.10/Images/20261118/02_cdec.png",
+      "03_The_Raw_Bean/Combined_Series/3.9-3.10/Images/20261118/03_699c.png",
+      "03_The_Raw_Bean/Combined_Series/3.9-3.10/Images/20261118/04_3358.png",
+      "03_The_Raw_Bean/Combined_Series/3.9-3.10/Images/20261118/05_8844.png",
+      "03_The_Raw_Bean/Combined_Series/3.9-3.10/Images/20261118/06_8800.png"
+    ]
+  },
+  {
+    "section": "3.11.1-3.11.8",
+    "version": "20261119",
+    "file_count": 12,
+    "printed_total": 12,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_NUMBERED",
+    "note": "Every printed index from 1 through the printed total is present exactly once.",
+    "files": [
+      "03_The_Raw_Bean/Combined_Series/3.11.1-3.11.8/Images/20261119/01_edd0.png",
+      "03_The_Raw_Bean/Combined_Series/3.11.1-3.11.8/Images/20261119/02_f8cc.png",
+      "03_The_Raw_Bean/Combined_Series/3.11.1-3.11.8/Images/20261119/03_96f0.png",
+      "03_The_Raw_Bean/Combined_Series/3.11.1-3.11.8/Images/20261119/04_f108.png",
+      "03_The_Raw_Bean/Combined_Series/3.11.1-3.11.8/Images/20261119/05_2b3c.png",
+      "03_The_Raw_Bean/Combined_Series/3.11.1-3.11.8/Images/20261119/06_3cd8.png",
+      "03_The_Raw_Bean/Combined_Series/3.11.1-3.11.8/Images/20261119/07_3098.png",
+      "03_The_Raw_Bean/Combined_Series/3.11.1-3.11.8/Images/20261119/08_25a0.png",
+      "03_The_Raw_Bean/Combined_Series/3.11.1-3.11.8/Images/20261119/09_82b4.png",
+      "03_The_Raw_Bean/Combined_Series/3.11.1-3.11.8/Images/20261119/10_2b98.png",
+      "03_The_Raw_Bean/Combined_Series/3.11.1-3.11.8/Images/20261119/11_246c.png",
+      "03_The_Raw_Bean/Combined_Series/3.11.1-3.11.8/Images/20261119/12_3474.png"
+    ]
+  },
+  {
+    "section": "5.3-5.4",
+    "version": "20261128",
+    "file_count": 8,
+    "printed_total": 8,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_NUMBERED",
+    "note": "Every printed index from 1 through the printed total is present exactly once.",
+    "files": [
+      "05_Grinding/Combined_Series/5.3-5.4/Images/20261128/01_0a14.png",
+      "05_Grinding/Combined_Series/5.3-5.4/Images/20261128/02_0b3c.png",
+      "05_Grinding/Combined_Series/5.3-5.4/Images/20261128/03_c57c.png",
+      "05_Grinding/Combined_Series/5.3-5.4/Images/20261128/04_41ec.png",
+      "05_Grinding/Combined_Series/5.3-5.4/Images/20261128/05_e77c.png",
+      "05_Grinding/Combined_Series/5.3-5.4/Images/20261128/06_169c.png",
+      "05_Grinding/Combined_Series/5.3-5.4/Images/20261128/07_8590.png",
+      "05_Grinding/Combined_Series/5.3-5.4/Images/20261128/08_f98c.png"
+    ]
+  },
+  {
+    "section": "5.5",
+    "version": "20261201",
+    "file_count": 6,
+    "printed_total": 6,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_NUMBERED",
+    "note": "Every printed index from 1 through the printed total is present exactly once.",
+    "files": [
+      "05_Grinding/5.5_Physico_Chemical_Modifications/Images/20261201/01_b750.png",
+      "05_Grinding/5.5_Physico_Chemical_Modifications/Images/20261201/02_5424.png",
+      "05_Grinding/5.5_Physico_Chemical_Modifications/Images/20261201/03_f660.png",
+      "05_Grinding/5.5_Physico_Chemical_Modifications/Images/20261201/04_f0a0.png",
+      "05_Grinding/5.5_Physico_Chemical_Modifications/Images/20261201/05_c00c.png",
+      "05_Grinding/5.5_Physico_Chemical_Modifications/Images/20261201/06_5a08.png"
+    ]
+  },
+  {
+    "section": "6.1",
+    "version": "20261202",
+    "file_count": 6,
+    "printed_total": 6,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_NUMBERED",
+    "note": "Every printed index from 1 through the printed total is present exactly once.",
+    "files": [
+      "06_Storage_and_Packaging/6.1_Physico_Chemical_Changes/Images/20261202/01_ed68.png",
+      "06_Storage_and_Packaging/6.1_Physico_Chemical_Changes/Images/20261202/02_bac4.png",
+      "06_Storage_and_Packaging/6.1_Physico_Chemical_Changes/Images/20261202/03_5bf8.png",
+      "06_Storage_and_Packaging/6.1_Physico_Chemical_Changes/Images/20261202/04_cd18.png",
+      "06_Storage_and_Packaging/6.1_Physico_Chemical_Changes/Images/20261202/05_51e0.png",
+      "06_Storage_and_Packaging/6.1_Physico_Chemical_Changes/Images/20261202/06_ca88.png"
+    ]
+  },
+  {
+    "section": "3.11.9-3.11.11",
+    "version": "20261120_Package",
+    "file_count": 15,
+    "printed_total": 15,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_NUMBERED",
+    "note": "Every printed index from 1 through the printed total is present exactly once.",
+    "files": [
+      "03_The_Raw_Bean/Combined_Series/3.11.9-3.11.11/Images/20261120_Package/01_oils_aroma_and_contaminants.png",
+      "03_The_Raw_Bean/Combined_Series/3.11.9-3.11.11/Images/20261120_Package/02_coffee_oil_composition.png",
+      "03_The_Raw_Bean/Combined_Series/3.11.9-3.11.11/Images/20261120_Package/03_fatty_acids_and_storage.png",
+      "03_The_Raw_Bean/Combined_Series/3.11.9-3.11.11/Images/20261120_Package/04_diterpenes_and_authenticity.png",
+      "03_The_Raw_Bean/Combined_Series/3.11.9-3.11.11/Images/20261120_Package/05_plant_sterols.png",
+      "03_The_Raw_Bean/Combined_Series/3.11.9-3.11.11/Images/20261120_Package/06_tocopherols.png",
+      "03_The_Raw_Bean/Combined_Series/3.11.9-3.11.11/Images/20261120_Package/07_coffee_wax.png",
+      "03_The_Raw_Bean/Combined_Series/3.11.9-3.11.11/Images/20261120_Package/08_green_coffee_volatiles.png",
+      "03_The_Raw_Bean/Combined_Series/3.11.9-3.11.11/Images/20261120_Package/09_three_contaminant_groups.png",
+      "03_The_Raw_Bean/Combined_Series/3.11.9-3.11.11/Images/20261120_Package/10_ochratoxin_a.png",
+      "03_The_Raw_Bean/Combined_Series/3.11.9-3.11.11/Images/20261120_Package/11_preventing_mold_and_rewetting.png",
+      "03_The_Raw_Bean/Combined_Series/3.11.9-3.11.11/Images/20261120_Package/12_pahs.png",
+      "03_The_Raw_Bean/Combined_Series/3.11.9-3.11.11/Images/20261120_Package/13_pesticide_residues.png",
+      "03_The_Raw_Bean/Combined_Series/3.11.9-3.11.11/Images/20261120_Package/14_references_composition.png",
+      "03_The_Raw_Bean/Combined_Series/3.11.9-3.11.11/Images/20261120_Package/15_references_contaminants.png"
+    ]
+  },
+  {
+    "section": "4.1",
+    "version": "20261121_Package",
+    "file_count": 14,
+    "printed_total": 14,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_NUMBERED",
+    "note": "Every printed index from 1 through the printed total is present exactly once.",
+    "files": [
+      "04_Roasting/4.1_The_Process/Images/20261121_Package/01_roasting_heat_moisture_and_change.png",
+      "04_Roasting/4.1_The_Process/Images/20261121_Package/02_heat_in_gases_out.png",
+      "04_Roasting/4.1_The_Process/Images/20261121_Package/03_one_bean_many_temperatures.png",
+      "04_Roasting/4.1_The_Process/Images/20261121_Package/04_water_absorbs_heat.png",
+      "04_Roasting/4.1_The_Process/Images/20261121_Package/05_pressure_swelling_and_cracks.png",
+      "04_Roasting/4.1_The_Process/Images/20261121_Package/06_physical_transformation.png",
+      "04_Roasting/4.1_The_Process/Images/20261121_Package/07_understanding_volume_expansion.png",
+      "04_Roasting/4.1_The_Process/Images/20261121_Package/08_two_types_of_roast_loss.png",
+      "04_Roasting/4.1_The_Process/Images/20261121_Package/09_evaporation_and_reaction_energy.png",
+      "04_Roasting/4.1_The_Process/Images/20261121_Package/10_time_colour_and_flavour.png",
+      "04_Roasting/4.1_The_Process/Images/20261121_Package/11_cooling_completes_the_roast.png",
+      "04_Roasting/4.1_The_Process/Images/20261121_Package/12_a_better_roast_log.png",
+      "04_Roasting/4.1_The_Process/Images/20261121_Package/13_reading_the_books_figures.png",
+      "04_Roasting/4.1_The_Process/Images/20261121_Package/14_research_references.png"
+    ]
+  },
+  {
+    "section": "4.2",
+    "version": "20261123_Package",
+    "file_count": 16,
+    "printed_total": 16,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_NUMBERED",
+    "note": "Every printed index from 1 through the printed total is present exactly once.",
+    "files": [
+      "04_Roasting/4.2_Roasting_Techniques/Images/20261123_Package/01_roasting_techniques.png",
+      "04_Roasting/4.2_Roasting_Techniques/Images/20261123_Package/02_mechanical_bean_movement.png",
+      "04_Roasting/4.2_Roasting_Techniques/Images/20261123_Package/03_gas_driven_bean_movement.png",
+      "04_Roasting/4.2_Roasting_Techniques/Images/20261123_Package/04_historical_mechanical_roaster_ranges.png",
+      "04_Roasting/4.2_Roasting_Techniques/Images/20261123_Package/05_historical_gas_bed_roaster_ranges.png",
+      "04_Roasting/4.2_Roasting_Techniques/Images/20261123_Package/06_batch_and_continuous_roasting.png",
+      "04_Roasting/4.2_Roasting_Techniques/Images/20261123_Package/07_exhaust_cleaning_and_heat_recovery.png",
+      "04_Roasting/4.2_Roasting_Techniques/Images/20261123_Package/08_energy_balance_and_specific_energy.png",
+      "04_Roasting/4.2_Roasting_Techniques/Images/20261123_Package/09_heat_transfer_rate.png",
+      "04_Roasting/4.2_Roasting_Techniques/Images/20261123_Package/10_airflow_and_heat_transfer_limits.png",
+      "04_Roasting/4.2_Roasting_Techniques/Images/20261123_Package/11_fast_and_slow_roasting.png",
+      "04_Roasting/4.2_Roasting_Techniques/Images/20261123_Package/12_high_yield_roasting_numbers.png",
+      "04_Roasting/4.2_Roasting_Techniques/Images/20261123_Package/13_speed_colour_and_flavour.png",
+      "04_Roasting/4.2_Roasting_Techniques/Images/20261123_Package/14_electric_heat_and_calibrated_models.png",
+      "04_Roasting/4.2_Roasting_Techniques/Images/20261123_Package/15_book_reference_and_figure_guide.png",
+      "04_Roasting/4.2_Roasting_Techniques/Images/20261123_Package/16_research_and_equipment_references.png"
+    ]
+  },
+  {
+    "section": "4.3",
+    "version": "20261124_Package",
+    "file_count": 18,
+    "printed_total": 18,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_NUMBERED",
+    "note": "Every printed index from 1 through the printed total is present exactly once.",
+    "files": [
+      "04_Roasting/4.3_Changes_Produced_by_Roasting/Images/20261124_Package/01_changes_produced_by_roasting.png",
+      "04_Roasting/4.3_Changes_Produced_by_Roasting/Images/20261124_Package/02_bean_structure_and_porosity.png",
+      "04_Roasting/4.3_Changes_Produced_by_Roasting/Images/20261124_Package/03_volume_density_and_moisture.png",
+      "04_Roasting/4.3_Changes_Produced_by_Roasting/Images/20261124_Package/04_historical_temperature_bands.png",
+      "04_Roasting/4.3_Changes_Produced_by_Roasting/Images/20261124_Package/05_total_and_organic_roast_loss.png",
+      "04_Roasting/4.3_Changes_Produced_by_Roasting/Images/20261124_Package/06_carbon_dioxide_and_degassing.png",
+      "04_Roasting/4.3_Changes_Produced_by_Roasting/Images/20261124_Package/07_maillard_reaction_network.png",
+      "04_Roasting/4.3_Changes_Produced_by_Roasting/Images/20261124_Package/08_carbohydrates_and_sugars.png",
+      "04_Roasting/4.3_Changes_Produced_by_Roasting/Images/20261124_Package/09_lipids_and_surface_oil.png",
+      "04_Roasting/4.3_Changes_Produced_by_Roasting/Images/20261124_Package/10_proteins_and_amino_nitrogen.png",
+      "04_Roasting/4.3_Changes_Produced_by_Roasting/Images/20261124_Package/11_chlorogenic_acids_and_bitterness.png",
+      "04_Roasting/4.3_Changes_Produced_by_Roasting/Images/20261124_Package/12_acids_ph_and_sourness.png",
+      "04_Roasting/4.3_Changes_Produced_by_Roasting/Images/20261124_Package/13_caffeine_roast_and_brew.png",
+      "04_Roasting/4.3_Changes_Produced_by_Roasting/Images/20261124_Package/14_trigonelline_transformation.png",
+      "04_Roasting/4.3_Changes_Produced_by_Roasting/Images/20261124_Package/15_minerals_and_mass_basis.png",
+      "04_Roasting/4.3_Changes_Produced_by_Roasting/Images/20261124_Package/16_what_to_record_in_a_roast.png",
+      "04_Roasting/4.3_Changes_Produced_by_Roasting/Images/20261124_Package/17_book_reference_and_figure_guide.png",
+      "04_Roasting/4.3_Changes_Produced_by_Roasting/Images/20261124_Package/18_research_and_source_notes.png"
+    ]
+  },
+  {
+    "section": "4.4",
+    "version": "20261125_Package",
+    "file_count": 18,
+    "printed_total": 18,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_NUMBERED",
+    "note": "Every printed index from 1 through the printed total is present exactly once.",
+    "files": [
+      "04_Roasting/4.4_Volatile_Aroma_Compounds/Images/20261125_Package/01_volatile_aroma_compounds.png",
+      "04_Roasting/4.4_Volatile_Aroma_Compounds/Images/20261125_Package/02_many_volatiles_fewer_key_odorants.png",
+      "04_Roasting/4.4_Volatile_Aroma_Compounds/Images/20261125_Package/03_aroma_precursors_and_green_quality.png",
+      "04_Roasting/4.4_Volatile_Aroma_Compounds/Images/20261125_Package/04_sampling_extracts_and_headspace.png",
+      "04_Roasting/4.4_Volatile_Aroma_Compounds/Images/20261125_Package/05_gc_ms_and_gc_olfactometry.png",
+      "04_Roasting/4.4_Volatile_Aroma_Compounds/Images/20261125_Package/06_aroma_extract_dilution_analysis.png",
+      "04_Roasting/4.4_Volatile_Aroma_Compounds/Images/20261125_Package/07_odour_activity_value.png",
+      "04_Roasting/4.4_Volatile_Aroma_Compounds/Images/20261125_Package/08_recombination_and_omission.png",
+      "04_Roasting/4.4_Volatile_Aroma_Compounds/Images/20261125_Package/09_selected_aroma_compounds.png",
+      "04_Roasting/4.4_Volatile_Aroma_Compounds/Images/20261125_Package/10_trace_compounds_and_concentration.png",
+      "04_Roasting/4.4_Volatile_Aroma_Compounds/Images/20261125_Package/11_roast_history_and_aroma_formation.png",
+      "04_Roasting/4.4_Volatile_Aroma_Compounds/Images/20261125_Package/12_brewing_extraction_and_aroma_release.png",
+      "04_Roasting/4.4_Volatile_Aroma_Compounds/Images/20261125_Package/13_milk_aroma_release_and_perception.png",
+      "04_Roasting/4.4_Volatile_Aroma_Compounds/Images/20261125_Package/14_aroma_staling.png",
+      "04_Roasting/4.4_Volatile_Aroma_Compounds/Images/20261125_Package/15_storage_and_freezing.png",
+      "04_Roasting/4.4_Volatile_Aroma_Compounds/Images/20261125_Package/16_an_aroma_comparison_to_try.png",
+      "04_Roasting/4.4_Volatile_Aroma_Compounds/Images/20261125_Package/17_book_reference_and_figure_guide.png",
+      "04_Roasting/4.4_Volatile_Aroma_Compounds/Images/20261125_Package/18_research_and_source_notes.png"
+    ]
+  },
+  {
+    "section": "4.5-4.6",
+    "version": "20261126_Package",
+    "file_count": 18,
+    "printed_total": 18,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_NUMBERED",
+    "note": "Every printed index from 1 through the printed total is present exactly once.",
+    "files": [
+      "04_Roasting/Combined_Series/4.5-4.6/Images/20261126_Package/01_brown_coffee_complex_chemistry.png",
+      "04_Roasting/Combined_Series/4.5-4.6/Images/20261126_Package/02_one_name_many_structures.png",
+      "04_Roasting/Combined_Series/4.5-4.6/Images/20261126_Package/03_how_brown_products_form.png",
+      "04_Roasting/Combined_Series/4.5-4.6/Images/20261126_Package/04_proteins_join_the_reaction.png",
+      "04_Roasting/Combined_Series/4.5-4.6/Images/20261126_Package/05_how_much_is_melanoidin.png",
+      "04_Roasting/Combined_Series/4.5-4.6/Images/20261126_Package/06_crosspy_a_proposed_pathway.png",
+      "04_Roasting/Combined_Series/4.5-4.6/Images/20261126_Package/07_brown_compounds_change_aroma.png",
+      "04_Roasting/Combined_Series/4.5-4.6/Images/20261126_Package/08_antioxidants_in_the_lab.png",
+      "04_Roasting/Combined_Series/4.5-4.6/Images/20261126_Package/09_what_gut_microbes_can_ferment.png",
+      "04_Roasting/Combined_Series/4.5-4.6/Images/20261126_Package/10_contaminants_where_they_enter.png",
+      "04_Roasting/Combined_Series/4.5-4.6/Images/20261126_Package/11_roasting_changes_mycotoxin_levels.png",
+      "04_Roasting/Combined_Series/4.5-4.6/Images/20261126_Package/12_control_before_the_roaster.png",
+      "04_Roasting/Combined_Series/4.5-4.6/Images/20261126_Package/13_pahs_more_than_one_marker.png",
+      "04_Roasting/Combined_Series/4.5-4.6/Images/20261126_Package/14_from_beans_to_brew.png",
+      "04_Roasting/Combined_Series/4.5-4.6/Images/20261126_Package/15_two_more_products_of_heating.png",
+      "04_Roasting/Combined_Series/4.5-4.6/Images/20261126_Package/16_read_colour_measure_chemistry.png",
+      "04_Roasting/Combined_Series/4.5-4.6/Images/20261126_Package/17_book_reference.png",
+      "04_Roasting/Combined_Series/4.5-4.6/Images/20261126_Package/18_research_and_further_reading.png"
+    ]
+  },
+  {
+    "section": "5.1-5.2",
+    "version": "20261127_Package",
+    "file_count": 18,
+    "printed_total": 18,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_NUMBERED",
+    "note": "Every printed index from 1 through the printed total is present exactly once.",
+    "files": [
+      "05_Grinding/Combined_Series/5.1-5.2/Images/20261127_Package/01_grinding_surface_fracture_flow.png",
+      "05_Grinding/Combined_Series/5.1-5.2/Images/20261127_Package/02_why_grinding_increases_surface.png",
+      "05_Grinding/Combined_Series/5.1-5.2/Images/20261127_Package/03_surface_area_and_water_flow.png",
+      "05_Grinding/Combined_Series/5.1-5.2/Images/20261127_Package/04_compression_and_shear.png",
+      "05_Grinding/Combined_Series/5.1-5.2/Images/20261127_Package/05_elasticity_and_fracture.png",
+      "05_Grinding/Combined_Series/5.1-5.2/Images/20261127_Package/06_porous_structure_and_cracks.png",
+      "05_Grinding/Combined_Series/5.1-5.2/Images/20261127_Package/07_prebreaking_and_finishing.png",
+      "05_Grinding/Combined_Series/5.1-5.2/Images/20261127_Package/08_bean_temperature_research.png",
+      "05_Grinding/Combined_Series/5.1-5.2/Images/20261127_Package/09_impact_grinding.png",
+      "05_Grinding/Combined_Series/5.1-5.2/Images/20261127_Package/10_gap_grinding.png",
+      "05_Grinding/Combined_Series/5.1-5.2/Images/20261127_Package/11_roller_grinders.png",
+      "05_Grinding/Combined_Series/5.1-5.2/Images/20261127_Package/12_conical_burrs.png",
+      "05_Grinding/Combined_Series/5.1-5.2/Images/20261127_Package/13_flat_burrs.png",
+      "05_Grinding/Combined_Series/5.1-5.2/Images/20261127_Package/14_integrated_and_industrial_stages.png",
+      "05_Grinding/Combined_Series/5.1-5.2/Images/20261127_Package/15_homogenization_and_handling.png",
+      "05_Grinding/Combined_Series/5.1-5.2/Images/20261127_Package/16_finer_and_extraction_research.png",
+      "05_Grinding/Combined_Series/5.1-5.2/Images/20261127_Package/17_the_grinding_system.png",
+      "05_Grinding/Combined_Series/5.1-5.2/Images/20261127_Package/18_sources_and_reading_guide.png"
+    ]
+  }
+]

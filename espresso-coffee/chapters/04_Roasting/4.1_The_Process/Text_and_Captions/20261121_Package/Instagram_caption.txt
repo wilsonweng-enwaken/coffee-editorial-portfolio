@@ -1,0 +1,17 @@
+Coffee reading notes ☕️
+Section 4.1 — The roasting process
+
+After trying a few small roasting batches myself, this chapter feels much more concrete. Watching the colour change, hearing the cracks and weighing the beans afterward are all observations of a process happening inside the bean.
+
+What stayed with me most is that the bean is changing while we heat it. Water evaporates, gases build up, the structure expands, and the surface and centre can be at different temperatures.
+
+It also helped me separate a few things I used to put together: roasting-gas temperature, a probe reading and bean-core temperature; total weight loss and dry-matter loss; colour and flavour.
+
+For my next batch, I want to keep a more consistent record of the heat changes, crack timing, cooling and final mass—and connect those notes with what I taste.
+
+These slides summarize §4.1 of Espresso Coffee: The Science of Quality, with newer research and references at the end.
+
+Which observation do you pay the most attention to while roasting: colour, sound, temperature, or weight loss?
+
+#CoffeeScience #CoffeeRoasting #CoffeeEducation #HomeRoasting #CoffeeChemistry #SpecialtyCoffee #CoffeeReading
+

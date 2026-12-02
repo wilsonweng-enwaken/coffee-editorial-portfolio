@@ -1,0 +1,19 @@
+Coffee reading notes ☕️
+Section 4.2 — Roasting techniques
+
+After my recent 100 g stovetop roasts, this chapter feels especially relevant. I can change the heat and keep the beans moving, but the equipment itself shapes how that heat reaches the coffee.
+
+The distinction I wanted to remember is that a roaster’s design, heat source and operating mode describe different things. A drum can use hot-air heating. An electric roaster can also heat by convection. And the same general technology can produce very different roast profiles.
+
+A few details stood out:
+• The book’s equipment tables list gas temperatures, which are different from bean temperatures.
+• Faster roasting can change expansion and extraction, but a higher yield does not automatically mean a better-tasting cup.
+• Airflow affects heat transfer, while fans and exhaust treatment also belong in the energy picture.
+• Comparing coffees means looking at roast colour, timing and flavour together.
+
+These slides summarize §4.2 of Espresso Coffee: The Science of Quality, with newer research, a documented electric-roaster example and references.
+
+What would you most like to compare: drum and air-driven roasting, fast and slow profiles, or gas and electric heating?
+
+#CoffeeScience #CoffeeRoasting #CoffeeEducation #RoastingTechniques #HomeRoasting #SpecialtyCoffee #CoffeeReading
+

@@ -1,0 +1,117 @@
+COFFEE SCIENCE — SECTION 4.1: THE PROCESS
+References and source notes
+Prepared: 21 November 2026
+
+SCOPE
+14 square Instagram cards based on the six supplied photographs, pages 179–184. This installment ends before §4.2, “Roasting Techniques.”
+Diagrams are original qualitative schematics. They are not thermal images, numerical model outputs or reproductions of the book’s figures.
+
+BASE BOOK
+Eggers, R. (2005). “The Process,” §4.1, pp. 179–184.
+In Illy, A., & Viani, R. (editors), Espresso Coffee: The Science of Quality, second edition. Elsevier Academic Press.
+The chapter-wide authors are B. Bonnländer, R. Eggers, U. H. Engelhardt and H. G. Maier; §4.1 itself is credited to R. Eggers.
+
+CARD MAP
+01 — Roasting as coupled heat, mass and structural change.
+02 — Heat inward; water vapor, carbon dioxide and volatiles outward.
+03 — Internal temperature gradients and the interpretation of probe readings.
+04 — Evaporation energy and model predictions of a drying front.
+05 — Pressure, swelling and cracking.
+06 — Physical changes: selected values from Table 4.1.
+07 — Interpreting relative volume expansion in Figure 4.3.
+08 — Total mass loss versus dry-matter loss.
+09 — Evaporation and reaction energy; modeled versus measured temperature behavior.
+10 — Roast time, colour and flavour.
+11 — Cooling as part of the roasting process.
+12 — A practical roast log.
+13 — Guide to the book’s five figures.
+14 — Research references.
+
+PRIMARY RESEARCH
+
+1. Fadai, N. T., Melrose, J., Please, C. P., Schulman, A., & Van Gorder, R. A. (2017).
+A heat and mass transfer study of coffee bean roasting.
+International Journal of Heat and Mass Transfer, 104, 787–799.
+https://doi.org/10.1016/j.ijheatmasstransfer.2016.08.083
+https://www.sciencedirect.com/science/article/pii/S0017931016311814
+Author repository:
+https://nottingham-repository.worktribe.com/output/4531344/a-heat-and-mass-transfer-study-of-coffee-bean-roasting
+Used on card 04.
+Scope: a multiphase model, fitted to existing moisture data. Local drying-front and pressure behavior is predicted, not directly imaged. The simplified model omitted CO2 production because the available data could not adequately constrain it.
+
+2. Al-Shemmeri, M., Fryer, P., Farr, R., & Lopez-Quiroga, E. (2024).
+Development of coffee bean porosity and thermophysical properties during roasting.
+Journal of Food Engineering, 378, 112096.
+https://doi.org/10.1016/j.jfoodeng.2024.112096
+https://research.birmingham.ac.uk/en/publications/development-of-coffee-bean-porosity-and-thermophysical-properties/
+Used on card 06.
+Scope: one Kenyan Arabica under specified pilot spouted-bed conditions. Micro-CT provided structural measurements. The study did not establish a universal porosity target or determine sensory quality from porosity alone.
+
+3. Al-Shemmeri, M., Fryer, P. J., Farr, R., & Lopez-Quiroga, E. (2025).
+Batch-Scale Simulation of Heat and Mass Transfer of Coffee Roasting in Spouted Bed Roasters.
+Beverages, 11(6), 162.
+https://doi.org/10.3390/beverages11060162
+https://www.mdpi.com/2306-5710/11/6/162
+Used on cards 03 and 05; practical context for card 12.
+Scope: a pilot spouted-bed model that accounts for sensor response. Predictions beyond first crack were limited; its calibration should not be transferred unchanged to other roasters.
+
+4. Münchow, M., Alstrup, J., Steen, I., & Giacalone, D. (2020).
+Roasting Conditions and Coffee Flavor: A Multi-Study Empirical Investigation.
+Beverages, 6(2), 29.
+https://doi.org/10.3390/beverages6020029
+https://www.mdpi.com/2306-5710/6/2/29
+Used on card 10; practical context for card 12.
+Scope: sensory evidence from eight datasets, with different comparisons available in different studies. The result supports considering colour and timing together; it does not prescribe a universally best time or development-time percentage.
+
+NUMERICAL AND FIGURE NOTES
+
+Table 4.1 (page 182)
+The supplied table gives these Arabica reference values:
+• Mass: 0.15 g per green bean; 0.13 g per medium-to-dark roasted bean.
+• Moisture: 10–12 wt% green; 2–3 wt% roasted.
+• Total roasting loss: 15–18 wt% for the roasted reference.
+• Organic loss: 5–8 wt% for the roasted reference.
+• Bean density: 1.2–1.4 g/mL green; 0.7–0.8 g/mL roasted.
+• Volume per bean: 0.11–0.13 mL green; 0.16–0.19 mL roasted.
+• Equivalent-sphere radius: 3 mm green; 3.5 mm roasted.
+• Porosity: less than 0.1 green; 0.5 roasted.
+
+The carousel selects the most useful values. These rounded entries and ranges are not a single exact mass-balance experiment. Do not use 0.15 g and 0.13 g to “correct” the separately listed 15–18% reference range. Bean density is distinct from bulk packing density. The listed radius is for a sphere with the same volume, not a direct measurement of the bean’s half-width.
+
+Expansion example (card 07)
+Delta V / V0 = (Vfinal − Vinitial) / Vinitial.
+A relative increase of 0.8 means:
+Vfinal = Vinitial × (1 + 0.8) = 1.8 × Vinitial.
+This is an explanatory calculation, not a new digitized observation from Figure 4.3.
+
+Weight-loss example (card 08)
+Hypothetical starting batch: 100 g.
+Hypothetical cooled batch: 84 g.
+Total mass loss = (100 − 84) / 100 × 100 = 16%.
+No moisture readings are supplied for that example, so its dry-matter loss cannot be calculated.
+
+If initial and final moisture contents were measured on a wet-mass basis:
+dry initial mass = initial mass × (1 − initial moisture fraction);
+dry final mass = final mass × (1 − final moisture fraction);
+dry-matter loss (%) = (dry initial mass − dry final mass) / dry initial mass × 100.
+The initial and final moisture fractions must use the same stated basis. These formulas explain the distinction; 16% is not a prescribed target.
+
+Book figures
+• Figure 4.1: conceptual heat and mass transport.
+• Figure 4.2: assumed profiles along the bean radius at two different times. The horizontal axis represents position, not elapsed time.
+• Figure 4.3: relative volume increase in two Arabica samples under convection roasting. The stated 242°C is the roasting-gas temperature.
+• Figure 4.4: calculated temperature fields, with and without evaporation/reaction energy contributions. Snapshots at 3, 19, 39 and 67 seconds are model illustrations, not a recommended roast duration.
+• Figure 4.5: measured surface, intermediate and core temperatures over a 600-second experiment. The reported early surface–core difference of at least 70°C is specific to that experiment.
+
+INTERPRETATION
+• The model discussion’s approximately 150°C and 180°C are not universal thresholds for the onset of all roasting reactions.
+• The book proposes rapid central evaporation as an explanation for a measured dip near 200 seconds. It does not establish that this event is first crack.
+• The chapter’s suggested slow or stepwise gas-temperature increase is framed around homogeneity. It does not prove that slower roasting always produces a better cup.
+• Gas temperature, sensor temperature, modeled mean bean temperature and core temperature are distinct quantities.
+• The practical logging and cooling notes are applications of the chapter, not a prescribed roast profile.
+• No new roasting experiment or direct temperature measurement was performed for this carousel.
+
+FILES AND POSTING
+Use the numbered PNG files in order. Cards 13 and 14 provide the book/figure guide and research references.
+Instagram_caption.txt contains a ready-to-use caption.
+

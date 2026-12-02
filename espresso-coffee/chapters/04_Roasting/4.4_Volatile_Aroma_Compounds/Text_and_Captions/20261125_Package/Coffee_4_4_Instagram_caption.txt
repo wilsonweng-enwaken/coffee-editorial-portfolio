@@ -1,0 +1,22 @@
+Coffee reading notes ☕️
+Section 4.4 — Volatile aroma compounds
+
+This chapter gives me a new way to think about the smell of coffee: what is present, how much is there, and how much does it matter to what we perceive?
+
+Those are three different questions. A large analytical peak does not automatically mean an important aroma contribution. Some compounds matter at tiny concentrations, while the complete mixture can smell different from its individual parts.
+
+A few ideas I want to remember:
+• Roasting builds aroma from the green bean’s starting ingredients.
+• Researchers combine chemical analysis with trained noses, dilution tests and reconstructed aroma mixtures.
+• Brewing changes what enters the liquid and what reaches the air.
+• Milk can change which sensations stand out without every measured volatile decreasing together.
+• Storage changes the aroma balance, so dates alone do not describe freshness completely.
+
+For my next coffee comparison, I want to follow the aroma from freshly ground beans to the cup, then compare a measured milk addition. I’ll write down what I notice before trying to attach a molecule’s name to it.
+
+These 18 slides summarize §4.4 of Espresso Coffee: The Science of Quality, with four research updates and full references.
+
+Which aroma note do you notice first in freshly ground coffee?
+
+#CoffeeScience #CoffeeAroma #CoffeeEducation #CoffeeRoasting #HomeRoasting #SpecialtyCoffee #CoffeeReading
+
