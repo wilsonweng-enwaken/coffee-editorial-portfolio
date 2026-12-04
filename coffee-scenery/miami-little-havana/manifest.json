@@ -1,0 +1,57 @@
+{
+  "title": "Six seconds on Calle Ocho",
+  "source_date": "2026-12-04",
+  "page_count_status": "COMPLETE_NUMBERED",
+  "page_count": 4,
+  "panels": [
+    {
+      "order": 1,
+      "file": "panels/01_Six_seconds_on_Calle_Ocho.png",
+      "printed_index": 1,
+      "printed_total": 4,
+      "sha256": "afff86f8b26019b96b8c26ec8ff25479262e2788613bc0cbc3a62a6ed4bb1169",
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "order": 2,
+      "file": "panels/02_At_the_machine.png",
+      "printed_index": 2,
+      "printed_total": 4,
+      "sha256": "212c735b261319abebc2af479fcdb180c74d7e4c291e9b4ce4967ebd126a010d",
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "order": 3,
+      "file": "panels/03_A_cafecito_in_hand.png",
+      "printed_index": 3,
+      "printed_total": 4,
+      "sha256": "8abf8795aa1a0c09a1aa4d0f4f1190c4cad876db86d6da7f8597fe52ca6e98c2",
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "order": 4,
+      "file": "panels/04_Beside_the_oranges.png",
+      "printed_index": 4,
+      "printed_total": 4,
+      "sha256": "05f8c3a62deaa5ee1be06e1f05b0df26163afaedb6e00ee9069f1131c32817ea",
+      "dimensions": [
+        1080,
+        1350
+      ]
+    }
+  ],
+  "motion": {
+    "file": "motion.mp4",
+    "sha256": "4f8ec452572c3dc3ebf3e2f752f5522aa87bafc994c2572cd059d1df39b95592"
+  },
+  "verification_basis": "Original PNGs decoded and matched source manifests; all index/total labels checked in SVG and visual contact sheet on 2026-12-04."
+}

@@ -1,8 +1,8 @@
 # 6.1 — Physico-chemical changes during storage
 
-6 related original image files archived. Shared series are stored once.
+Six original images are archived for the Chapter 6 opening series, covering through §6.1.1. The author clarified this scope on 3 December 2026; this set does not include §§6.1.2–6.1.3.
 
-## 20261202
+## Chapter 6 opening through 6.1.1 · 2 December 2026
 
 **COMPLETE_NUMBERED** — Every printed index from 1 through the printed total is present exactly once.
 
@@ -15,5 +15,15 @@
 
 ![First archived image](Images/20261202/01_ed68.png)
 
+
+## 6.1.2 — Staling kinetics
+
+**Artwork pending recovery and verification.** The 3 December series covers degassing, temperature, moisture and oxygen uptake. Its original images and printed page total have not yet been verified in this archive.
+
+## 6.1.3 — Other physico-chemical changes
+
+**Artwork pending recovery and verification.** The 4 December source response lists eight PNGs covering volatiles, aroma retention, lipid oxidation, oil migration, light, modern research and references. Those eight files are not yet archived or page-count verified.
+
+The latest recovery check was 4 December 2026. Both sets will appear here when their original files are recovered.
 
 [All chapters](../../README.md) · [Page audit](../../00_Index_and_Registers/Page_Completeness_Audit.md)

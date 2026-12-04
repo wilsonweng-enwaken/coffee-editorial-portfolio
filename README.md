@@ -17,6 +17,8 @@ Visual stories about the rituals, places, and people around a cup of coffee. Eac
 | Italy | [An espresso for someone you’ll never meet](coffee-scenery/italy-naples/README.md) |
 | Ethiopia | [Coffee makes time to talk](coffee-scenery/ethiopia/README.md) |
 | Costa Rica | [Through the cloth](coffee-scenery/costa-rica/README.md) |
+| Singapore | [Say it at the counter.](coffee-scenery/singapore/README.md) |
+| United States · Little Havana | [Six seconds on Calle Ocho](coffee-scenery/miami-little-havana/README.md) |
 
 ## Espresso Coffee
 

@@ -1,0 +1,68 @@
+{
+  "title": "Say it at the counter.",
+  "source_date": "2026-12-03",
+  "page_count_status": "COMPLETE_NUMBERED",
+  "page_count": 5,
+  "panels": [
+    {
+      "order": 1,
+      "file": "panels/01_Say_it_at_the_counter.png",
+      "printed_index": 1,
+      "printed_total": 5,
+      "sha256": "98183233de5547d0b05f5e270f522a1e9c1ac33e35a83dfb04c22d10a40e30ac",
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "order": 2,
+      "file": "panels/02_Take_the_order_apart.png",
+      "printed_index": 2,
+      "printed_total": 5,
+      "sha256": "b722ff0d454fbb5ad659c8f9085b4355b8792156076d5b511629e8a97af9da76",
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "order": 3,
+      "file": "panels/03_Change_the_milk.png",
+      "printed_index": 3,
+      "printed_total": 5,
+      "sha256": "2bc14a9bc01a1fdd6ef733e5f453aa4f0d2b992de99477175ef4bb8da911206f",
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "order": 4,
+      "file": "panels/04_A_little_less_please.png",
+      "printed_index": 4,
+      "printed_total": 5,
+      "sha256": "b38fcdd363302df844ab87008cdb34b0af95fc0628fd25dfa5b1dbc05ebe2475",
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "order": 5,
+      "file": "panels/05_Back_at_the_table.png",
+      "printed_index": 5,
+      "printed_total": 5,
+      "sha256": "476f4097c7525f70096f6c712493e8c0bc06d05004a5f173c1a09bf644cfe198",
+      "dimensions": [
+        1080,
+        1350
+      ]
+    }
+  ],
+  "motion": {
+    "file": "motion.mp4",
+    "sha256": "699af0ba833d96fb618a9599922d22f7cf3ccd790b0f465c3222fa38a9445cd3"
+  },
+  "verification_basis": "Original PNGs decoded and matched source manifests; all index/total labels checked in SVG and visual contact sheet on 2026-12-04."
+}

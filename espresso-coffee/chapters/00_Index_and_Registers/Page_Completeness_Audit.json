@@ -475,7 +475,7 @@
     ],
     "duplicate_indices": [],
     "status": "NUMBERING_INCONSISTENT",
-    "note": "Five files cover an overview and categories 1\u20135, with categories 4\u20135 combined. Only the category-2 card prints 2/5. Page order cannot be certified from consistent labels.",
+    "note": "Five files cover an overview and categories 1–5, with categories 4–5 combined. Only the category-2 card prints 2/5. Page order cannot be certified from consistent labels.",
     "files": [
       "03_The_Raw_Bean/3.7_Defects/Images/20261114_Expanded/01_bae0.png",
       "03_The_Raw_Bean/3.7_Defects/Images/20261114_Expanded/02_8628.png",
@@ -651,7 +651,7 @@
     "missing_indices": [],
     "duplicate_indices": [],
     "status": "COMPLETE_NUMBERED",
-    "note": "Every printed index from 1 through the printed total is present exactly once.",
+    "note": "Every printed index from 1 through the printed total is present exactly once. This set does not cover 6.1.2 or 6.1.3.",
     "files": [
       "06_Storage_and_Packaging/6.1_Physico_Chemical_Changes/Images/20261202/01_ed68.png",
       "06_Storage_and_Packaging/6.1_Physico_Chemical_Changes/Images/20261202/02_bac4.png",
@@ -659,7 +659,8 @@
       "06_Storage_and_Packaging/6.1_Physico_Chemical_Changes/Images/20261202/04_cd18.png",
       "06_Storage_and_Packaging/6.1_Physico_Chemical_Changes/Images/20261202/05_51e0.png",
       "06_Storage_and_Packaging/6.1_Physico_Chemical_Changes/Images/20261202/06_ca88.png"
-    ]
+    ],
+    "scope": "Chapter 6 opening through 6.1.1; confirmed by author on 2026-12-03"
   },
   {
     "section": "3.11.9-3.11.11",
@@ -992,5 +993,31 @@
       "05_Grinding/Combined_Series/5.1-5.2/Images/20261127_Package/17_the_grinding_system.png",
       "05_Grinding/Combined_Series/5.1-5.2/Images/20261127_Package/18_sources_and_reading_guide.png"
     ]
+  },
+  {
+    "section": "6.1.2",
+    "version": "20261203",
+    "file_count": 0,
+    "reported_file_count": null,
+    "printed_total": null,
+    "unique_printed_indices": [],
+    "missing_indices": null,
+    "duplicate_indices": [],
+    "status": "PENDING_RECOVERY",
+    "note": "Original artwork unavailable for verification on 2026-12-04. Source conversation remained stuck loading. Reported links do not establish recovered files or printed-page completeness.",
+    "files": []
+  },
+  {
+    "section": "6.1.3",
+    "version": "20261204",
+    "file_count": 0,
+    "reported_file_count": 8,
+    "printed_total": null,
+    "unique_printed_indices": [],
+    "missing_indices": null,
+    "duplicate_indices": [],
+    "status": "PENDING_RECOVERY",
+    "note": "Original artwork unavailable for verification on 2026-12-04. Source conversation remained stuck loading. Reported links do not establish recovered files or printed-page completeness.",
+    "files": []
   }
 ]
