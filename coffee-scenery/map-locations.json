@@ -1,0 +1,86 @@
+[
+  {
+    "id": "united-arab-emirates",
+    "place": "United Arab Emirates",
+    "coordinates": [54.4, 24.0],
+    "scope": "Gahwa and hospitality across the UAE. Approximate country marker.",
+    "stories": ["uae-gahwa", "uae-story"]
+  },
+  {
+    "id": "south-india",
+    "place": "South India",
+    "coordinates": [77.1, 12.2],
+    "scope": "South Indian filter coffee. Approximate regional marker.",
+    "stories": ["india"]
+  },
+  {
+    "id": "aichi",
+    "place": "Aichi, Japan",
+    "coordinates": [136.84, 35.25],
+    "scope": "Café morning service around Nagoya and Ichinomiya.",
+    "stories": ["japan"]
+  },
+  {
+    "id": "vietnam",
+    "place": "Vietnam",
+    "coordinates": [107.7, 15.9],
+    "scope": "Vietnamese iced milk coffee. Approximate country marker.",
+    "stories": ["vietnam"]
+  },
+  {
+    "id": "naples",
+    "place": "Naples, Italy",
+    "coordinates": [14.25, 40.85],
+    "scope": "The Neapolitan caffè sospeso tradition.",
+    "stories": ["italy-naples"]
+  },
+  {
+    "id": "ethiopia",
+    "place": "Ethiopia",
+    "coordinates": [39.5, 9.1],
+    "scope": "Ethiopian coffee ceremony. Approximate country marker.",
+    "stories": ["ethiopia"]
+  },
+  {
+    "id": "richmond-virginia",
+    "place": "Richmond, Virginia",
+    "coordinates": [-77.46, 37.54],
+    "scope": "The Ethiopian coffee ceremony as documented in Richmond by the Virginia Folklife Program.",
+    "stories": ["ethiopia"]
+  },
+  {
+    "id": "turkiye",
+    "place": "Türkiye",
+    "coordinates": [35.1, 39.0],
+    "scope": "Reading coffee grounds after the last sip. Approximate country marker.",
+    "stories": ["turkiye"]
+  },
+  {
+    "id": "costa-rica",
+    "place": "Costa Rica",
+    "coordinates": [-84.1, 9.9],
+    "scope": "Coffee brewed through a chorreador. Approximate country marker.",
+    "stories": ["costa-rica"]
+  },
+  {
+    "id": "singapore",
+    "place": "Singapore",
+    "coordinates": [103.85, 1.30],
+    "scope": "The language of ordering kopi at a kopitiam.",
+    "stories": ["singapore"]
+  },
+  {
+    "id": "little-havana",
+    "place": "Little Havana, Miami",
+    "coordinates": [-80.22, 25.77],
+    "scope": "The Calle Ocho counter at Los Pinareños Fruteria.",
+    "stories": ["miami-little-havana"]
+  },
+  {
+    "id": "hong-kong",
+    "place": "Hong Kong",
+    "coordinates": [114.17, 22.31],
+    "scope": "Yuenyeung at Hong Kong cha chaan teng diners.",
+    "stories": ["hong-kong"]
+  }
+]

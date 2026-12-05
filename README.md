@@ -4,6 +4,8 @@ Two series by Wilson Weng on how coffee is made, experienced, and understood. Th
 
 ## Coffee Scenery
 
+[Explore stories on the world map](coffee-scenery/README.md#explore-the-map)
+
 [Design inspiration archive: sources, award studies and applied lessons](coffee-scenery/inspiration/README.md)
 
 Visual stories about the rituals, places, and people around a cup of coffee. Each piece includes the finished carousel, captions, and source notes.
