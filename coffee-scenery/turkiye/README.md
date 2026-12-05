@@ -30,3 +30,7 @@ The exchange about a bird and a road is an illustrative example. The closing pan
 - [UNESCO Decision 8.COM 8.28 (2013)](https://ich.unesco.org/en/decisions/8.COM/8.28) describes Turkish coffee culture, hospitality, and the use of remaining grounds in fortune-telling.
 - [Türkiye Ministry of Culture and Tourism](https://yakegm.ktb.gov.tr/TR-345121/turkish-coffee-culture-and-tradition.html) describes the inversion, cooling, and interpretation of the traces.
 - [Eröz, Efeoğlu-Özcan and Başaran Uysal (2024)](https://doi.org/10.1177/14614456241252894) document coffee-cup readings and conversation among close friends.
+
+## Design inspiration
+
+[Award precedents, daily reference and panel-by-panel application](../inspiration/posts/turkiye.md).

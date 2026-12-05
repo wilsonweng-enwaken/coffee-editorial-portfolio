@@ -32,3 +32,7 @@ The people, counter and cups are original AI-generated editorial illustrations o
 **Page check:** 5/5 original panels; every printed index is present exactly once.
 
 [Portfolio](../../README.md)
+
+## Design inspiration
+
+[Award precedents, daily reference and panel-by-panel application](../inspiration/posts/singapore.md).

@@ -27,3 +27,7 @@ The artwork uses original AI-assisted editorial illustrations.
 - [Ichinomiya Morning Council](https://ichinomiya-morning.com/)
 - [Nagoya tourism · Café culture](https://www.nagoya-info.jp/en/feature/detail/74/)
 - [NOTON · Himekuri Calendar 2027](https://noton.info/product/nx018/)
+
+## Design inspiration
+
+[Award precedents, daily reference and panel-by-panel application](../inspiration/posts/japan.md).

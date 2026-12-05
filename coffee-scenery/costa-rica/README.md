@@ -23,3 +23,7 @@ The artwork uses original AI-assisted editorial illustrations.
 - [Costa Rica cultural inventory · Cafecito chorreado](https://adminsi.cultura.cr/manifestaciones-culturales/cafecito-chorreado)
 - [Noilly Camacho Ureña · Family preparation](https://adminsi.cultura.cr/manifestaciones-culturales/cafe-chorreado)
 - [Slsh Studio · Origins Of](https://www.slsh.studio/works/origins-of)
+
+## Design inspiration
+
+[Award precedents, daily reference and panel-by-panel application](../inspiration/posts/costa-rica.md).

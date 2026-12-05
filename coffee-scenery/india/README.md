@@ -25,3 +25,7 @@ The artwork uses original AI-assisted editorial illustrations.
 
 - [Coffee Board of India · Growing regions](https://coffeeboard.gov.in/coffee-regions-india.html)
 - [Karnataka Tourism · Filter coffee culture](https://karnatakatourism.org/en/blogs/filter-coffee-culture-of-karnataka/)
+
+## Design inspiration
+
+[Award precedents, daily reference and panel-by-panel application](../inspiration/posts/india.md).

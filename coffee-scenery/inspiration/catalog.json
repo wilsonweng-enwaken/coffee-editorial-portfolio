@@ -1,0 +1,1109 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-05",
+  "repository": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio",
+  "records": [
+    {
+      "id": "uae-gahwa",
+      "repo": "uae/the-language-of-hospitality",
+      "title": "The language of hospitality",
+      "place": "United Arab Emirates",
+      "date": "2026-11-17",
+      "awards": [],
+      "refs": [],
+      "daily": [
+        "gahwa-original-references"
+      ],
+      "summary": "A first introduction to the pot, cup, preparation, serving and cup-shake signal.",
+      "provenance": "No named award-winner influence is documented for this initial edition. It predates completion of the award library. The user supplied research and an eight-image moodboard; attribution for the eight moodboard images is not recovered.",
+      "applications": [
+        [
+          "2, 5–6",
+          "Gesture as explanation",
+          "Put the dallah, finjan and hand gesture at the center, with short labels.",
+          "Readers can follow hospitality through observable actions.",
+          "Illustrated interpretations; no universal recipe or three-cup rule."
+        ],
+        [
+          "3–4",
+          "One topic per frame",
+          "Separate preparation from spices; use natural-history objects and restrained annotations.",
+          "Readers distinguish process from optional household choices.",
+          "No ingredient proportions are encoded."
+        ],
+        [
+          "7",
+          "Compare and name",
+          "Use a conceptual tasting illustration alongside the Espresso Lab reference.",
+          "Connect cultural practice with vocabulary for discussing coffee.",
+          "The original flavor wheel and its geometry are not copied."
+        ]
+      ],
+      "examples": [
+        2,
+        6,
+        7
+      ],
+      "media": "Original editorial illustrations; historical edition before the documentary-photo direction.",
+      "panels": [
+        "coffee-scenery/uae/the-language-of-hospitality/panels/01_UAE_cover.png",
+        "coffee-scenery/uae/the-language-of-hospitality/panels/02_Anatomy_of_a_welcome.png",
+        "coffee-scenery/uae/the-language-of-hospitality/panels/03_From_bean_to_gathering.png",
+        "coffee-scenery/uae/the-language-of-hospitality/panels/04_Aroma_by_the_household.png",
+        "coffee-scenery/uae/the-language-of-hospitality/panels/05_The_etiquette_of_the_pour.png",
+        "coffee-scenery/uae/the-language-of-hospitality/panels/06_A_small_gesture_speaks.png",
+        "coffee-scenery/uae/the-language-of-hospitality/panels/07_A_living_craft.png",
+        "coffee-scenery/uae/the-language-of-hospitality/panels/08_A_world_in_every_cup.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/uae-gahwa.md",
+      "frame_count": 8,
+      "provenance_status": "explicit historical attribution gap"
+    },
+    {
+      "id": "uae-story",
+      "repo": "uae/a-small-cup-a-large-welcome",
+      "title": "A small cup. A large welcome.",
+      "place": "United Arab Emirates",
+      "date": "2026-11-18",
+      "awards": [
+        "P2017",
+        "D2006",
+        "D2009",
+        "P2003",
+        "P1998",
+        "D2008",
+        "D2013",
+        "D2015B"
+      ],
+      "refs": [
+        "P2017-11",
+        "P2017-12",
+        "D2006-01",
+        "D2009-01"
+      ],
+      "daily": [
+        "gahwa-original-references"
+      ],
+      "summary": "An eight-frame story moves from an invitation into the majlis, through preparation and exchange, then back to conversation.",
+      "provenance": "The award-library design_principles.json records the named influences and panel mapping. The earlier user-supplied gahwa research is inherited context, not a newly supplied daily link.",
+      "applications": [
+        [
+          "1–8",
+          "RCR: atmosphere; Porter: reading hierarchy",
+          "Use wash and open intervals beneath one large sentence and smaller attached labels.",
+          "The reader enters the ritual before decoding details.",
+          "Original illustration, not an RCR drawing or Guardian template."
+        ],
+        [
+          "1, 5, 6, 8",
+          "Dent: part-to-whole",
+          "Carry the cup and rust arc across independent frames, ending with a group of cups.",
+          "Each gesture belongs to a continuous story.",
+          "No coin shield or original coin artwork is reproduced."
+        ],
+        [
+          "2–3",
+          "Utzon: threshold; Piano / North Kingdom: sequence",
+          "Enter the room before following a labeled preparation route.",
+          "Place and process become parts of one experience.",
+          "An architectural principle is an analogy, not cultural evidence."
+        ],
+        [
+          "7",
+          "GDS: plain language at the point of action",
+          "Give the finishing gesture a quiet frame and direct instruction.",
+          "A reader knows what the gesture communicates.",
+          "The cup was corrected to appear empty; static artwork is not an accessibility-tested service."
+        ]
+      ],
+      "examples": [
+        2,
+        3,
+        7
+      ],
+      "media": "Original editorial illustrations; historical edition.",
+      "panels": [
+        "coffee-scenery/uae/a-small-cup-a-large-welcome/panels/01_A_small_cup.png",
+        "coffee-scenery/uae/a-small-cup-a-large-welcome/panels/02_Before_the_first_sip.png",
+        "coffee-scenery/uae/a-small-cup-a-large-welcome/panels/03_The_welcome_is_made.png",
+        "coffee-scenery/uae/a-small-cup-a-large-welcome/panels/04_Every_home_has_an_aroma.png",
+        "coffee-scenery/uae/a-small-cup-a-large-welcome/panels/05_A_little_is_poured.png",
+        "coffee-scenery/uae/a-small-cup-a-large-welcome/panels/06_The_cup_returns.png",
+        "coffee-scenery/uae/a-small-cup-a-large-welcome/panels/07_A_small_gesture.png",
+        "coffee-scenery/uae/a-small-cup-a-large-welcome/panels/08_The_conversation_stays.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/uae-story.md",
+      "frame_count": 8,
+      "provenance_status": "documented"
+    },
+    {
+      "id": "india",
+      "repo": "india",
+      "title": "First, wait. Then, pour.",
+      "place": "South India",
+      "date": "2026-11-24",
+      "awards": [
+        "P2018",
+        "D2006"
+      ],
+      "refs": [
+        "P2018-06",
+        "P2018-11",
+        "D2006-01",
+        "D2006-08"
+      ],
+      "daily": [],
+      "summary": "The filter's quiet drip and the lively pour give a story about South Indian kaapi two different speeds.",
+      "provenance": "No separate daily social-media link was documented for this episode. Applied_design_learning.csv identifies Doshi and Porter. RCR is a contrast with the preceding UAE edition, not India's adopted style; My Japan Railway is recorded as a series-level lesson.",
+      "applications": [
+        [
+          "2",
+          "Doshi: human-scale setting",
+          "Begin with shade, vegetation and a small human figure.",
+          "Coffee is situated in an environment before equipment appears.",
+          "Doshi's architecture is not a coffee-farming source."
+        ],
+        [
+          "3–6",
+          "Doshi: successive thresholds",
+          "Move from ingredients to filter, assembly and serving.",
+          "Changing distance makes the preparation unfold.",
+          "Do not copy Sangath's forms or label original diagrams as Doshi graphics."
+        ],
+        [
+          "1, 4",
+          "Porter: fast entry and explanation",
+          "Contrast WAIT and POUR; give the filter section one dominant headline and attached labels.",
+          "A process stays readable on a phone.",
+          "Fonts, newspaper columns and identity are not borrowed."
+        ],
+        [
+          "7",
+          "Return to occupation",
+          "Pull back from the steel vessels to people at a counter.",
+          "The process ends in everyday use.",
+          "The scene is illustrative, not a photograph of a named café."
+        ]
+      ],
+      "examples": [
+        1,
+        4,
+        7
+      ],
+      "media": "Original illustrations and explanatory diagrams; flat color, steel and sans-serif type distinguish this episode.",
+      "panels": [
+        "coffee-scenery/india/panels/01_First_wait_then_pour.png",
+        "coffee-scenery/india/panels/02_Before_the_cup_a_canopy.png",
+        "coffee-scenery/india/panels/03_The_blend_is_a_choice.png",
+        "coffee-scenery/india/panels/04_Slowly_by_gravity.png",
+        "coffee-scenery/india/panels/05_Dark_meets_light_v2.png",
+        "coffee-scenery/india/panels/06_Then_comes_the_rhythm.png",
+        "coffee-scenery/india/panels/07_A_daily_pause.png",
+        "coffee-scenery/india/panels/08_One_ritual_more_to_discover.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/india.md",
+      "frame_count": 8,
+      "provenance_status": "explicit historical attribution gap"
+    },
+    {
+      "id": "japan",
+      "repo": "japan",
+      "title": "A regional breakfast custom",
+      "place": "Aichi, Japan",
+      "date": "2026-11-26",
+      "awards": [],
+      "refs": [],
+      "daily": [
+        "noton-himekuri"
+      ],
+      "summary": "The revised episode immediately explains the regional morning-service custom, then locates it and compares how it works.",
+      "provenance": "NOTON / Carsten Nicolai and nibo are the documented daily reference. No named award-library winner is documented as implemented in this edition; do not invent one. The mandatory award-application instruction was established the following day.",
+      "applications": [
+        [
+          "1, 5, 8",
+          "Immediate subject; human setting",
+          "Replace the ambiguous product-style opening with an English definition and people at tables.",
+          "A new reader knows the place and practice before seeing menu details.",
+          "The earlier version was rejected as unclear and too commercial."
+        ],
+        [
+          "2, 4",
+          "Layered reading",
+          "Label Japan as country, Aichi as prefecture, Nagoya and Ichinomiya as cities.",
+          "Proper names have enough context to be useful.",
+          "A transliteration alone is not an explanation."
+        ],
+        [
+          "3, 7",
+          "Controlled comparison",
+          "Keep food identical in payment-model rows and distinguish included versus extra-charge service.",
+          "Readers can see the variable being compared.",
+          "Do not imply food type alone determines the price."
+        ],
+        [
+          "All",
+          "Stable hierarchy with meaningful variation",
+          "Keep headline, illustration and explanation zones but remove the repetitive service footer.",
+          "The narrative changes without a constant menu display.",
+          "NOTON's diagrams and small print are not copied."
+        ]
+      ],
+      "examples": [
+        1,
+        2,
+        3
+      ],
+      "media": "Original illustrations and labeled comparisons; revised edition, not the superseded product-style draft.",
+      "panels": [
+        "coffee-scenery/japan/panels/01_A_regional_breakfast_custom.png",
+        "coffee-scenery/japan/panels/02_Place_before_names.png",
+        "coffee-scenery/japan/panels/03_What_morning_service_means.png",
+        "coffee-scenery/japan/panels/04_Textiles_and_the_cafe_table.png",
+        "coffee-scenery/japan/panels/05_Coffee_as_a_meeting_place.png",
+        "coffee-scenery/japan/panels/06_Local_character_on_the_plate.png",
+        "coffee-scenery/japan/panels/07_One_custom_many_versions.png",
+        "coffee-scenery/japan/panels/08_Coffee_in_everyday_life.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/japan.md",
+      "frame_count": 8,
+      "provenance_status": "explicit historical attribution gap"
+    },
+    {
+      "id": "vietnam",
+      "repo": "vietnam",
+      "title": "Inside Vietnamese iced milk coffee",
+      "place": "Vietnam",
+      "date": "2026-11-27",
+      "awards": [
+        "P2007"
+      ],
+      "refs": [
+        "P2007-01",
+        "P2007-02"
+      ],
+      "daily": [
+        "ingredient-cutaways"
+      ],
+      "summary": "Recognition of the finished glass leads to a schematic ingredient reveal and a functional phin section, before returning to café life.",
+      "provenance": "The daily publisher is Eating Healthy Today; original designer and production method remain unverified. Richard Rogers is the named award influence. Centre Pompidou belongs to Piano + Rogers and the project team.",
+      "applications": [
+        [
+          "1–2",
+          "Recognition before explanation",
+          "Show the finished drink before its separated explanatory components.",
+          "Readers have a familiar object against which to read the diagram.",
+          "Component layers are schematic, not measured recipe ratios."
+        ],
+        [
+          "3",
+          "Rogers: expose the working system",
+          "Draw one coherent gravity route through the phin; attach labels to its real parts.",
+          "The viewer sees where water travels and where grounds remain.",
+          "It is a gravity brewer, not a downward plunger; no copied Pompidou color code."
+        ],
+        [
+          "4",
+          "Transformation",
+          "Show the change from separate components to the mixed served drink.",
+          "The explanation connects ingredients to a sensory result.",
+          "Do not imply the served drink naturally stays in diagram layers."
+        ],
+        [
+          "6",
+          "Technology serves people",
+          "Widen from mechanism to the café setting.",
+          "The apparatus supports a social story.",
+          "Mini-process strips were removed from panels where they added no information."
+        ]
+      ],
+      "examples": [
+        2,
+        3,
+        6
+      ],
+      "media": "Original material illustrations and functional cutaways; not source-post ingredient claims.",
+      "panels": [
+        "coffee-scenery/vietnam/panels/01_Inside_Vietnamese_iced_coffee.png",
+        "coffee-scenery/vietnam/panels/02_The_glass_revealed.png",
+        "coffee-scenery/vietnam/panels/03_Inside_the_phin.png",
+        "coffee-scenery/vietnam/panels/04_Brew_stir_chill.png",
+        "coffee-scenery/vietnam/panels/05_The_coffee_behind_the_glass.png",
+        "coffee-scenery/vietnam/panels/06_From_glass_to_cafe_life.png",
+        "coffee-scenery/vietnam/panels/07_One_cup_many_expressions.png",
+        "coffee-scenery/vietnam/panels/08_Materials_method_and_place.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/vietnam.md",
+      "frame_count": 8,
+      "provenance_status": "documented"
+    },
+    {
+      "id": "italy-naples",
+      "repo": "italy-naples",
+      "title": "An espresso for someone you’ll never meet",
+      "place": "Naples, Italy",
+      "date": "2026-11-28",
+      "awards": [
+        "D2025"
+      ],
+      "refs": [
+        "D2025-01",
+        "D2025-02"
+      ],
+      "daily": [
+        "visual-rhythm"
+      ],
+      "summary": "A recurring cup moves from a routine espresso to a prepaid possibility, a pause, and a later person's cup.",
+      "provenance": "The Design Trip supplies the rhythm lesson. W Conran Design and the Paris 2024 team supply modular variation; this is not an imitation of Olympic branding.",
+      "applications": [
+        [
+          "1–3",
+          "Regular and alternating rhythm",
+          "Repeat the demitasse at equal intervals; use filled and outline states with direct labels.",
+          "A familiar unit can express served coffee and a future coffee.",
+          "The outline is an editorial sign, not a financial quantity."
+        ],
+        [
+          "4–5",
+          "The pause changes the beat",
+          "Leave a wide interval around the outline, then restore the filled cup.",
+          "Readers feel the time between two visits.",
+          "The story has two discrete visits, not a measured gradient."
+        ],
+        [
+          "6–7",
+          "Modular variation",
+          "Change the cup's scale and arrangement while preserving recognition; connect the counter in the ending.",
+          "One visual rule can hold different situations.",
+          "Progressive and random rhythm were studied but not claimed as implemented here."
+        ]
+      ],
+      "examples": [
+        3,
+        4,
+        5
+      ],
+      "media": "Original illustrated scenes, symbols and diagrams.",
+      "panels": [
+        "coffee-scenery/italy-naples/panels/01_Espresso_for_a_stranger.png",
+        "coffee-scenery/italy-naples/panels/02_At_the_counter.png",
+        "coffee-scenery/italy-naples/panels/03_Pay_for_two.png",
+        "coffee-scenery/italy-naples/panels/04_The_coffee_on_hold.png",
+        "coffee-scenery/italy-naples/panels/05_The_next_sip.png",
+        "coffee-scenery/italy-naples/panels/06_Another_form.png",
+        "coffee-scenery/italy-naples/panels/07_Two_visits.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/italy-naples.md",
+      "frame_count": 7,
+      "provenance_status": "documented"
+    },
+    {
+      "id": "ethiopia",
+      "repo": "ethiopia",
+      "title": "Coffee makes time to talk",
+      "place": "Ethiopia and a documented diaspora event",
+      "date": "2026-12-01",
+      "awards": [
+        "P2022"
+      ],
+      "refs": [
+        "P2022-13",
+        "P2022-14",
+        "P2022-19"
+      ],
+      "daily": [
+        "desheng-values"
+      ],
+      "summary": "People, roast, jebena and serving rounds lead back to the conversation made possible by shared time.",
+      "provenance": "The Desheng Art Museum reel was reviewed on 28 November and applied on 1 December. Kéré's Gando school extension is a lesson in connecting construction and gathering, not evidence about Ethiopia.",
+      "applications": [
+        [
+          "1–3",
+          "Kéré: practical work and human occupation",
+          "Move from a gathering to a hand roasting and then a labeled brewing sequence.",
+          "The labor behind the welcome becomes visible.",
+          "The architectural precedent is in Burkina Faso; coffee facts come from separate Ethiopian and diaspora sources."
+        ],
+        [
+          "4",
+          "Meaningful repetition",
+          "Repeat one cup across three named serving rows.",
+          "The audience can recognize successive rounds.",
+          "Rows do not measure strength, volume or universal naming."
+        ],
+        [
+          "5–6",
+          "Return to the reason for the process",
+          "Widen to conversation, then diagram the circle at a credited museum event.",
+          "The mechanism supports the people in the story.",
+          "Anonymous figures are not portraits of the hosts; the diagram is not an attendance count."
+        ],
+        [
+          "All",
+          "Distinct voice and craft",
+          "Use plum, flax and celadon with a relief-print character.",
+          "Material and rhythm make the episode recognizable on its own.",
+          "The color treatment is editorial, not a universal Ethiopian palette."
+        ]
+      ],
+      "examples": [
+        2,
+        4,
+        6
+      ],
+      "media": "Original illustrations and diagrams; named real events are separately sourced.",
+      "panels": [
+        "coffee-scenery/ethiopia/panels/01_Coffee_makes_time_to_talk.png",
+        "coffee-scenery/ethiopia/panels/02_At_the_roasting_pan.png",
+        "coffee-scenery/ethiopia/panels/03_The_jebena.png",
+        "coffee-scenery/ethiopia/panels/04_Three_rounds.png",
+        "coffee-scenery/ethiopia/panels/05_Time_to_listen.png",
+        "coffee-scenery/ethiopia/panels/06_A_ritual_can_travel.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/ethiopia.md",
+      "frame_count": 6,
+      "provenance_status": "documented"
+    },
+    {
+      "id": "turkiye",
+      "repo": "turkiye",
+      "title": "After the last sip",
+      "place": "Türkiye",
+      "date": "2026-12-01",
+      "awards": [
+        "D2015A"
+      ],
+      "refs": [
+        "D2015A-01",
+        "D2015A-02"
+      ],
+      "daily": [
+        "drench-reveal"
+      ],
+      "summary": "The cup's physical turn, settling and reveal organize a story about interpreting traces together.",
+      "provenance": "Drench is the observed publisher; its originating design studio is unverified. Film4 credits include 4creative, ManvsMachine and Analog.",
+      "applications": [
+        [
+          "Opening to reveal",
+          "A stable center",
+          "Keep the cup rim easy to find while its scale, angle and contents change.",
+          "The transformation is legible without constant reorientation.",
+          "No claim of frame-perfect animated alignment in the static carousel."
+        ],
+        [
+          "Detail frames",
+          "Changing crop and sparse guides",
+          "Move close to the grounds and show the direction of the turn.",
+          "The reader can connect gesture with the resulting mark.",
+          "Guides explain the action rather than decorate every frame."
+        ],
+        [
+          "Ending",
+          "One transformation across scenes",
+          "Let inversion and reveal connect individual images, then reduce density for conversation.",
+          "A material trace becomes a reason for people to speak.",
+          "Cup reading is presented as a cultural practice, not a factual prediction."
+        ]
+      ],
+      "examples": [
+        1,
+        3,
+        5
+      ],
+      "media": "Original illustrated cup sequence; material imagery and editorial guides.",
+      "panels": [
+        "coffee-scenery/turkiye/panels/01_After_the_last_sip.png",
+        "coffee-scenery/turkiye/panels/02_The_grounds_stay.png",
+        "coffee-scenery/turkiye/panels/03_Turn_the_cup.png",
+        "coffee-scenery/turkiye/panels/04_Lift_it_look_inside.png",
+        "coffee-scenery/turkiye/panels/05_What_do_you_see.png",
+        "coffee-scenery/turkiye/panels/06_The_conversation_keeps_going.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/turkiye.md",
+      "frame_count": 6,
+      "provenance_status": "documented"
+    },
+    {
+      "id": "costa-rica",
+      "repo": "costa-rica",
+      "title": "Through the cloth",
+      "place": "Costa Rica",
+      "date": "2026-12-02",
+      "awards": [
+        "P2014"
+      ],
+      "refs": [
+        "P2014-05",
+        "P2014-09",
+        "P2014-14"
+      ],
+      "daily": [
+        "origins-of"
+      ],
+      "summary": "The chorreador is read as an object, an assembly and an enlarged weave, then returned to a family practice.",
+      "provenance": "SLSH Studio supplies the material-and-scale reference. Shigeru Ban's Pompidou-Metz is credited with Jean de Gastines and competition collaborator Philip Gumuchdjian.",
+      "applications": [
+        [
+          "1–2",
+          "Stable form across scales",
+          "Keep the bag's oval opening and alignment recognizable between whole object and side view.",
+          "The viewer knows which part is being explained.",
+          "The storyboard is not a tracing of an identity or building."
+        ],
+        [
+          "2–3",
+          "Ban: an assembly becomes legible",
+          "Separate wooden support, open bag and cup; enlarge the fabric weave.",
+          "Structure and filtering have visible, different jobs.",
+          "The enlarged weave is schematic rather than a measured pore-size diagram."
+        ],
+        [
+          "4–5",
+          "Material detail returns to human use",
+          "Move from the pour to someone learning the preparation by watching.",
+          "The mechanism connects to a living family practice.",
+          "Cinnamon is attributed to one family's recipe, not every Costa Rican cup."
+        ]
+      ],
+      "examples": [
+        2,
+        3,
+        5
+      ],
+      "media": "Original illustrative opening and closing scenes with explanatory diagrams.",
+      "panels": [
+        "coffee-scenery/costa-rica/panels/01_Through_the_cloth.png",
+        "coffee-scenery/costa-rica/panels/02_A_place_to_hang.png",
+        "coffee-scenery/costa-rica/panels/03_Between_the_threads.png",
+        "coffee-scenery/costa-rica/panels/04_A_little_at_a_time.png",
+        "coffee-scenery/costa-rica/panels/05_Learned_by_watching.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/costa-rica.md",
+      "frame_count": 5,
+      "provenance_status": "documented"
+    },
+    {
+      "id": "singapore",
+      "repo": "singapore",
+      "title": "Say it at the counter.",
+      "place": "Singapore",
+      "date": "2026-12-03",
+      "awards": [
+        "D2004"
+      ],
+      "refs": [
+        "D2004-01",
+        "D2004-02"
+      ],
+      "daily": [
+        "open-all-hours"
+      ],
+      "summary": "Two spoken orders reveal what each word changes in the cup, then return to a kopitiam table.",
+      "provenance": "Open All Hours' Joe Diver-signed carousel is the reference actually studied. A different requested reel was inaccessible; it was not silently treated as the same reference. Johnson Banks and photographer Kevin Summers are credited for the stamp precedent.",
+      "applications": [
+        [
+          "1–2",
+          "Object plus a small semantic mark",
+          "Add a speech tail around the cup while keeping the object recognizable.",
+          "The cup becomes a spoken order without losing its physical identity.",
+          "The figures and cups are AI-generated illustrations, not photographs of actual customers."
+        ],
+        [
+          "3–4",
+          "An idea chooses the layout",
+          "Use matched cups for milk choices and a type-led frame for sugar.",
+          "Each composition follows the decision the customer makes.",
+          "It is not a recreation of the mood board's finished look."
+        ],
+        [
+          "4–5",
+          "A small mark connects language to action",
+          "Underline C and siu dai beside their meanings, then return to a social scene.",
+          "Readers can apply the vocabulary and see its setting.",
+          "Ordering facts come from HealthHub; marks do not imply standard quantities."
+        ]
+      ],
+      "examples": [
+        2,
+        3,
+        4
+      ],
+      "media": "AI-generated editorial illustrations of imagined scenes; this historical episode predates the real-location-photo requirement.",
+      "panels": [
+        "coffee-scenery/singapore/panels/01_Say_it_at_the_counter.png",
+        "coffee-scenery/singapore/panels/02_Take_the_order_apart.png",
+        "coffee-scenery/singapore/panels/03_Change_the_milk.png",
+        "coffee-scenery/singapore/panels/04_A_little_less_please.png",
+        "coffee-scenery/singapore/panels/05_Back_at_the_table.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/singapore.md",
+      "frame_count": 5,
+      "provenance_status": "documented"
+    },
+    {
+      "id": "miami-little-havana",
+      "repo": "miami-little-havana",
+      "title": "Six seconds on Calle Ocho",
+      "place": "Little Havana, Miami",
+      "date": "2026-12-04",
+      "updated": "2026-12-05",
+      "awards": [
+        "P2024"
+      ],
+      "refs": [
+        "P2024-19",
+        "P2024-03"
+      ],
+      "daily": [
+        "attiresaint-storefronts"
+      ],
+      "summary": "A circa-1969 storefront introduces the place; three photographs from 2018 follow six seconds at one coffee counter.",
+      "provenance": "The photographic edition supersedes the illustrated ventanita draft. The earlier draft's section diagram is not claimed as present in this final edition. Riken Yamamoto / Field Shop with Kunwon are credited for Pangyo; Kouichi Satake photographed the studied view.",
+      "applications": [
+        [
+          "1",
+          "Storefront to everyday use",
+          "Start with the archival fruit-market front and identify Cuban coffee and Little Havana.",
+          "A first-time viewer understands what place and practice are being shown.",
+          "The cover's circa-1969 date must stay distinct from the 2018 counter sequence."
+        ],
+        [
+          "2–4",
+          "Yamamoto: an occupied shared edge",
+          "Keep sidewalk, customer, counter and oranges visible together.",
+          "The reader can see how the fruit market also becomes a coffee stop.",
+          "This is an editorial analogy with Pangyo, not a claim of identical architecture."
+        ],
+        [
+          "2–4",
+          "Use evidence as the rhythm",
+          "Advance recorded times 12:19:02, 12:19:05 and 12:19:08; keep a three-position marker.",
+          "The viewer has a reason to look again at the same basket and counter.",
+          "The photos do not establish that every cup belongs to one person."
+        ],
+        [
+          "Carousel and reel",
+          "A story-specific ending",
+          "Use four carousel frames and three source-photo moments in a matching 1080 × 1350 reel.",
+          "The edit ends where the observed story ends.",
+          "A photo essay is not continuous documentary footage."
+        ]
+      ],
+      "examples": [
+        1,
+        3,
+        4
+      ],
+      "media": "Documentary photographs with original editorial layout; per-image public-domain and CC BY-SA credits apply.",
+      "panels": [
+        "coffee-scenery/miami-little-havana/panels/01_Six_seconds_on_Calle_Ocho.png",
+        "coffee-scenery/miami-little-havana/panels/02_At_the_machine.png",
+        "coffee-scenery/miami-little-havana/panels/03_A_cafecito_in_hand.png",
+        "coffee-scenery/miami-little-havana/panels/04_Beside_the_oranges.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/miami-little-havana.md",
+      "frame_count": 4,
+      "provenance_status": "documented"
+    },
+    {
+      "id": "hong-kong",
+      "repo": "hong-kong",
+      "title": "Tea or coffee?",
+      "place": "Hong Kong",
+      "date": "2026-12-05",
+      "awards": [
+        "D1998"
+      ],
+      "refs": [
+        "D1998-41"
+      ],
+      "daily": [
+        "golkar-wordography"
+      ],
+      "summary": "A real diner, two separately prepared brews, hot and iced servings, and an illustrated menu slip explain yuenyeung in six frames.",
+      "provenance": "Use the six-frame illustrated photo essay, revision 2. Michael Riley is the specific Gattaca lettering reference; the broader D1998 studio portfolio does not make every example his work.",
+      "applications": [
+        [
+          "1–2",
+          "Photographs establish the place; graphics explain",
+          "Keep the diner's fans and signs, overlap an original order slip, and pair a preparation inset with a drawn cloth filter.",
+          "Local clues remain visible while the viewer learns the relevant action.",
+          "The preparation photo's venue is unrecorded; do not assign it to the diner."
+        ],
+        [
+          "3",
+          "Golkar / Riley: a readable word carries a second idea",
+          "Two labeled strokes from coffee and milk tea form the X in MIX.",
+          "The viewer understands that an apparently single brown drink contains two brews.",
+          "The stroke widths encode no recipe ratio; Gattaca's DNA lettering is not copied."
+        ],
+        [
+          "4–5",
+          "Respect each photograph's setting and light",
+          "Use separate hot and iced frames with individual tonal corrections.",
+          "The white mug, green marble, amber drink and ice retain local specificity.",
+          "These were photographed by different people on different occasions."
+        ],
+        [
+          "6",
+          "An original graphic closes the loop",
+          "Draw a bilingual ordering slip with hot and iced menu terms.",
+          "Readers can carry one practical phrase away.",
+          "The lettering is sourced; the slip is a new illustration, not a photographed shop menu."
+        ]
+      ],
+      "examples": [
+        1,
+        3,
+        6
+      ],
+      "media": "Color-graded documentary photography integrated with original illustration and diagrams; CC BY-SA 3.0 finished-edition terms.",
+      "panels": [
+        "coffee-scenery/hong-kong/panels/01_Tea_or_coffee.png",
+        "coffee-scenery/hong-kong/panels/02_Through_the_filter.png",
+        "coffee-scenery/hong-kong/panels/03_Two_brews.png",
+        "coffee-scenery/hong-kong/panels/04_Hot_on_Temple_Street.png",
+        "coffee-scenery/hong-kong/panels/05_Over_ice.png",
+        "coffee-scenery/hong-kong/panels/06_On_the_menu.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/hong-kong.md",
+      "frame_count": 6,
+      "provenance_status": "documented"
+    }
+  ],
+  "daily_references": [
+    {
+      "id": "gahwa-original-references",
+      "title": "Gahwa illustrations, charts and the initial moodboard",
+      "reviewed": "2026-11-17",
+      "creator": "Teresa Abboud / AramcoWorld; The Espresso Lab; user-selected moodboard authors not recovered",
+      "url": "https://www.aramcoworld.com/en/articles/2020/gahwa-renaissance",
+      "secondary": [
+        [
+          "The Espresso Lab charts",
+          "https://www.theespressolab.com/gahwa"
+        ],
+        [
+          "Initial user-selected moodboard",
+          "https://chatgpt.com/space/page_fc958dac073c8191b13c47146df4c7de"
+        ]
+      ],
+      "observed": [
+        "Coffee-painted people and small cup gestures carry the cultural narrative.",
+        "A flavor chart groups vocabulary, while a roast guide uses comparable photographic samples.",
+        "The selected moodboard contained eight unranked preferences; their individual authors are not yet recovered."
+      ],
+      "lesson": "Let a small, observed gesture carry one frame; use labels to clarify rather than overwhelm the object.",
+      "limit": "Inherited research is not a new daily link. Do not claim that an award winner shaped the first edition or reproduce a flavor wheel as a universal UAE standard.",
+      "examples": [
+        {
+          "label": "Teresa Abboud: hospitality illustration",
+          "url": "https://www.aramcoworld.com/en/articles/2020/gahwa-renaissance",
+          "image": "https://www.aramcoworld.com/-/media/aramco-world/articles/2020/gahwa-renaissance-images/image-2.webp"
+        },
+        {
+          "label": "The Espresso Lab: Gahwa Flavor Chart",
+          "url": "https://www.theespressolab.com/gahwa",
+          "image": "https://www.theespressolab.com/storage/gahwa-page/sections/7gSUPj5S2Vw0jJWQARD3MAUukEnFOpMAw9o7Ttav.webp"
+        }
+      ],
+      "diagram": [
+        "Recognize the cup",
+        "Read the gesture",
+        "Return to people"
+      ]
+    },
+    {
+      "id": "noton-himekuri",
+      "title": "NOTON Himekuri Calendar 2027",
+      "reviewed": "2026-11-26",
+      "published": "2026-11-23",
+      "creator": "Carsten Nicolai with nibo / NOTON",
+      "url": "https://www.instagram.com/reel/DgF19Ues31U/",
+      "secondary": [
+        [
+          "Official product and design credits",
+          "https://noton.info/product/nx018/"
+        ]
+      ],
+      "observed": [
+        "One large date anchors the page; surrounding information supports two slower readings.",
+        "Stable positions allow changing content to carry the sequence.",
+        "Orange appears on the observed Sunday and cover; the full color legend was not checked."
+      ],
+      "lesson": "One unmistakable entry point, then context, then attached detail; repeat useful positions while changing the story.",
+      "limit": "The product mixes astrological, astronomical and historical content. Do not call every symbol scientific or copy print-size labels into a phone layout.",
+      "examples": [
+        {
+          "label": "Official calendar photograph 1",
+          "url": "https://noton.info/product/nx018/",
+          "image": "https://noton.info/wp-content/uploads/Nx018_NIB2441.jpg"
+        },
+        {
+          "label": "Official calendar photograph 2",
+          "url": "https://noton.info/product/nx018/",
+          "image": "https://noton.info/wp-content/uploads/Nx018_NIB2446.jpg"
+        }
+      ],
+      "diagram": [
+        "One entry point",
+        "Useful context",
+        "Readable detail"
+      ]
+    },
+    {
+      "id": "ingredient-cutaways",
+      "title": "Ingredient cutaway carousel",
+      "reviewed": "2026-11-27",
+      "published": "2026-11-26",
+      "creator": "Eating Healthy Today; originating designer unverified",
+      "url": "https://www.instagram.com/p/DgOAD5eGluH/?img_index=5",
+      "secondary": [],
+      "observed": [
+        "An intact object and its cutaway share scale and silhouette.",
+        "Material texture differentiates the revealed contents; labels sit beside them.",
+        "The source's apparent layer sizes do not establish a consistent quantitative scale."
+      ],
+      "lesson": "Give readers an outside they recognize and an inside that answers one real question.",
+      "limit": "Food-health claims and ingredient proportions were not audited. The retained source image is private study material, not part of the public media pack.",
+      "examples": [
+        {
+          "label": "Selected creamer example: frame 5",
+          "url": "https://www.instagram.com/p/DgOAD5eGluH/?img_index=5"
+        },
+        {
+          "label": "Compare the repeated object treatment: frame 2",
+          "url": "https://www.instagram.com/p/DgOAD5eGluH/?img_index=2"
+        }
+      ],
+      "diagram": [
+        "Familiar outside",
+        "Functional section",
+        "What changes?"
+      ]
+    },
+    {
+      "id": "visual-rhythm",
+      "title": "Five types of visual rhythm",
+      "reviewed": "2026-11-28",
+      "published": "2026-10-19",
+      "creator": "The Design Trip; individual example-artwork authors unverified",
+      "url": "https://www.instagram.com/p/DerV_j7CB-p/",
+      "secondary": [],
+      "observed": [
+        "A repeated title/example/definition structure holds alternating, progressive, regular, random and flowing examples.",
+        "Equal stripes provide a regular beat; filled and outline states can introduce a contrast.",
+        "A nearly empty ending changes the reading speed."
+      ],
+      "lesson": "Decide what repeats, what changes and where the story needs a pause.",
+      "limit": "Naples uses regular repetition, contrasting states and a pause. Do not claim all five rhythm types were implemented.",
+      "examples": [
+        {
+          "label": "Original carousel: regular stripes and alternating shapes",
+          "url": "https://www.instagram.com/p/DerV_j7CB-p/"
+        },
+        {
+          "label": "Original carousel: near-empty closing beat",
+          "url": "https://www.instagram.com/p/DerV_j7CB-p/"
+        }
+      ],
+      "diagram": [
+        "Repeat",
+        "Change one state",
+        "Make room for a pause"
+      ]
+    },
+    {
+      "id": "desheng-values",
+      "title": "Judging an artist's long-term potential",
+      "reviewed": "2026-11-28",
+      "published": "2026-11-24",
+      "creator": "Desheng Art Museum / @desheng_art_museum_china; speaker not independently identified",
+      "url": "https://www.instagram.com/reel/DgJ9u4EBux7/",
+      "secondary": [],
+      "observed": [
+        "The speaker asks whether work has a recognizable voice with its maker's name covered.",
+        "Depth, craft and sustained development are evaluated across a body of work.",
+        "Professional recognition and market demand are separate signals; integrity and cross-cultural communication also matter."
+      ],
+      "lesson": "Test whether the visual choices make the local story recognizable and worth returning to.",
+      "limit": "This is a critical framework, not a photographic composition to copy or a promise of market performance.",
+      "examples": [
+        {
+          "label": "Watch the criteria on distinctive language and depth",
+          "url": "https://www.instagram.com/reel/DgJ9u4EBux7/"
+        },
+        {
+          "label": "Watch the discussion of craft, recognition and integrity",
+          "url": "https://www.instagram.com/reel/DgJ9u4EBux7/"
+        }
+      ],
+      "diagram": [
+        "Distinct voice",
+        "Grounded thought",
+        "Sustained craft"
+      ]
+    },
+    {
+      "id": "drench-reveal",
+      "title": "Drench logo reveal",
+      "reviewed": "2026-12-01",
+      "published": "2026-11-14",
+      "creator": "Drench / @drench.bottles; originating studio unverified",
+      "url": "https://www.instagram.com/reel/DfuNd8fNcAs/",
+      "secondary": [],
+      "observed": [
+        "A centered lowercase wordmark remains easy to find as mountain and cloud crops change.",
+        "The imagery gives way to navy construction lines and sparse annotations.",
+        "A restrained closing frame lets the reveal settle."
+      ],
+      "lesson": "Keep a meaningful anchor stable while its surroundings or state change.",
+      "limit": "Playback was muted. No soundtrack or precise motion timing was studied.",
+      "examples": [
+        {
+          "label": "Watch the changing photographic crops",
+          "url": "https://www.instagram.com/reel/DfuNd8fNcAs/"
+        },
+        {
+          "label": "Watch the construction-line and closing lockup states",
+          "url": "https://www.instagram.com/reel/DfuNd8fNcAs/"
+        }
+      ],
+      "diagram": [
+        "Stable anchor",
+        "Changing view",
+        "Quiet reveal"
+      ]
+    },
+    {
+      "id": "origins-of",
+      "title": "Origins Of identity and material sequence",
+      "reviewed": "2026-12-02",
+      "creator": "SLSH Studio",
+      "url": "https://www.instagram.com/reel/DfjCgomz1a4/",
+      "secondary": [
+        [
+          "Studio case study",
+          "https://www.slsh.studio/works/origins-of"
+        ]
+      ],
+      "observed": [
+        "Precise graphic compositions alternate with close views of rough natural surfaces.",
+        "The repeated O remains recognizable across cards, product and screen.",
+        "A grid and one sans serif keep the identity coherent across scale changes."
+      ],
+      "lesson": "Use an identifiable form to move from the whole object to its material behavior.",
+      "limit": "Borrow the relationship between scales; do not copy the wordmark, packaging or its exact palette.",
+      "examples": [
+        {
+          "label": "Studio image: wordmark and material",
+          "url": "https://www.slsh.studio/works/origins-of",
+          "image": "https://framerusercontent.com/images/WM5k3A2IulIinjwLtJx4ge64DY.png?height=923&width=1820"
+        },
+        {
+          "label": "Original reel: graphic-to-texture transitions",
+          "url": "https://www.instagram.com/reel/DfjCgomz1a4/"
+        }
+      ],
+      "diagram": [
+        "Whole object",
+        "Material close-up",
+        "Return to use"
+      ]
+    },
+    {
+      "id": "open-all-hours",
+      "title": "Every Project Starts With a Mood Board. Almost Nobody Asks Why",
+      "reviewed": "2026-12-03",
+      "published": "2026-11-30",
+      "creator": "Open All Hours; editorial pages signed Joe Diver",
+      "url": "https://www.instagram.com/p/DgYjK2ZAGAa/?img_index=6",
+      "secondary": [],
+      "observed": [
+        "Page 6 pairs a tactile sample-board photograph with a compact explanation of agreeing on direction.",
+        "Later pages question convergence when a mood board becomes the finished design.",
+        "Photographs, text over image and a type-only pink page vary the reading pace."
+      ],
+      "lesson": "Define the idea, choose evidence that advances it, then let each frame answer its own question.",
+      "limit": "This was the reference actually reviewed; another inaccessible reel was not analyzed. Do not use the mood board as a ready-made style.",
+      "examples": [
+        {
+          "label": "Frame 6: tactile board and explanation",
+          "url": "https://www.instagram.com/p/DgYjK2ZAGAa/?img_index=6"
+        },
+        {
+          "label": "Frame 13: idea-first argument",
+          "url": "https://www.instagram.com/p/DgYjK2ZAGAa/?img_index=13"
+        }
+      ],
+      "diagram": [
+        "Name the idea",
+        "Choose evidence",
+        "Design the sequence"
+      ]
+    },
+    {
+      "id": "attiresaint-storefronts",
+      "title": "Storefront photography",
+      "reviewed": "2026-12-04",
+      "published": "2026-11-22",
+      "creator": "AttireSaint; individual photographers require the original credits",
+      "url": "https://www.instagram.com/p/DgC77mFEc3a/?img_index=3",
+      "secondary": [],
+      "observed": [
+        "The selected third photograph presents a cream façade, COFFEE sign, doorway and street-side opening.",
+        "Bicycles and the upper story give scale and local context.",
+        "A repeated straight-on viewpoint makes differences between ordinary storefronts noticeable."
+      ],
+      "lesson": "Establish the whole place before moving toward the occupied edge and small everyday detail.",
+      "limit": "The illustrated Miami draft was superseded. In the final photographic edition, the lesson shapes image selection and sequence rather than a drawn section.",
+      "examples": [
+        {
+          "label": "Frame 3: selected storefront",
+          "url": "https://www.instagram.com/p/DgC77mFEc3a/?img_index=3"
+        },
+        {
+          "label": "Full carousel: compare repeated viewpoints",
+          "url": "https://www.instagram.com/p/DgC77mFEc3a/"
+        }
+      ],
+      "diagram": [
+        "Locate the place",
+        "Read the shared edge",
+        "Notice a small detail"
+      ]
+    },
+    {
+      "id": "golkar-wordography",
+      "title": "One letter performs the word",
+      "reviewed": "2026-12-05",
+      "creator": "Tohid Golkar",
+      "url": "https://www.instagram.com/reel/DgXSQcWIu8u/",
+      "secondary": [],
+      "observed": [
+        "BOOST keeps its word readable while the S position becomes a bolt.",
+        "In exercise, the x becomes a person with raised arms.",
+        "A pale background and dark lettering give the modified letter room to be read twice."
+      ],
+      "lesson": "Keep recognition intact while one letter adds a second, relevant meaning.",
+      "limit": "In Hong Kong, X joins two named brews. Its strokes are conceptual connections, not measured recipe quantities.",
+      "examples": [
+        {
+          "label": "Original reel: BOOST bolt example",
+          "url": "https://www.instagram.com/reel/DgXSQcWIu8u/"
+        },
+        {
+          "label": "Original reel: exercise figure example",
+          "url": "https://www.instagram.com/reel/DgXSQcWIu8u/"
+        }
+      ],
+      "diagram": [
+        "Read the word",
+        "Notice one change",
+        "Understand the second idea"
+      ]
+    }
+  ],
+  "award_profiles": "awards/profiles.json",
+  "award_references": "awards/references.jsonl",
+  "rights": "access-and-rights.md"
+}

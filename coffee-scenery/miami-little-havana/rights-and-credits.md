@@ -1,6 +1,6 @@
 # Six seconds on Calle Ocho · Rights and credits
 
-The source records below provide the original photographs and their rights information.
+Full-resolution source photographs are linked below from their original archives. Local production masters retain the original pixels and metadata.
 Panels 2–4 and the photographic reel are adaptations offered under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The adapted layouts resize and arrange the photographs with editorial text. The reel uses cuts between the three uncropped photographs. The originals retain the rights shown with each source.
 
 ## P1 · Los Pinarenos fruteria in Miami's Little Havana

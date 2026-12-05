@@ -25,3 +25,11 @@ Photography by Robert M. Overton (State Archives of Florida) and Infrogmation (W
 **Page check:** 4/4 original panels; every printed index is present exactly once.
 
 [Portfolio](../../README.md)
+
+## December 5 revision
+
+The cover and carousel caption were revised, a separate reel caption was added, and the reel now matches the carousel at 1080 × 1350. [Reel caption](reel-caption.txt). The photographic edition supersedes the earlier illustrated ventanita section as the current visual example.
+
+## Design inspiration
+
+[Award precedents, daily reference and panel-by-panel application](../inspiration/posts/miami-little-havana.md).

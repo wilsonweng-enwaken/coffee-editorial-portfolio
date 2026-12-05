@@ -25,3 +25,7 @@ The artwork uses original AI-assisted editorial illustrations.
 
 - [Abu Dhabi Culture · Al Gahwa](https://abudhabiculture.ae/en/cultural-resources/learning-resources/cultural-heritage/al-gahwa)
 - [AramcoWorld · Gahwa Renaissance](https://www.aramcoworld.com/en/articles/2020/gahwa-renaissance)
+
+## Design inspiration
+
+[Award precedents, daily reference and panel-by-panel application](../../inspiration/posts/uae-story.md).

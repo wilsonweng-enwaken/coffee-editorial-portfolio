@@ -4,6 +4,8 @@ Two series by Wilson Weng on how coffee is made, experienced, and understood. Th
 
 ## Coffee Scenery
 
+[Design inspiration archive: sources, award studies and applied lessons](coffee-scenery/inspiration/README.md)
+
 Visual stories about the rituals, places, and people around a cup of coffee. Each piece includes the finished carousel, captions, and source notes.
 
 | Place | Story |
@@ -19,6 +21,7 @@ Visual stories about the rituals, places, and people around a cup of coffee. Eac
 | Costa Rica | [Through the cloth](coffee-scenery/costa-rica/README.md) |
 | Singapore | [Say it at the counter.](coffee-scenery/singapore/README.md) |
 | United States · Little Havana | [Six seconds on Calle Ocho](coffee-scenery/miami-little-havana/README.md) |
+| Hong Kong | [Tea or coffee?](coffee-scenery/hong-kong/README.md) |
 
 ## Espresso Coffee
 

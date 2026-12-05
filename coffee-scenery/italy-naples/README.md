@@ -25,3 +25,7 @@ The artwork uses original AI-assisted editorial illustrations.
 - [Comune di Napoli · CittàComune, December 2024](https://static-www.comune.napoli.it/wp-content/uploads/2025/09/CittaComune__Speciale_Natale.pdf?mode=download)
 - [Ceraldi Caffè · Caffè sospeso](https://www.ceraldicaffe.it/en/stories/caffe-sospeso/)
 - [D&AD · Designing Paris 2024](https://www.dandad.org/work/d-ad-awards-archive/designing-paris-2024)
+
+## Design inspiration
+
+[Award precedents, daily reference and panel-by-panel application](../inspiration/posts/italy-naples.md).

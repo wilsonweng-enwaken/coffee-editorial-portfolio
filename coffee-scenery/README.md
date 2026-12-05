@@ -1,0 +1,18 @@
+# Coffee Scenery
+
+Visual stories about coffee, people and place.
+
+[Design inspiration archive](inspiration/README.md) · [Agent reading guide](inspiration/START_HERE.md)
+
+- [United Arab Emirates · The language of hospitality](uae/the-language-of-hospitality/README.md) — 8 frames · [design study](inspiration/posts/uae-gahwa.md)
+- [United Arab Emirates · A small cup. A large welcome.](uae/a-small-cup-a-large-welcome/README.md) — 8 frames · [design study](inspiration/posts/uae-story.md)
+- [South India · First, wait. Then, pour.](india/README.md) — 8 frames · [design study](inspiration/posts/india.md)
+- [Aichi, Japan · A regional breakfast custom](japan/README.md) — 8 frames · [design study](inspiration/posts/japan.md)
+- [Vietnam · Inside Vietnamese iced milk coffee](vietnam/README.md) — 8 frames · [design study](inspiration/posts/vietnam.md)
+- [Naples, Italy · An espresso for someone you’ll never meet](italy-naples/README.md) — 7 frames · [design study](inspiration/posts/italy-naples.md)
+- [Ethiopia and a documented diaspora event · Coffee makes time to talk](ethiopia/README.md) — 6 frames · [design study](inspiration/posts/ethiopia.md)
+- [Türkiye · After the last sip](turkiye/README.md) — 6 frames · [design study](inspiration/posts/turkiye.md)
+- [Costa Rica · Through the cloth](costa-rica/README.md) — 5 frames · [design study](inspiration/posts/costa-rica.md)
+- [Singapore · Say it at the counter.](singapore/README.md) — 5 frames · [design study](inspiration/posts/singapore.md)
+- [Little Havana, Miami · Six seconds on Calle Ocho](miami-little-havana/README.md) — 4 frames · [design study](inspiration/posts/miami-little-havana.md)
+- [Hong Kong · Tea or coffee?](hong-kong/README.md) — 6 frames · [design study](inspiration/posts/hong-kong.md)

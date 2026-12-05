@@ -26,3 +26,7 @@ The artwork uses original AI-assisted editorial illustrations.
 - [Vietnam Tourism · Recipe collection](https://images.vietnam.travel/2020-10/Recipes%20from%20Vietnam%20Tourism%20Board.pdf)
 - [Nguyen Coffee Supply · The phin filter](https://nguyencoffeesupply.com/blogs/news/what-is-the-vietnamese-phin-filter)
 - [Pritzker Prize · Richard Rogers](https://www.pritzkerprize.com/laureates/2007)
+
+## Design inspiration
+
+[Award precedents, daily reference and panel-by-panel application](../inspiration/posts/vietnam.md).

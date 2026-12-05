@@ -25,3 +25,7 @@ The artwork uses original AI-assisted editorial illustrations.
 
 - [Abu Dhabi Culture · Al Gahwa](https://abudhabiculture.ae/en/cultural-resources/learning-resources/cultural-heritage/al-gahwa)
 - [Experience Abu Dhabi · Emirati food and coffee](https://visitabudhabi.ae/en/things-to-do/culture/emirati-culture/food-and-coffee)
+
+## Design inspiration
+
+[Award precedents, daily reference and panel-by-panel application](../../inspiration/posts/uae-gahwa.md).

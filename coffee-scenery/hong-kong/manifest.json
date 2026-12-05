@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "title": "Tea or coffee?",
+  "release_date": "2026-12-05",
+  "frame_count": 6,
+  "dimensions": [
+    1080,
+    1350
+  ],
+  "edition": "Illustrated photographic edition, revision 2",
+  "files": [
+    {
+      "path": "panels/01_Tea_or_coffee.png",
+      "bytes": 1736819,
+      "sha256": "2ead82b46a07de6fdd935ba5fb2e55aedeef917b8904b1c116370a0bfce0446b"
+    },
+    {
+      "path": "panels/02_Through_the_filter.png",
+      "bytes": 629575,
+      "sha256": "32a3d51a378baf6d372d4ddda69bdc0ff7d9710a696842168c40b82cf661ffde"
+    },
+    {
+      "path": "panels/03_Two_brews.png",
+      "bytes": 541057,
+      "sha256": "8e0483cb2f7698625c30b2c1816866cff2955713b058840acbc58ac139aad2b4"
+    },
+    {
+      "path": "panels/04_Hot_on_Temple_Street.png",
+      "bytes": 1658443,
+      "sha256": "b261fb6141f597d2a97f83b5729ac13c162eec6db7514af17fc20381696d7ae8"
+    },
+    {
+      "path": "panels/05_Over_ice.png",
+      "bytes": 889331,
+      "sha256": "f2efd97adb6adbcf09b42758c8050ffa0a29d546b13f6d069ad1ce1ca6482cb4"
+    },
+    {
+      "path": "panels/06_On_the_menu.png",
+      "bytes": 138110,
+      "sha256": "8de390d4604db258007baaccd7a1aa758b42a077ca0dc79419b0b10cddab6b7b"
+    },
+    {
+      "path": "motion.mp4",
+      "bytes": 1550677,
+      "sha256": "97cb94e3ac735e841e149ff3d5baa8c22ed3a5cab503138abcfdb43871b56cd0"
+    },
+    {
+      "path": "caption.txt",
+      "bytes": 1626,
+      "sha256": "5ce3cbb66d729df7121a046fcbd1bf1998e82068b402ed5a50b746754aed22eb"
+    },
+    {
+      "path": "reel-caption.txt",
+      "bytes": 1539,
+      "sha256": "782f73894364fe94860cf84c565710c8a70536e9f5a34e645d0e55e36f836c86"
+    },
+    {
+      "path": "alt-text.txt",
+      "bytes": 1298,
+      "sha256": "5dbc7722e54c33e42bf5e67819fdd906bf3a2d71786b0b09e99ecb53169ec59b"
+    },
+    {
+      "path": "photo-credits.json",
+      "bytes": 6779,
+      "sha256": "d3d5a4f6ca5b0d42ba87b6d06a9232daa50a90bac64d49d7992bca7c9cb343e8"
+    },
+    {
+      "path": "rights-and-credits.md",
+      "bytes": 3995,
+      "sha256": "b3f2c731a5884bad5549be8e3a99e4f42f469a7aef4a98886c80987bef63f5f5"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 1746,
+      "sha256": "ec6ad24a223557eaf262b7a64b8656c865acf8d054c3bd27e000ef2357733755"
+    },
+    {
+      "path": "design-sources.json",
+      "bytes": 1988,
+      "sha256": "8ba835d49f4e6cf0cc74451bb3116bd3dc5c3001d7f5838ffe9cb0e8fc79c8ec"
+    },
+    {
+      "path": "design-learning.json",
+      "bytes": 3940,
+      "sha256": "63505036e4a62198f7b14d81fb24160d653e83b1aaf9643ef1237f305aa5b8f6"
+    }
+  ],
+  "source_master_retained": true,
+  "rights_file": "rights-and-credits.md",
+  "inspiration": "../inspiration/posts/hong-kong.md"
+}

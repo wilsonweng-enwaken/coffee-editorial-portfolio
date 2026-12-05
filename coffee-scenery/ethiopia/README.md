@@ -24,3 +24,7 @@ The artwork uses original AI-assisted editorial illustrations.
 - [Ethiopian Coffee and Tea Authority · Coffee ceremony](https://ethiocta.gov.et/wp-content/uploads/2022/09/ECTA-new-Coffee-Booklet-.pdf#page=6)
 - [Virginia Folklife · A practitioner’s account](https://www.virginiafolklife.org/sights-sounds/lemlem-gebray-and-datta-and-akeza-seyoum/)
 - [Kéré Architecture · Gando Primary School Extension](https://www.kerearchitecture.com/work/building/gando-primary-school-extension)
+
+## Design inspiration
+
+[Award precedents, daily reference and panel-by-panel application](../inspiration/posts/ethiopia.md).
