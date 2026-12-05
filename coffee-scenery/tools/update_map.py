@@ -1,4 +1,4 @@
-"""Refresh the README map and standalone GeoJSON after adding a story.
+"""Refresh the README preview, clickable map, and GeoJSON after adding a story.
 
 Add the story to inspiration/catalog.json and list its ID at the relevant
 pin in map-locations.json. Use approximate positions for regional stories.
@@ -14,8 +14,114 @@ from pathlib import Path
 
 SCENERY = Path(__file__).resolve().parents[1]
 REPO = "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio"
+MAP_URL = "https://raw.githubusercontent.com/wilsonweng-enwaken/coffee-editorial-portfolio/main/coffee-scenery/story-map.svg"
 BEGIN = "<!-- coffee-scenery-map:start -->"
 END = "<!-- coffee-scenery-map:end -->"
+
+# Keep labels clear of neighboring pins at a world-map scale.
+LABEL_OFFSETS = {
+    "united-arab-emirates": (12, -14),
+    "south-india": (12, 20),
+    "vietnam": (12, 19),
+    "naples": (-12, -9),
+    "ethiopia": (-12, 6),
+    "costa-rica": (-12, 16),
+    "singapore": (12, 19),
+    "little-havana": (-12, -7),
+}
+
+
+def story_url(story):
+    return f"{REPO}/blob/main/coffee-scenery/{story['repo']}/README.md"
+
+
+def project(lon, lat):
+    return 40 + (lon + 180) * 1040 / 360, 114 + (84 - lat) * 416 / 144
+
+
+def draw_world():
+    land = json.loads((SCENERY / "tools/map-land.json").read_text(encoding="utf-8"))
+    rings = []
+    for polygon in land:
+        for ring in polygon:
+            points = "L".join(f"{x:.1f},{y:.1f}" for x, y in (project(*point) for point in ring))
+            rings.append("M" + points + "Z")
+    graticule = []
+    for lon in range(-150, 180, 30):
+        x, _ = project(lon, 0)
+        graticule.append(f"M{x:.1f},114V530")
+    for lat in range(-30, 70, 30):
+        _, y = project(0, lat)
+        graticule.append(f"M40,{y:.1f}H1080")
+    return (
+        f'<g clip-path="url(#frame)"><rect x="40" y="114" width="1040" height="416" fill="#e7eeed"/>'
+        f'<path d="{"".join(graticule)}" stroke="#ccd9d6" stroke-width="1" fill="none"/>'
+        f'<path d="{"".join(rings)}" fill="#d7d8bf" stroke="#bfc2a6" stroke-width=".65" fill-rule="evenodd"/></g>'
+    )
+
+
+def draw_map(locations, stories):
+    escape = html.escape
+    shared = [place for place in locations if len(place["stories"]) > 1]
+    height = 574 + sum(50 + 33 * len(place["stories"]) for place in shared)
+    pieces = [f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 {height}" width="1120" height="{height}" role="group" aria-labelledby="map-title map-desc">
+<title id="map-title">Coffee Scenery world map</title>
+<desc id="map-desc">Locations include broad regions. Select a marked place or its label to open a story. Shared pins lead to a list of stories below the map.</desc>
+<defs><clipPath id="frame"><rect x="40" y="114" width="1040" height="416" rx="10"/></clipPath></defs>
+<style>
+  text {{font-family:system-ui,sans-serif;fill:#1d302a}}
+  a {{cursor:pointer}}
+  .place {{font-weight:650;font-size:16px;paint-order:stroke;stroke:#eef1e8;stroke-width:4px;stroke-linejoin:round}}
+  .dot {{fill:#a33f2b;stroke:#fff9f2;stroke-width:2px}}
+  a:hover .dot,a:focus .dot {{fill:#412e79;stroke-width:3px}}
+  a:hover .place,a:focus .place {{fill:#762b1a;text-decoration:underline}}
+  .story-link {{fill:#7c301f;text-decoration:underline;font-size:17px}}
+  .card.section-highlight:target .card-bg {{stroke:#a33f2b;stroke-width:3px}}
+  a:hover .story-link,a:focus .story-link {{fill:#412e79}}
+  .detail {{font-size:16px;fill:#394840}}
+  .credit {{font-size:13px;fill:#52635a}}
+</style>
+<rect width="1120" height="{height}" fill="#f6f4ea"/>
+<text x="40" y="55" font-size="40" font-weight="700" style="font-family:Georgia,serif">Coffee Scenery</text>
+<text class="detail" x="42" y="88">Select a place to read its story.</text>
+{draw_world()}
+''']
+    # Draw labels first so all pins stay visible if future labels overlap.
+    for place in locations:
+        pin_id = place["id"]
+        x, y = project(*place["coordinates"])
+        dx, dy = LABEL_OFFSETS.get(pin_id, (12, -9))
+        anchor = "end" if dx < 0 else "start"
+        group = place["stories"]
+        destination = story_url(stories[group[0]]) if len(group) == 1 else f"#stories-{pin_id}"
+        label = place["place"]
+        title = stories[group[0]]["title"] if len(group) == 1 else f"{len(group)} stories"
+        description = escape(f"{label} · {title}", quote=True)
+        pieces.append(
+            f'<a href="{destination}" aria-label="{description}"><title>{description}</title>'
+            f'<circle cx="{x:.1f}" cy="{y:.1f}" r="13" fill="transparent"/>'
+            f'<circle class="dot" cx="{x:.1f}" cy="{y:.1f}" r="6"/>'
+            f'<text class="place" x="{x+dx:.1f}" y="{y+dy:.1f}" text-anchor="{anchor}">{escape(label)}</text></a>'
+        )
+    pieces.append('<text class="credit" x="42" y="555">Regional pins are approximate. Land outlines from Natural Earth.</text>')
+    card_y = 574
+    for place in shared:
+        inset = 50 + 33 * len(place["stories"])
+        pieces.append(
+            f'<g class="card section-highlight" id="stories-{place["id"]}">'
+            f'<rect class="card-bg" x="40" y="{card_y}" width="1040" height="{inset-18}" rx="8" fill="#ede9db"/>'
+            f'<text x="58" y="{card_y+26}" font-size="17" font-weight="700">{escape(place["place"])}</text>'
+        )
+        for index, story_id in enumerate(place["stories"]):
+            story = stories[story_id]
+            pieces.append(
+                f'<a href="{story_url(story)}"><text class="story-link" x="58" y="{card_y+54+index*28}">'
+                f'{escape(story["title"])}</text></a>'
+            )
+        pieces.append("</g>")
+        card_y += inset
+    pieces.append("</svg>")
+    return "\n".join(pieces) + "\n"
 
 
 def map_features(locations, stories):
@@ -27,6 +133,8 @@ def map_features(locations, stories):
         pin_id = location["id"]
         coordinates = tuple(location["coordinates"])
         longitude, latitude = coordinates
+        if not re.fullmatch(r"[a-z0-9-]+", pin_id):
+            raise ValueError(f"Invalid map pin ID {pin_id}")
         if pin_id in pin_ids or coordinates in pin_coordinates:
             raise ValueError(f"Repeated pin ID or coordinates at {pin_id}")
         if not (-180 <= longitude <= 180 and -90 <= latitude <= 90):
@@ -43,7 +151,7 @@ def map_features(locations, stories):
             if not re.fullmatch(r"[a-z0-9-]+(?:/[a-z0-9-]+)*", story["repo"]):
                 raise ValueError(f"Invalid story path for {story_id}")
             pinned.add(story_id)
-            url = f"{REPO}/blob/main/coffee-scenery/{story['repo']}/README.md"
+            url = story_url(story)
             links.append(f'<a href="{url}" target="_blank" rel="noopener">{html.escape(story["title"])}</a>')
 
         features.append({
@@ -65,7 +173,7 @@ def map_features(locations, stories):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--check", action="store_true", help="Check both published map views without writing.")
+    parser.add_argument("--check", action="store_true", help="Check the published map files without writing.")
     args = parser.parse_args()
     records = json.loads((SCENERY / "inspiration/catalog.json").read_text(encoding="utf-8"))["records"]
     stories = {record["id"]: record for record in records}
@@ -79,19 +187,19 @@ def main():
     block = f"""{BEGIN}
 ## Explore the map
 
-Choose a pin to see the place and open its story. Shared pins offer multiple stories. Country and regional pins indicate the area covered.
+[![World map showing the places covered by Coffee Scenery. Select to open the interactive map.](story-map.svg)]({MAP_URL})
 
-```geojson
-{data}
-```
-
-[Open the map on its own](map.geojson) · [Browse stories by title](#stories)
+[Open the interactive map]({MAP_URL}) and select a pin to read its story. You can also [browse stories by title](#stories).
 {END}"""
     if readme.count(BEGIN) != 1 or readme.count(END) != 1:
         raise ValueError("Expected one map section in the Coffee Scenery README")
     start = readme.index(BEGIN)
     stop = readme.index(END, start) + len(END)
-    outputs = {readme_path: readme[:start] + block + readme[stop:], SCENERY / "map.geojson": data + "\n"}
+    outputs = {
+        readme_path: readme[:start] + block + readme[stop:],
+        SCENERY / "map.geojson": data + "\n",
+        SCENERY / "story-map.svg": draw_map(locations, stories),
+    }
     for path, content in outputs.items():
         if args.check:
             if not path.is_file() or path.read_text(encoding="utf-8") != content:
