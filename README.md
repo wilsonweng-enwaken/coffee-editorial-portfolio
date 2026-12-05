@@ -69,3 +69,4 @@ Illustrated notes from *Espresso Coffee: The Science of Quality*. Each section b
 ### [Chapter 6 — Storage and packaging](espresso-coffee/chapters/06_Storage_and_Packaging/README.md)
 
 - [6.1 — Physico-chemical changes during storage](espresso-coffee/chapters/06_Storage_and_Packaging/6.1_Physico_Chemical_Changes/README.md)
+- [6.2 — Packaging of roasted coffee](espresso-coffee/chapters/06_Storage_and_Packaging/6.2_Packaging_of_Roasted_Coffee/README.md)

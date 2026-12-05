@@ -1,6 +1,6 @@
 # Espresso Coffee — Chapters 2–6
 
-228 original image files, organized by chapter and subsection. This is a preservation archive: individual pages, alternate versions and composite sheets retain their original artwork. Source dates run from 4 November to 2 December 2026.
+237 original image files, organized by chapter and subsection. This is a preservation archive: individual pages, alternate versions and composite sheets retain their original artwork. Source dates run from 4 November to 5 December 2026.
 
 [Page completeness audit](00_Index_and_Registers/Page_Completeness_Audit.md) · [Image inventory](00_Index_and_Registers/Image_Register.csv) · [Downloadable visual directory](Directory.html)
 
@@ -15,3 +15,5 @@ The audit checks the printed page index and total. Complete numbered sets have e
 Recovered ZIP packages were CRC-tested and every archived PNG was decoded. Page numbering was read using OCR, with composite and ambiguous variants visually checked. This recovery does not constitute a new scientific review of every claim. Source book photographs and presenter video packages are outside this public image archive.
 
 Navigation follows Chapter → Section. Detailed topics such as §§3.11.1–3.11.11 are collected on the §3.11 page, with their original titles and complete image series.
+
+The 5 December release adds the complete §6.2 main carousel and the original §6.1.2 cover. §6.1.3 has its original caption and source notes. Remaining artwork is tracked in the page audit.

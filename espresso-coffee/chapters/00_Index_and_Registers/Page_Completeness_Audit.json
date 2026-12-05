@@ -997,15 +997,25 @@
   {
     "section": "6.1.2",
     "version": "20261203",
-    "file_count": 0,
-    "reported_file_count": null,
-    "printed_total": null,
-    "unique_printed_indices": [],
-    "missing_indices": null,
+    "file_count": 1,
+    "reported_file_count": 6,
+    "printed_total": 6,
+    "unique_printed_indices": [
+      1
+    ],
+    "missing_indices": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
     "duplicate_indices": [],
-    "status": "PENDING_RECOVERY",
-    "note": "Original artwork unavailable for verification on 2026-12-04. Source conversation remained stuck loading. Reported links do not establish recovered files or printed-page completeness.",
-    "files": []
+    "status": "INCOMPLETE_NUMBERED",
+    "note": "Original cover recovered and visually checked as 01 / 06. Downloads for the remaining five pages did not finish.",
+    "files": [
+      "06_Storage_and_Packaging/6.1_Physico_Chemical_Changes/Images/20261203/01_staling_kinetics.png"
+    ]
   },
   {
     "section": "6.1.3",
@@ -1017,7 +1027,51 @@
     "missing_indices": null,
     "duplicate_indices": [],
     "status": "PENDING_RECOVERY",
-    "note": "Original artwork unavailable for verification on 2026-12-04. Source conversation remained stuck loading. Reported links do not establish recovered files or printed-page completeness.",
+    "note": "Caption archived. The source reports eight individual PNGs; no image bytes or printed totals verified. The ZIP did not download.",
+    "files": []
+  },
+  {
+    "section": "6.2",
+    "version": "20261205",
+    "file_count": 8,
+    "reported_file_count": 8,
+    "printed_total": 8,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_NUMBERED",
+    "note": "All eight distinct original PNGs decoded. Printed indices 01–08 and total 08 checked at original size.",
+    "files": [
+      "06_Storage_and_Packaging/6.2_Packaging_of_Roasted_Coffee/Images/20261205/01_packaging_of_roasted_coffee.png",
+      "06_Storage_and_Packaging/6.2_Packaging_of_Roasted_Coffee/Images/20261205/02_packaging_materials.png",
+      "06_Storage_and_Packaging/6.2_Packaging_of_Roasted_Coffee/Images/20261205/03_packaging_techniques.png",
+      "06_Storage_and_Packaging/6.2_Packaging_of_Roasted_Coffee/Images/20261205/04_air_vs_vacuum_packaging.png",
+      "06_Storage_and_Packaging/6.2_Packaging_of_Roasted_Coffee/Images/20261205/05_inert_gas_and_pressurization.png",
+      "06_Storage_and_Packaging/6.2_Packaging_of_Roasted_Coffee/Images/20261205/06_active_packaging.png",
+      "06_Storage_and_Packaging/6.2_Packaging_of_Roasted_Coffee/Images/20261205/07_control_parameters.png",
+      "06_Storage_and_Packaging/6.2_Packaging_of_Roasted_Coffee/Images/20261205/08_logistics_testing_and_references.png"
+    ]
+  },
+  {
+    "section": "6.2.3.5",
+    "version": "20261205 / supplementary",
+    "file_count": 0,
+    "reported_file_count": 1,
+    "printed_total": null,
+    "unique_printed_indices": [],
+    "missing_indices": null,
+    "duplicate_indices": [],
+    "status": "PENDING_RECOVERY",
+    "note": "Separately linked supplement remains unavailable. The eight-panel main carousel is complete.",
     "files": []
   }
 ]

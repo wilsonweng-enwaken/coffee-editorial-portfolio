@@ -45,11 +45,11 @@ Reviewed 2 December 2026. Printed indices were read with macOS Vision and compos
 
 §2.4 retains a 1/7 cover and a separate unnumbered overview. Pages 2–7 remain absent from the recovered originals. §3.5 retains five alternate 1/5 covers plus a distinct six-panel composite; those are not six consecutive carousel pages. §2.5 contains five alternate five-panel composites, not five individual slides. §3.3 includes a complete five-page carousel, with printed 04/05 and 05/05 shown in numerical order in the directory, plus separately retained drafts and composites. §3.7.1 has inconsistent page/category numbering, so it is not certified as a numbered sequence. A pending decorative frame in §§3.11.1–3.11.8 does not affect the verified 1–12 carousel.
 
-## Pending series — checked 4 December 2026
+## Chapter 6 recovery update · 5 December 2026
 
-| Section | Source date | Archived files | Reported files | Status |
-|---|---|---:|---:|---|
-| 6.1.2 — Staling kinetics | 3 December 2026 | 0 | Unconfirmed | PENDING_RECOVERY |
-| 6.1.3 — Other physico-chemical changes | 4 December 2026 | 0 | 8 | PENDING_RECOVERY |
-
-The original image files have not yet been recovered. Their printed indices and totals therefore remain unverified. The earlier six-image opening series ends at §6.1.1 and does not satisfy either entry.
+| Series | Archived artwork | Printed total | Result |
+|---|---:|---:|---|
+| [6.1.2 · Staling kinetics](../06_Storage_and_Packaging/6.1_Physico_Chemical_Changes/README.md#612--staling-kinetics) | 1 | 6 | INCOMPLETE_NUMBERED. Cover 01/06 verified. Missing 02–06. |
+| [6.1.3 · Other physico-chemical changes](../06_Storage_and_Packaging/6.1_Physico_Chemical_Changes/README.md#613--other-physico-chemical-changes) | 0 | Unverified | PENDING_RECOVERY. Eight images reported. Caption archived. |
+| [6.2 · Packaging of roasted coffee](../06_Storage_and_Packaging/6.2_Packaging_of_Roasted_Coffee/README.md) | 8 | 8 | COMPLETE_NUMBERED. All eight printed indices verified. |
+| §6.2.3.5 · Testing of finished products supplement | 0 | Unverified | PENDING_RECOVERY. Separate download from the eight main pages. |

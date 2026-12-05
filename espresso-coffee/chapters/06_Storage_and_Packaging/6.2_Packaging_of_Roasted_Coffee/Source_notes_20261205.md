@@ -1,0 +1,11 @@
+# Packaging of roasted coffee · source notes
+
+Book section reviewed 5 December 2026. The main eight-panel set was recovered from the original gallery. The separately linked finished-product-testing supplement is pending.
+
+The book evidence is O. Savonitti's §6.2, p. 245 from the 4 December upload and pp. 246–255 from the 5 December uploads. Page 255 completes finished-product testing and starts the chapter references. The continuing bibliography pages are outside the source set.
+
+- **Materials and atmosphere, §§6.2.1–6.2.2.** The book compares rigid containers and flexible laminates, then covers air, vacuum, inert gas, industrial pressurization and active packaging. Barrier material, seals, headspace and CO₂ release are separate considerations. A one-way valve vents CO₂. Scavengers change the package atmosphere while they have capacity. Table 6.5 gives historical barrier categories. Its water-vapor footnote uses inconsistent area units between its notation and prose. Use verified material-specific test methods and units if quoting performance. Glöss et al. tracked headspace ratios in packaged whole beans and capsules and reported an association with barrier properties under their test conditions. [Glöss et al., 2014](https://pubmed.ncbi.nlm.nih.gov/24801853/).
+- **Process controls, §§6.2.3.1–6.2.3.4.** The book connects material selection and conditioning to residual oxygen, pressure, seal integrity, temperature and time. Table 6.6 gives historical package and shelf-life examples. The numerical shelf-life and temperature rules describe the book's context. Current commercial specifications or transport decisions require product, package and route evidence.
+- **Finished-product testing, §6.2.3.5.** Pages 254–255 discuss the limitations of peroxide tests, linoleic acid, electron spin resonance and volatile measurements. The book pairs headspace gas chromatography with sensory evaluation. Its example divides 2-methylfuran by butanone. Smrke et al. use the reciprocal, 2-butanone divided by 2-methylfuran, for their whole-bean package-opening experiment. Identify the ratio orientation, sample, storage conditions and analytical method before comparing numbers. [Smrke et al., 2022](https://digitalcollection.zhaw.ch/items/48122922-c9a1-49de-94f8-1d74c0d33c5c/full).
+
+[Back to §6.2](README.md)
