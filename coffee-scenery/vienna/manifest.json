@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "title": "A handle on the news",
+  "release_date": "2026-12-07",
+  "frame_count": 6,
+  "dimensions": [
+    1080,
+    1350
+  ],
+  "edition": "First Vienna photographic edition",
+  "printed_indices_verified": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "printed_total_verified": 6,
+  "image_rights": "CC BY-SA 4.0 for the adapted edition. Individual source terms in rights-and-credits.md.",
+  "files": [
+    {
+      "path": "panels/01_A_handle_on_the_news.png",
+      "bytes": 1620649,
+      "sha256": "4f5ce686a79a58028bbcf84b4e2bf67a13ff08ac87fe9358c337d74ab48d5e79"
+    },
+    {
+      "path": "panels/02_Take_a_seat.png",
+      "bytes": 1322399,
+      "sha256": "79f44790b02d06898c578127fe908ccdb5a95aba039ac3219c5052676895ad32"
+    },
+    {
+      "path": "panels/03_The_second_glass.png",
+      "bytes": 1363428,
+      "sha256": "854ac0334eb5ea92dec95c36cbcee7ce9a94427caaa3d6a2de4acf86bfe918fd"
+    },
+    {
+      "path": "panels/04_Follow_the_fold.png",
+      "bytes": 1444392,
+      "sha256": "e9a09fd536fe2791934225398506f2d5fdad607955180f445430e74cab1f899e"
+    },
+    {
+      "path": "panels/05_Two_ways_to_hold_the_news.png",
+      "bytes": 139008,
+      "sha256": "b9ab86edadaf0ad8c13b7bf9c0553348f0d1af47e874d913ce8e111b19959690"
+    },
+    {
+      "path": "panels/06_Time_to_read.png",
+      "bytes": 672790,
+      "sha256": "27d93b580f248a93af1e8b2ed7aab0d1f94eec0a28cbd90e930592dcfc704f39"
+    },
+    {
+      "path": "motion.mp4",
+      "bytes": 1629583,
+      "sha256": "e0e95236020443ab2089ffcbe24cad1573ea1c7115f63d86f91d69631a9ffda7"
+    },
+    {
+      "path": "caption.txt",
+      "bytes": 1726,
+      "sha256": "6f41108c284180fc42851cfb1f48fa091ab2ea6cde05b8918c71e50cc574dee1"
+    },
+    {
+      "path": "reel-caption.txt",
+      "bytes": 1562,
+      "sha256": "5ecb5b29a1322c0a5b8911a6f3f5ca682674bc12dab69d49c3f823d426ad5d49"
+    },
+    {
+      "path": "alt-text.txt",
+      "bytes": 1397,
+      "sha256": "a43d4484cef7de2df22465548ad34dee1cdc89a2703d031a95346050af27e900"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 5184,
+      "sha256": "a9d3b46b25395b305407fe3d2c9477c5775ac6fcaaf6be7c0e2d7ed76c14f86e"
+    },
+    {
+      "path": "photo-credits.json",
+      "bytes": 6625,
+      "sha256": "3a2e7fb8d352e8a7db02dd20f45139b4230ca854fca59250f7ec6c68e6b72aec"
+    },
+    {
+      "path": "rights-and-credits.md",
+      "bytes": 1774,
+      "sha256": "03b14c7724ac2554a7503432aace05f966ed8664ce4ef1278899c9e5058d3392"
+    },
+    {
+      "path": "design-notes.md",
+      "bytes": 5716,
+      "sha256": "da7f1dfd8910d51b9544d3adffa094a8052ce6ede5a504b8ffa3b84f25af3480"
+    },
+    {
+      "path": "storyboard.json",
+      "bytes": 3214,
+      "sha256": "217a28483aac2ebf868f6f032599f88636734cf638699cea7350581c4f35c989"
+    },
+    {
+      "path": "motion-storyboard.json",
+      "bytes": 1884,
+      "sha256": "0f4b0cb1263720c06efabab1550e0b5c2df402d794ccbea9a1f03e56da607236"
+    }
+  ]
+}

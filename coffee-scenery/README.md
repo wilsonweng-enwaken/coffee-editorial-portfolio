@@ -26,3 +26,4 @@ Visual stories about coffee, people and place.
 - [Singapore · Say it at the counter.](singapore/README.md) — 5 frames · [design study](inspiration/posts/singapore.md)
 - [Little Havana, Miami · Six seconds on Calle Ocho](miami-little-havana/README.md) — 4 frames · [design study](inspiration/posts/miami-little-havana.md)
 - [Hong Kong · Tea or coffee?](hong-kong/README.md) — 6 frames · [design study](inspiration/posts/hong-kong.md)
+- [Vienna, Austria · A handle on the news](vienna/README.md) — 6 frames · [design study](inspiration/posts/vienna.md)

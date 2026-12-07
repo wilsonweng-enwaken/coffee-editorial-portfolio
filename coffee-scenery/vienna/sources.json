@@ -1,0 +1,112 @@
+[
+  {
+    "id": "D1",
+    "title": "Graphic Design Styles",
+    "publisher": "Seb Intel (@sebintel)",
+    "date": "30 October 2026",
+    "url": "https://www.instagram.com/reel/DfHpXsEiKFD/",
+    "type": "Reel and caption",
+    "scope": "20 styles announced; fixed left-hand list and right-hand specimen area. Three directly inspected examples: Art Deco, paper cutout, risograph. The post carries an AI content label.",
+    "reviewed": "2026-12-07"
+  },
+  {
+    "id": "D2",
+    "title": "The Guardian Relaunch issue",
+    "publisher": "D&AD",
+    "date": "2006 award",
+    "url": "https://www.dandad.org/work/d-ad-awards-archive/the-guardian-relaunch-issue",
+    "type": "Black Pencil winning work",
+    "scope": "Magazine & Newspaper Design / Complete Newspapers. The award entry describes navigation, visual journalism, photography and information graphics.",
+    "reviewed": "2026-12-07"
+  },
+  {
+    "id": "D3",
+    "title": "The Guardian",
+    "publisher": "Mark Porter Associates",
+    "date": "Project begins 2005; portfolio page undated",
+    "url": "https://markporter.com/work/the-guardian",
+    "type": "Designer portfolio",
+    "scope": "Porter recounts building the Guardian editorial design system through the print relaunch and adapting its principles to other formats.",
+    "reviewed": "2026-12-07"
+  },
+  {
+    "id": "D4",
+    "title": "The Guardian front page, 12 September 2005",
+    "publisher": "The Guardian",
+    "date": "12 September 2005",
+    "url": "https://image.guardian.co.uk/sys-files/Guardian/documents/2005/09/11/050912_g1_p01.pdf",
+    "type": "Original launch front page",
+    "scope": "The nameplate, large photograph, serif headlines and narrower columns show several entry points into the issue. Local award-library image D2006-01 provides another view of this page.",
+    "reviewed": "2026-12-07"
+  },
+  {
+    "id": "D5",
+    "title": "The Guardian unveils Berliner design and launch campaign",
+    "publisher": "Guardian News & Media",
+    "date": "9 September 2005",
+    "url": "https://www.theguardian.com/gnm-press-office/2005/sep/09/press-releases",
+    "type": "Publisher announcement",
+    "scope": "Names the in-house team led by Mark Porter, gives the 12 September launch date and identifies the bespoke typeface Guardian Egyptian.",
+    "reviewed": "2026-12-07"
+  },
+  {
+    "id": "C1",
+    "title": "Viennese coffee house culture",
+    "publisher": "Austrian Commission for UNESCO",
+    "date": "National inventory entry, 2011",
+    "url": "https://www.unesco.at/en/culture/intangible-cultural-heritage/inventory/element/viennese-coffee-house-culture",
+    "type": "National inventory",
+    "scope": "Marble-topped tables, Thonet chairs, alcoves, newspaper tables and lingering over coffee; explains how papers came into the coffeehouse. Austria's national inventory, inscribed in 2011.",
+    "reviewed": "2026-12-07"
+  },
+  {
+    "id": "C2",
+    "title": "Tips for coffee houses in the city center",
+    "publisher": "Vienna Tourist Board",
+    "date": "Undated web guide",
+    "url": "https://www.wien.info/en/dine-drink/coffeehouses/in-the-old-city-348958",
+    "type": "Local tourism board",
+    "scope": "Water served with coffee, reading, conversation and the address of Café Bräunerhof.",
+    "reviewed": "2026-12-07"
+  },
+  {
+    "id": "C3",
+    "title": "Das große Wiener Kaffeehaus-Experiment, Phase I",
+    "publisher": "MAK – Museum of Applied Arts, Vienna",
+    "date": "2 March–21 August 2011",
+    "url": "https://www.mak.at/programm/ausstellungen/das_grosse_wiener_kaffeehaus-experiment",
+    "type": "Museum exhibition",
+    "scope": "Connects the newspaper holder to affordable public access to knowledge and news, and discusses coffeehouse tables as places for reading, leisure and exchange.",
+    "reviewed": "2026-12-07"
+  },
+  {
+    "id": "C4",
+    "title": "Original Wiener Zeitungshalter",
+    "publisher": "Formpoet – Thomas Poganitsch",
+    "date": "Undated maker account",
+    "url": "https://www.formpoet.at/pages/zeitungshalter",
+    "type": "Viennese maker",
+    "scope": "The workshop describes its wooden holders, handmade in Vienna. Its account supplies context for the type of object. The 2004 photograph does not identify its maker.",
+    "reviewed": "2026-12-07"
+  },
+  {
+    "id": "C5",
+    "title": "Einspannen Ihrer Zeitung",
+    "publisher": "Formpoet – Thomas Poganitsch",
+    "date": "Undated instructions",
+    "url": "https://www.formpoet.at/pages/einspannen",
+    "type": "Maker's instructions",
+    "scope": "Illustrates two options on Formpoet's holder: clamp the paper at its outer edge or along the central fold. This is the basis of the original drawing on frame 5.",
+    "reviewed": "2026-12-07"
+  },
+  {
+    "id": "C6",
+    "title": "Mann liest Zeitung im Kaffeehaus",
+    "publisher": "Emil Mayer / Wien Museum",
+    "date": "Photographed 1905–1911",
+    "url": "https://sammlung.wienmuseum.at/en/object/1059220-mann-liest-zeitung-im-kaffeehaus/",
+    "type": "Museum object 111448/129",
+    "scope": "Dates and attributes the black-and-white glass slide. Lists its reuse status as CC0. The café is unidentified in the catalogue.",
+    "reviewed": "2026-12-07"
+  }
+]

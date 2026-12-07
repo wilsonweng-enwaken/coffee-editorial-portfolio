@@ -82,5 +82,12 @@
     "coordinates": [114.17, 22.31],
     "scope": "Yuenyeung at Hong Kong cha chaan teng diners.",
     "stories": ["hong-kong"]
+  },
+  {
+    "id": "vienna",
+    "place": "Vienna, Austria",
+    "coordinates": [16.36865, 48.20720],
+    "scope": "Café Bräunerhof, the documented location of the 2004 and 2025 coffeehouse photographs.",
+    "stories": ["vienna"]
   }
 ]

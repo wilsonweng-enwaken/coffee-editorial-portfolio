@@ -1,0 +1,61 @@
+{
+  "title": "A handle on the news",
+  "series": "Coffee Scenery",
+  "region": "Vienna, Austria",
+  "date": "2026-12-07",
+  "panels": [
+    {
+      "slug": "01_A_handle_on_the_news",
+      "headline": "A handle on the news",
+      "body": "Why is there a handle on the newspaper at this Viennese coffeehouse?",
+      "photos": [
+        "P2"
+      ],
+      "alt": "At Café Bräunerhof in Vienna, a wooden handle projects from an open newspaper in the foreground. A white coffee cup and water glass share a metal tray behind it. The opening asks why the newspaper has a handle."
+    },
+    {
+      "slug": "02_Take_a_seat",
+      "headline": "Take a seat",
+      "body": "Small marble-topped tables are a fixture of the traditional Viennese coffeehouse. At the Bräunerhof they sit between upholstered booths and curved wooden chairs.",
+      "photos": [
+        "P1",
+        "P6"
+      ],
+      "alt": "Two 2025 views of Café Bräunerhof show how the room is arranged. Pendant lights hang above small tables and curved booths. A second photograph brings a wooden chair and a pale, veined tabletop into view."
+    },
+    {
+      "slug": "03_The_second_glass",
+      "headline": "One cup. One glass.",
+      "body": "Water comes alongside the coffee. In this photograph, a teaspoon rests right across the rim of the glass.",
+      "photos": [
+        "P3"
+      ],
+      "alt": "Close-up of a coffee cup and water glass together on a metal tray, photographed at the Bräunerhof in 2025. A spoon lies horizontally across the glass. Two simple drawings underneath identify the coffee and the water."
+    },
+    {
+      "slug": "04_Follow_the_fold",
+      "headline": "Follow the fold",
+      "body": "A Zeitungshalter is a newspaper holder. It keeps loose sheets together as the café’s copy passes between readers.",
+      "photos": [
+        "P2"
+      ],
+      "alt": "An enlarged detail of the original 2004 table photograph shows the grip and folded newsprint. A small overview locates the detail in the complete scene. The term Zeitungshalter is translated as newspaper holder."
+    },
+    {
+      "slug": "05_Two_ways_to_hold_the_news",
+      "headline": "Two ways to hold the news",
+      "body": "A Viennese maker shows two positions for a holder. It can grip the outer edge of a newspaper or run along its centre fold.",
+      "photos": [],
+      "alt": "Two original diagrams use the same blue newspaper holder and pale sheet. In the first it grips the outer edge of the paper. In the second it follows the fold between two pages. The diagrams explain the two positions documented by Viennese maker Formpoet."
+    },
+    {
+      "slug": "06_Time_to_read",
+      "headline": "Time to read",
+      "body": "Emil Mayer photographed a man reading in a coffeehouse in 1905–1911. The pleasure of the Viennese coffeehouse is having somewhere to stay for another page.",
+      "photos": [
+        "P4"
+      ],
+      "alt": "Emil Mayer’s black-and-white photograph, dated 1905–1911, shows a man reading a newspaper through a café window. A second paper lies on the sill. The venue is unrecorded. The closing line reads “There’s a coffee on the bill. There’s time for another page.”"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "repository": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio",
   "records": [
     {
@@ -768,6 +768,80 @@
       "case_study": "coffee-scenery/inspiration/posts/hong-kong.md",
       "frame_count": 6,
       "provenance_status": "documented"
+    },
+    {
+      "id": "vienna",
+      "repo": "vienna",
+      "title": "A handle on the news",
+      "place": "Vienna, Austria",
+      "date": "2026-12-07",
+      "awards": [
+        "D2006"
+      ],
+      "refs": [
+        "D2006-01",
+        "D2006-02"
+      ],
+      "daily": [
+        "seb-intel-design-styles"
+      ],
+      "summary": "A wooden newspaper holder becomes a clue to Vienna’s coffeehouse reading culture.",
+      "provenance": "Documented in the first Vienna photographic edition. The winning Guardian relaunch supplies the reading hierarchy. Seb Intel’s reel supplies the steady reading landmark.",
+      "applications": [
+        [
+          "1",
+          "Porter: a strong point of entry",
+          "Pair the largest headline with a full table photograph and a small gold label on the grip.",
+          "The viewer sees a familiar cup before noticing the object that drives the story.",
+          "The scene records one table at Café Bräunerhof in 2004."
+        ],
+        [
+          "2–3",
+          "Porter: keep captions with evidence",
+          "Keep the photo captions close. Use smaller pictures and original vessel outlines to identify the seating and tray details.",
+          "The reader can connect the coffeehouse setting and service to the photographs.",
+          "The room and tray were photographed on different days in 2025."
+        ],
+        [
+          "4",
+          "Seb Intel: retain a reading landmark",
+          "Repeat the masthead, then revisit the opening photograph with a tight crop and name the Zeitungshalter beside it.",
+          "A familiar layout makes the new detail easy to find and understand.",
+          "The crop and overview come from the same 2004 photograph."
+        ],
+        [
+          "5",
+          "Compare one meaningful difference",
+          "Draw equal-scale papers and highlight the edge grip and fold grip in the same color.",
+          "The reader can see how moving the grip changes the position of the paper.",
+          "The two drawings document Formpoet’s holder. The maker of the 2004 object is unknown."
+        ],
+        [
+          "6",
+          "Let a photograph carry the ending",
+          "Keep the closing headline and the Mayer photograph in a restrained hierarchy. Preserve its grayscale.",
+          "The reader sees the activity the holder serves and ends with a human moment.",
+          "The café in the 1905–1911 photograph is unidentified."
+        ]
+      ],
+      "examples": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "media": "Six photo-based panels with original annotations and diagrams and a matching photo-essay reel. The adaptations use CC BY-SA 4.0.",
+      "panels": [
+        "coffee-scenery/vienna/panels/01_A_handle_on_the_news.png",
+        "coffee-scenery/vienna/panels/02_Take_a_seat.png",
+        "coffee-scenery/vienna/panels/03_The_second_glass.png",
+        "coffee-scenery/vienna/panels/04_Follow_the_fold.png",
+        "coffee-scenery/vienna/panels/05_Two_ways_to_hold_the_news.png",
+        "coffee-scenery/vienna/panels/06_Time_to_read.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/vienna.md",
+      "frame_count": 6,
+      "provenance_status": "documented"
     }
   ],
   "daily_references": [
@@ -1100,6 +1174,39 @@
         "Read the word",
         "Notice one change",
         "Understand the second idea"
+      ]
+    },
+    {
+      "id": "seb-intel-design-styles",
+      "title": "Twenty graphic design styles",
+      "reviewed": "2026-12-07",
+      "creator": "Seb Intel",
+      "url": "https://www.instagram.com/reel/DfHpXsEiKFD/",
+      "secondary": [],
+      "observed": [
+        "A list builds beside a picture area that stays in the same position.",
+        "A gilded railway platform, a layered profile and a blue coastal scene introduce Art Deco, paper cutout and risograph."
+      ],
+      "lesson": "Keep one reading landmark fixed so changes in the images are easy to follow.",
+      "limit": "The reel carries an AI label. Vienna uses credited documentary photographs and original explanatory graphics.",
+      "examples": [
+        {
+          "label": "Art Deco railway platform",
+          "url": "https://www.instagram.com/reel/DfHpXsEiKFD/"
+        },
+        {
+          "label": "Paper-cut profile",
+          "url": "https://www.instagram.com/reel/DfHpXsEiKFD/"
+        },
+        {
+          "label": "Risograph coastal steps",
+          "url": "https://www.instagram.com/reel/DfHpXsEiKFD/"
+        }
+      ],
+      "diagram": [
+        "A steady masthead sets orientation",
+        "A changing photograph carries the scene",
+        "A gold note identifies the clue"
       ]
     }
   ],

@@ -204,6 +204,23 @@
           22.31
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "vienna",
+      "properties": {
+        "title": "Vienna, Austria",
+        "description": "Café Bräunerhof, the documented location of the 2004 and 2025 coffeehouse photographs.<br><br><a href=\"https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/vienna/README.md\" target=\"_blank\" rel=\"noopener\">A handle on the news</a>",
+        "marker-color": "#9e472d",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.36865,
+          48.2072
+        ]
+      }
     }
   ]
 }

@@ -24,6 +24,7 @@ Visual stories about the rituals, places, and people around a cup of coffee. Eac
 | Singapore | [Say it at the counter.](coffee-scenery/singapore/README.md) |
 | United States · Little Havana | [Six seconds on Calle Ocho](coffee-scenery/miami-little-havana/README.md) |
 | Hong Kong | [Tea or coffee?](coffee-scenery/hong-kong/README.md) |
+| Vienna, Austria | [A handle on the news](coffee-scenery/vienna/README.md) |
 
 ## Espresso Coffee
 

@@ -1,0 +1,75 @@
+{
+  "location": "Vienna, Austria",
+  "format": "Silent photographic essay with direct cuts",
+  "width": 1080,
+  "height": 1350,
+  "frame_rate": 24,
+  "cards": [
+    {
+      "position": 1,
+      "hold": 4.75,
+      "role": "Front page",
+      "headline": "A handle on the news",
+      "source_png": "instagram/01_A_handle_on_the_news.png",
+      "source_svg": "editable/01_A_handle_on_the_news.svg",
+      "photo_ids": [
+        "P2"
+      ]
+    },
+    {
+      "position": 2,
+      "hold": 5,
+      "role": "The room",
+      "headline": "Take a seat",
+      "source_png": "instagram/02_Take_a_seat.png",
+      "source_svg": "editable/02_Take_a_seat.svg",
+      "photo_ids": [
+        "P1",
+        "P6"
+      ]
+    },
+    {
+      "position": 3,
+      "hold": 5,
+      "role": "Coffee on the tray",
+      "headline": "One cup. One glass.",
+      "source_png": "instagram/03_The_second_glass.png",
+      "source_svg": "editable/03_The_second_glass.svg",
+      "photo_ids": [
+        "P3"
+      ]
+    },
+    {
+      "position": 4,
+      "hold": 5.25,
+      "role": "The newspaper holder",
+      "headline": "Follow the fold",
+      "source_png": "instagram/04_Follow_the_fold.png",
+      "source_svg": "editable/04_Follow_the_fold.svg",
+      "photo_ids": [
+        "P2"
+      ]
+    },
+    {
+      "position": 5,
+      "hold": 6,
+      "role": "Edge and centre-fold comparison",
+      "headline": "Two ways to hold the news",
+      "source_png": "instagram/05_Two_ways_to_hold_the_news.png",
+      "source_svg": "editable/05_Two_ways_to_hold_the_news.svg",
+      "photo_ids": []
+    },
+    {
+      "position": 6,
+      "hold": 5.5,
+      "role": "The reader",
+      "headline": "Time to read",
+      "source_png": "instagram/06_Time_to_read.png",
+      "source_svg": "editable/06_Time_to_read.svg",
+      "photo_ids": [
+        "P4"
+      ]
+    }
+  ],
+  "title": "A handle on the news"
+}
