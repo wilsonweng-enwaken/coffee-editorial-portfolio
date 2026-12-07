@@ -7,9 +7,9 @@ Visual stories about coffee, people and place.
 <!-- coffee-scenery-map:start -->
 ## Explore the map
 
-[![World map showing the places covered by Coffee Scenery. Select to open the interactive map.](story-map.svg)](https://raw.githubusercontent.com/wilsonweng-enwaken/coffee-editorial-portfolio/main/coffee-scenery/story-map.svg)
+[![World map showing the places covered by Coffee Scenery. Select to open the interactive map.](story-map.svg)](https://cdn.jsdelivr.net/gh/wilsonweng-enwaken/coffee-editorial-portfolio@main/coffee-scenery/story-map.svg)
 
-[Open the interactive map](https://raw.githubusercontent.com/wilsonweng-enwaken/coffee-editorial-portfolio/main/coffee-scenery/story-map.svg) and select a pin to read its story. You can also [browse stories by title](#stories).
+[Open the interactive map](https://cdn.jsdelivr.net/gh/wilsonweng-enwaken/coffee-editorial-portfolio@main/coffee-scenery/story-map.svg) and select a pin to read its story. You can also [browse stories by title](#stories).
 <!-- coffee-scenery-map:end -->
 
 ## Stories

@@ -14,7 +14,11 @@ from pathlib import Path
 
 SCENERY = Path(__file__).resolve().parents[1]
 REPO = "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio"
-MAP_URL = "https://raw.githubusercontent.com/wilsonweng-enwaken/coffee-editorial-portfolio/main/coffee-scenery/story-map.svg"
+# The CDN serves the standalone map as SVG so browsers can follow its links.
+MAP_URL = (
+    "https://cdn.jsdelivr.net/gh/wilsonweng-enwaken/coffee-editorial-portfolio@main"
+    "/coffee-scenery/story-map.svg"
+)
 BEGIN = "<!-- coffee-scenery-map:start -->"
 END = "<!-- coffee-scenery-map:end -->"
 
