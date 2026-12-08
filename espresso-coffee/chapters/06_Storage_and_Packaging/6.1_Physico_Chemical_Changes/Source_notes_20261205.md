@@ -17,4 +17,8 @@ The five user photographs cover O. Savonitti's §6.1.3 on pp. 241–245. Page 24
 - **Lipids, §6.1.3.2.** The book discusses oxidation of unsaturated lipids and aldehyde formation. Figure 6.9 compares fatty-acid profiles of fresh and rancid beans. Page 244 pairs the name stearic acid with C16:0. Standard identities are **palmitic acid, C16:0**, and **stearic acid, C18:0**. Check the original study's peak assignments before replotting the chromatograms. [PubChem palmitic acid](https://pubchem.ncbi.nlm.nih.gov/compound/985), [PubChem stearic acid](https://pubchem.ncbi.nlm.nih.gov/compound/5281).
 - **Oil migration and light, §§6.1.3.3–6.1.3.4.** The book describes oil moving through bean pores and proposes that degassing, temperature and porosity influence it. It also discusses surface oil, clumping and light-promoted oxidation. Keep these as historical mechanisms. The 2026 accelerated-storage study combined headspace analysis, an electronic nose and near-infrared spectroscopy to track change in ground coffee under controlled stress conditions. Its measurements provide a contemporary method comparison under those conditions. [Accelerated storage study, 2026](https://pubmed.ncbi.nlm.nih.gov/41508450/).
 
+## 8 December 2026 · Original file recovery
+
+The six §6.1.2 images are from the original staling-kinetics gallery. Each printed index from 01/06 to 06/06 was matched to its PNG. The eight §6.1.3 files came from the original ZIP, with all indices from 01/08 to 08/08. The chapter archive preserves the diagrams as delivered. Its scientific notes retain the original experimental conditions and the distinction between source data and illustrations. [Source conversation](https://chatgpt.com/c/6ac7952a-6ee8-83e9-8db4-5b09c997d42b)
+
 [Back to §6.1](README.md)

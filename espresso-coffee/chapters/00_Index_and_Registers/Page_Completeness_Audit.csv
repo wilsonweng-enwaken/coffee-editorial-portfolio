@@ -38,4 +38,6 @@
 4.5-4.6,20261126_Package,18,18,1; 2; 3; 4; 5; 6; 7; 8; 9; 10; 11; 12; 13; 14; 15; 16; 17; 18,,,COMPLETE_NUMBERED,Every printed index from 1 through the printed total is present exactly once.
 5.1-5.2,20261127_Package,18,18,1; 2; 3; 4; 5; 6; 7; 8; 9; 10; 11; 12; 13; 14; 15; 16; 17; 18,,,COMPLETE_NUMBERED,Every printed index from 1 through the printed total is present exactly once.
 7.1–7.2,20261207,8,8,1; 2; 3; 4; 5; 6; 7; 8,,,COMPLETE_NUMBERED,Eight unique PNGs match printed indices 01/08–08/08.
-7.3,20261208,0,,,,,PENDING_RECOVERY,Caption draft retained in the local source archive. Artwork and graph corrections have not been verified.
+6.1.2,20261203,6,6,1; 2; 3; 4; 5; 6,,,COMPLETE_NUMBERED,All six original gallery files verified. The source did not expose a separate caption.
+6.1.3,20261204_Original_Package,8,8,1; 2; 3; 4; 5; 6; 7; 8,,,COMPLETE_NUMBERED,All eight original ZIP PNGs verified. Caption and source notes are available on the section page.
+7.3,20261208,0,8,,,,DRAFT_CORRECTION_PENDING,"Eight local draft PNGs, 01/08–08/08. Slides 4 and 5 need graph corrections. No panels are archived publicly."

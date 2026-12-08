@@ -45,12 +45,12 @@ Reviewed 2 December 2026. Printed indices were read with macOS Vision and compos
 
 §2.4 retains a 1/7 cover and a separate unnumbered overview. Pages 2–7 remain absent from the recovered originals. §3.5 retains five alternate 1/5 covers plus a distinct six-panel composite; those are not six consecutive carousel pages. §2.5 contains five alternate five-panel composites, not five individual slides. §3.3 includes a complete five-page carousel, with printed 04/05 and 05/05 shown in numerical order in the directory, plus separately retained drafts and composites. §3.7.1 has inconsistent page/category numbering, so it is not certified as a numbered sequence. A pending decorative frame in §§3.11.1–3.11.8 does not affect the verified 1–12 carousel.
 
-## Chapter 6 recovery update · 5 December 2026
+## Chapter 6 recovery update · 8 December 2026
 
 | Series | Archived artwork | Printed total | Result |
 |---|---:|---:|---|
-| [6.1.2 · Staling kinetics](../06_Storage_and_Packaging/6.1_Physico_Chemical_Changes/README.md#612--staling-kinetics) | 1 | 6 | INCOMPLETE_NUMBERED. Cover 01/06 verified. Missing 02–06. |
-| [6.1.3 · Other physico-chemical changes](../06_Storage_and_Packaging/6.1_Physico_Chemical_Changes/README.md#613--other-physico-chemical-changes) | 0 | Unverified | PENDING_RECOVERY. Eight images reported. Caption archived. |
+| [6.1.2 · Staling kinetics](../06_Storage_and_Packaging/6.1_Physico_Chemical_Changes/README.md#612--staling-kinetics) | 6 | 6 | COMPLETE_NUMBERED. All six original PNGs verified on 8 December. |
+| [6.1.3 · Other physico-chemical changes](../06_Storage_and_Packaging/6.1_Physico_Chemical_Changes/README.md#613--other-physico-chemical-changes) | 8 | 8 | COMPLETE_NUMBERED. All eight original ZIP files verified on 8 December. Caption archived. |
 | [6.2 · Packaging of roasted coffee](../06_Storage_and_Packaging/6.2_Packaging_of_Roasted_Coffee/README.md) | 8 | 8 | COMPLETE_NUMBERED. All eight printed indices verified. |
 | §6.2.3.5 · Testing of finished products supplement | 0 | Unverified | PENDING_RECOVERY. Separate download from the eight main pages. |
 
@@ -59,4 +59,4 @@ Reviewed 2 December 2026. Printed indices were read with macOS Vision and compos
 | Series | Archived artwork | Printed total | Result |
 |---|---:|---:|---|
 | [§§7.1–7.2 · Percolation](../07_Percolation/README.md) | 8 | 8 | COMPLETE_NUMBERED. Unique original images, 01/08–08/08. |
-| §7.3 · Modelling of the percolation process | 0 | Unverified | PENDING_RECOVERY. Artwork and graph corrections remain unverified. |
+| §7.3 · Modelling of the percolation process | 0 | 8 in draft | DRAFT_CORRECTION_PENDING. Slides 4 and 5 need graph corrections. |

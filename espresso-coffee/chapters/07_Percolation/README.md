@@ -9,7 +9,7 @@ M. Petracco’s chapter in *Espresso Coffee: The Science of Quality*, second edi
 
 ## §§7.1–7.2 carousel · 7 December 2026
 
-All eight original PNGs are preserved in sequence. Printed indices run from 01/08 through 08/08. The chapter page holds the shared set, and the section pages link to their relevant panels. §7.3 artwork and graph corrections are pending verification.
+All eight original PNGs are preserved in sequence. Printed indices run from 01/08 through 08/08. The chapter page holds the shared set, and the section pages link to their relevant panels. All eight §7.3 draft panels were recovered. Slides 4 and 5 need graph corrections before the set can be published.
 
 ### 01 / 08 · Percolation
 
