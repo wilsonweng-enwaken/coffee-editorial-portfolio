@@ -1,0 +1,31 @@
+**THE SCIENCE OF ESPRESSO | 07**
+Percolation: The Physics and Chemistry of Extraction
+
+Why can the same coffee beans produce two completely different cups of espresso?
+
+The answer lies partly in percolation — the movement of water through a porous medium, in this case, a compacted bed of ground coffee.
+
+Behind every espresso shot, several scientific phenomena occur simultaneously:
+
+• **Fluid dynamics:** Pressure drives hot water through the interconnected spaces between coffee particles.
+
+• **Porosity:** Particle size, distribution and compaction influence the resistance of the coffee puck.
+
+• **Mass transfer:** Soluble compounds migrate from coffee particles into the surrounding water, following the principles of diffusion.
+
+• **Extraction kinetics:** Different chemical compounds are extracted at different rates, shaping acidity, sweetness, bitterness and astringency.
+
+• **Emulsification:** Microscopic coffee oil droplets, approximately 0.5–10 μm in diameter, contribute to espresso's distinctive texture and body.
+
+One particularly important distinction is that extraction yield and beverage strength are not the same thing. A stronger espresso is not necessarily a more thoroughly extracted one.
+
+Ultimately, making espresso is not simply about applying pressure or maximizing extraction. It is about balancing fluid mechanics, chemistry and sensory quality.
+
+Every espresso shot is, in essence, a miniature chemical engineering experiment.
+
+Save this post for your next espresso experiment.
+
+📚 **Reference:**
+Illy, A. & Viani, R. (Eds.). (2005). *Espresso Coffee: The Science of Quality*, 2nd Edition. Chapter 7, Sections 7.1–7.2, pp. 259–266.
+
+#CoffeeScience #EspressoScience #SpecialtyCoffee #CoffeeExtraction #CoffeeEducation

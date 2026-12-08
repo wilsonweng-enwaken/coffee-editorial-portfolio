@@ -25,6 +25,7 @@ Visual stories about the rituals, places, and people around a cup of coffee. Eac
 | United States · Little Havana | [Six seconds on Calle Ocho](coffee-scenery/miami-little-havana/README.md) |
 | Hong Kong | [Tea or coffee?](coffee-scenery/hong-kong/README.md) |
 | Vienna, Austria | [A handle on the news](coffee-scenery/vienna/README.md) |
+| Sarajevo, Bosnia and Herzegovina | [Why is the cup empty?](coffee-scenery/sarajevo/README.md) |
 
 ## Espresso Coffee
 
@@ -73,3 +74,8 @@ Illustrated notes from *Espresso Coffee: The Science of Quality*. Each section b
 
 - [6.1 — Physico-chemical changes during storage](espresso-coffee/chapters/06_Storage_and_Packaging/6.1_Physico_Chemical_Changes/README.md)
 - [6.2 — Packaging of roasted coffee](espresso-coffee/chapters/06_Storage_and_Packaging/6.2_Packaging_of_Roasted_Coffee/README.md)
+
+### [Chapter 7 — Percolation](espresso-coffee/chapters/07_Percolation/README.md)
+
+- [7.1 — Conceptual definitions](espresso-coffee/chapters/07_Percolation/7.1_Conceptual_Definitions/README.md)
+- [7.2 — Physical and chemical characterization of percolation](espresso-coffee/chapters/07_Percolation/7.2_Physical_and_Chemical_Characterization/README.md)

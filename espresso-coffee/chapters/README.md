@@ -1,6 +1,6 @@
-# Espresso Coffee — Chapters 2–6
+# Espresso Coffee — Chapters 2–7
 
-237 original image files, organized by chapter and subsection. This is a preservation archive: individual pages, alternate versions and composite sheets retain their original artwork. Source dates run from 4 November to 5 December 2026.
+245 original image files, organized by chapter and subsection. This is a preservation archive: individual pages, alternate versions and composite sheets retain their original artwork. Source dates run from 4 November to 7 December 2026.
 
 [Page completeness audit](00_Index_and_Registers/Page_Completeness_Audit.md) · [Image inventory](00_Index_and_Registers/Image_Register.csv) · [Downloadable visual directory](Directory.html)
 
@@ -11,9 +11,12 @@ The audit checks the printed page index and total. Complete numbered sets have e
 - [Chapter 4 — Roasting](04_Roasting/README.md)
 - [Chapter 5 — Grinding](05_Grinding/README.md)
 - [Chapter 6 — Storage and Packaging](06_Storage_and_Packaging/README.md)
+- [Chapter 7 — Percolation](07_Percolation/README.md)
 
 Recovered ZIP packages were CRC-tested and every archived PNG was decoded. Page numbering was read using OCR, with composite and ambiguous variants visually checked. This recovery does not constitute a new scientific review of every claim. Source book photographs and presenter video packages are outside this public image archive.
 
 Navigation follows Chapter → Section. Detailed topics such as §§3.11.1–3.11.11 are collected on the §3.11 page, with their original titles and complete image series.
 
 The 5 December release adds the complete §6.2 main carousel and the original §6.1.2 cover. §6.1.3 has its original caption and source notes. Remaining artwork is tracked in the page audit.
+
+The 8 December release adds the original eight-panel [§§7.1–7.2 carousel](07_Percolation/README.md), its caption draft and source notes.

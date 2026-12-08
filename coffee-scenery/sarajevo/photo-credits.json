@@ -1,0 +1,212 @@
+[
+  {
+    "id": "P1",
+    "title": "Bosanska Kahva (2496827374).jpg",
+    "file": "tray_mono_2008.jpg",
+    "asset": "photographs/tray_mono_2008.jpg",
+    "graded": "graded/tray_mono_2008.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bosanska_Kahva_(2496827374).jpg",
+    "src": "https://commons.wikimedia.org/wiki/File:Bosanska_Kahva_(2496827374).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Bosanska_Kahva_(2496827374).jpg",
+    "short_source_url": "https://commons.wikimedia.org/?curid=74582982",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Bosanska_Kahva_%282496827374%29.jpg",
+    "commons_id": 74582982,
+    "creator": "Brenda Annerl",
+    "date": "2008-05-11",
+    "year": "2008",
+    "location": "Sarajevo, Bosnia and Herzegovina",
+    "location_evidence": "Camera coordinates and the photographer’s Sarajevo album.",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "width": 3132,
+    "height": 2592,
+    "source_sha1": "776b4916ea51e23fcbcd9228db6515141abc0da6",
+    "description": "Black-and-white photograph of a round metal tray with a pot, a spoon, a handleless coffee cup and a separate dish of white sugar cubes.",
+    "changes": "Lifted the darkest tones and softened the brightest silver reflections. The photograph was monochrome at source.",
+    "grade_parameters": {
+      "knots": [
+        5,
+        37,
+        98,
+        160,
+        218,
+        251
+      ],
+      "saturation": 1.0,
+      "midtone_offsets": [
+        0,
+        0,
+        0
+      ]
+    },
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "P2",
+    "title": "Coppersmith at work in Baščaršija (6086857358).jpg",
+    "file": "coppersmith_2011.jpg",
+    "asset": "photographs/coppersmith_2011.jpg",
+    "graded": "graded/coppersmith_2011.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coppersmith_at_work_in_Ba%C5%A1%C4%8Dar%C5%A1ija_(6086857358).jpg",
+    "src": "https://commons.wikimedia.org/wiki/File:Coppersmith_at_work_in_Ba%C5%A1%C4%8Dar%C5%A1ija_(6086857358).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Coppersmith_at_work_in_Ba%C5%A1%C4%8Dar%C5%A1ija_(6086857358).jpg",
+    "short_source_url": "https://commons.wikimedia.org/?curid=24930069",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Coppersmith_at_work_in_Ba%C5%A1%C4%8Dar%C5%A1ija_%286086857358%29.jpg",
+    "commons_id": 24930069,
+    "creator": "Jennifer Boyer",
+    "date": "2011-06-08",
+    "year": "2011",
+    "location": "Baščaršija, Sarajevo, Bosnia and Herzegovina",
+    "location_evidence": "Photographer’s Flickr title and description.",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "width": 2848,
+    "height": 4288,
+    "source_sha1": "f96eda33e9f4eb737b89e442d62485b0be3f3135",
+    "description": "Seated coppersmith at work amid rows of metal vessels in the old bazaar. The particular piece under the tool is unidentified.",
+    "changes": "Gently reduced yellow-orange saturation and opened shadows around the tools and hands.",
+    "grade_parameters": {
+      "knots": [
+        3,
+        39,
+        97,
+        155,
+        216,
+        250
+      ],
+      "saturation": 0.87,
+      "midtone_offsets": [
+        -1,
+        0,
+        2
+      ]
+    },
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "P3",
+    "title": "Bosnian Coffee Džezva 2 (118608691).jpeg",
+    "file": "service_2015.jpg",
+    "asset": "photographs/service_2015.jpg",
+    "graded": "graded/service_2015.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bosnian_Coffee_D%C5%BEezva_2_(118608691).jpeg",
+    "src": "https://commons.wikimedia.org/wiki/File:Bosnian_Coffee_D%C5%BEezva_2_(118608691).jpeg",
+    "url": "https://commons.wikimedia.org/wiki/File:Bosnian_Coffee_D%C5%BEezva_2_(118608691).jpeg",
+    "short_source_url": "https://commons.wikimedia.org/?curid=76252379",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Bosnian_Coffee_D%C5%BEezva_2_%28118608691%29.jpeg",
+    "commons_id": 76252379,
+    "creator": "İhsan Işık",
+    "date": "2015-08-13",
+    "year": "2015",
+    "location": "Baščaršija, Sarajevo, Bosnia and Herzegovina",
+    "location_evidence": "Photographer tags Baščaršija in the 500px description. Commons credits İhsan Işık and the camera metadata lists Metin ISIK.",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "width": 2048,
+    "height": 1365,
+    "source_sha1": "f61c0db9026f4acf4f5db36c258c16badb9d150d",
+    "description": "A side view of a polished tray with a small white cup in a metal holder, a spoon, a lidded bowl and a coffee pot behind it.",
+    "changes": "Lifted shadow detail and softened bright reflections while retaining the original warm light.",
+    "grade_parameters": {
+      "knots": [
+        4,
+        37,
+        98,
+        155,
+        213,
+        248
+      ],
+      "saturation": 0.95,
+      "midtone_offsets": [
+        -1,
+        0,
+        1
+      ]
+    },
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "P4",
+    "title": "Sarajevo Bosnie Herzegovine O (137557569).jpeg",
+    "file": "tray_relief_2015.jpg",
+    "asset": "photographs/tray_relief_2015.jpg",
+    "graded": "graded/tray_relief_2015.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sarajevo_Bosnie_Herzegovine_O_(137557569).jpeg",
+    "src": "https://commons.wikimedia.org/wiki/File:Sarajevo_Bosnie_Herzegovine_O_(137557569).jpeg",
+    "url": "https://commons.wikimedia.org/wiki/File:Sarajevo_Bosnie_Herzegovine_O_(137557569).jpeg",
+    "short_source_url": "https://commons.wikimedia.org/?curid=74005450",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Sarajevo_Bosnie_Herzegovine_O_%28137557569%29.jpeg",
+    "commons_id": 74005450,
+    "creator": "Sarah Wattouat",
+    "date": "2015-09-23",
+    "year": "2015",
+    "location": "Sarajevo, Bosnia and Herzegovina",
+    "location_evidence": "The photographer’s Sarajevo title. The venue is unidentified.",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "width": 2048,
+    "height": 1365,
+    "source_sha1": "f0ec80f077615c2bbc6972fc3d86e1e2103ebb03",
+    "description": "An angled view into a foamy copper pot beside an empty white cup, a lidded bowl and a spoon. The tray rim and pot carry ornamental relief.",
+    "changes": "Increased tonal separation in the metal and reduced blue in the brightest reflections. Preserved the photograph’s soft light.",
+    "grade_parameters": {
+      "knots": [
+        3,
+        34,
+        94,
+        158,
+        219,
+        251
+      ],
+      "saturation": 1.03,
+      "midtone_offsets": [
+        1,
+        0,
+        -2
+      ]
+    },
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "P6",
+    "title": "Early Morning in Bascarsija (54564806901).jpg",
+    "file": "old_bazaar_2025.jpg",
+    "asset": "photographs/old_bazaar_2025.jpg",
+    "graded": "graded/old_bazaar_2025.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Early_Morning_in_Bascarsija_(54564806901).jpg",
+    "src": "https://commons.wikimedia.org/wiki/File:Early_Morning_in_Bascarsija_(54564806901).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Early_Morning_in_Bascarsija_(54564806901).jpg",
+    "short_source_url": "https://commons.wikimedia.org/?curid=167977411",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Early_Morning_in_Bascarsija_%2854564806901%29.jpg",
+    "commons_id": 167977411,
+    "creator": "Jocelyn Erskine-Kellie",
+    "date": "2025-05-20",
+    "year": "2025",
+    "location": "Baščaršija, Sarajevo, Bosnia and Herzegovina",
+    "location_evidence": "Photographer’s title and camera coordinates. Captured at 06:13 local camera time.",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "width": 5849,
+    "height": 3897,
+    "source_sha1": "64ac3768fc2f47775b1b2cf62afd604d38356b07",
+    "description": "In the morning, empty tables stand on cobbled paving outside a restaurant in the old bazaar. Domes and hills are visible beyond the roofs.",
+    "changes": "Lifted shadows under awnings and softened the deep blue sky while retaining the early daylight.",
+    "grade_parameters": {
+      "knots": [
+        2,
+        39,
+        100,
+        158,
+        217,
+        251
+      ],
+      "saturation": 0.91,
+      "midtone_offsets": [
+        1,
+        1,
+        -1
+      ]
+    },
+    "reviewed": "2026-12-08"
+  }
+]

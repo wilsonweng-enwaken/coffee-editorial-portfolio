@@ -1,0 +1,84 @@
+{
+  "title": "Why is the cup empty?",
+  "series": "Coffee Scenery",
+  "region": "Sarajevo, Bosnia and Herzegovina",
+  "date": "2026-12-08",
+  "panels": [
+    {
+      "slug": "01_Why_is_the_cup_empty",
+      "headline": "Why is the cup empty?",
+      "body": "On this tray in Sarajevo, the coffee is already here. It’s waiting in the pot.",
+      "photos": [
+        "P4"
+      ],
+      "sources": [
+        "C2",
+        "C4"
+      ],
+      "alt": "A Sarajevo coffee tray seen from above. A white empty cup sits to the left of a long-handled coffee pot filled with foamy coffee. The cover asks why the cup is empty."
+    },
+    {
+      "slug": "02_The_copperworkers",
+      "headline": "Before the first pour",
+      "body": "In Baščaršija, Sarajevo’s old market, a coppersmith works by hand. On Kazandžiluk, the copperworkers’ street, shops sell coffee pots and cups.",
+      "photos": [
+        "P2"
+      ],
+      "sources": [
+        "C1",
+        "C2"
+      ],
+      "alt": "A seated coppersmith works among shelves of metalware in Sarajevo’s old market. The angled hammer points toward the piece he is holding."
+    },
+    {
+      "slug": "03_The_pot",
+      "headline": "Let the grounds settle",
+      "body": "The long-handled pot is a džezva. Sarajevo resident Mustafa Traljo described heating the coffee until it rose, then taking it off the heat and letting the fine grounds settle before pouring.",
+      "photos": [
+        "P4"
+      ],
+      "sources": [
+        "C3",
+        "C4"
+      ],
+      "alt": "A close-up shows foam inside the decorated coffee pot from the cover. Two original side-view diagrams show the foamy surface rising and the fine grounds gathering lower in the pot when it rests."
+    },
+    {
+      "slug": "04_The_cup",
+      "headline": "Now fill the cup",
+      "body": "A fildžan is a small, handleless cup. Coffee is poured into it from the džezva. A metal holder called a zarf fits around the cup in this photograph.",
+      "photos": [
+        "P3"
+      ],
+      "sources": [
+        "C2",
+        "C4"
+      ],
+      "alt": "A photograph of a Sarajevo coffee service shows a white cup inside its metal holder, with a spoon and a long-handled pot behind it. A drawing below shows how the cup nests inside its holder."
+    },
+    {
+      "slug": "05_The_sugar",
+      "headline": "A bite between sips",
+      "body": "On this Sarajevo tray, the sugar cubes have a dish of their own. Folklorist Dorian Jurić describes one custom of nibbling a cube between sips.",
+      "photos": [
+        "P1"
+      ],
+      "sources": [
+        "C5"
+      ],
+      "alt": "A black-and-white photograph shows a cup, pot and separate sugar dish on a tray. A small drawing repeats the cube shape and the text describes one way to enjoy it."
+    },
+    {
+      "slug": "06_The_shared_morning",
+      "headline": "What shall we do today?",
+      "body": "Mustafa Traljo remembered his grandparents sitting together over morning coffee in Sarajevo, deciding who would do what that day.",
+      "photos": [
+        "P6"
+      ],
+      "sources": [
+        "C3"
+      ],
+      "alt": "An early morning photograph of Baščaršija shows a quiet market square. An original drawing reunites the pot, the cup and the sugar on a single tray alongside Mustafa Traljo’s memory of his grandparents making plans over coffee."
+    }
+  ]
+}

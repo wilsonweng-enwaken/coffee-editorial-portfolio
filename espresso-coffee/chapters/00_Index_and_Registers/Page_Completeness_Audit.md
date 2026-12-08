@@ -53,3 +53,10 @@ Reviewed 2 December 2026. Printed indices were read with macOS Vision and compos
 | [6.1.3 · Other physico-chemical changes](../06_Storage_and_Packaging/6.1_Physico_Chemical_Changes/README.md#613--other-physico-chemical-changes) | 0 | Unverified | PENDING_RECOVERY. Eight images reported. Caption archived. |
 | [6.2 · Packaging of roasted coffee](../06_Storage_and_Packaging/6.2_Packaging_of_Roasted_Coffee/README.md) | 8 | 8 | COMPLETE_NUMBERED. All eight printed indices verified. |
 | §6.2.3.5 · Testing of finished products supplement | 0 | Unverified | PENDING_RECOVERY. Separate download from the eight main pages. |
+
+## Chapter 7 recovery update · 8 December 2026
+
+| Series | Archived artwork | Printed total | Result |
+|---|---:|---:|---|
+| [§§7.1–7.2 · Percolation](../07_Percolation/README.md) | 8 | 8 | COMPLETE_NUMBERED. Unique original images, 01/08–08/08. |
+| §7.3 · Modelling of the percolation process | 0 | Unverified | PENDING_RECOVERY. Artwork and graph corrections remain unverified. |

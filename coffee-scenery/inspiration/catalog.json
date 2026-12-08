@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "repository": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio",
   "records": [
     {
@@ -842,6 +842,79 @@
       "case_study": "coffee-scenery/inspiration/posts/vienna.md",
       "frame_count": 6,
       "provenance_status": "documented"
+    },
+    {
+      "id": "sarajevo",
+      "repo": "sarajevo",
+      "title": "Why is the cup empty?",
+      "place": "Sarajevo, Bosnia and Herzegovina",
+      "date": "2026-12-08",
+      "awards": [
+        "D2009"
+      ],
+      "refs": [
+        "D2009-01"
+      ],
+      "daily": [
+        "dkurien-design-styles"
+      ],
+      "summary": "An empty cup leads to Sarajevo’s copperworkers and the objects and gestures of a family coffee service.",
+      "provenance": "First Sarajevo photographic edition. Matt Dent’s winning coin set supplied the part-to-whole comparison. @dkurien’s reel supplied the consistent frame and italic emphasis.",
+      "applications": [
+        [
+          "1",
+          "A stable hierarchy and italic emphasis",
+          "Put the empty cup next to the full pot and let the italic line carry the question.",
+          "The reader can look for the answer in the leading photograph.",
+          "The opening shows one 2015 coffee service."
+        ],
+        [
+          "2",
+          "Give an individual part a clear role",
+          "Use the copperworker’s hand and tools to introduce metalwork before the vessel diagrams.",
+          "The reader can connect the pot and cup holder to a living craft.",
+          "The worker’s connection to the photographed tray is unrecorded."
+        ],
+        [
+          "3",
+          "Explain a change within the same frame",
+          "Pair a close photo of foam with two side views labelled Heat and Rest.",
+          "The reader can see how the grounds settle before pouring.",
+          "The diagram explains the process described by Mustafa Traljo."
+        ],
+        [
+          "4–5",
+          "Keep each object legible on its own",
+          "Isolate the white cup, metal holder and sugar dish with drawings and a short note about timing.",
+          "The reader can identify the unfamiliar pieces and picture the gesture between sips.",
+          "The cup and sugar photographs come from different services."
+        ],
+        [
+          "6",
+          "Dent: show the parts together",
+          "Bring the pot, cup and sugar back in one drawn tray beside the early market photo and family recollection.",
+          "The reader can connect the objects to time spent together over coffee.",
+          "The 2025 photograph records the market. The family memory comes from a 2017 interview."
+        ]
+      ],
+      "examples": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "frame_count": 6,
+      "media": "Six color-graded documentary-photo panels with original annotations and diagrams and a matching silent photo essay. Adapted edition CC BY-SA 4.0.",
+      "panels": [
+        "coffee-scenery/sarajevo/panels/01_Why_is_the_cup_empty.png",
+        "coffee-scenery/sarajevo/panels/02_The_copperworkers.png",
+        "coffee-scenery/sarajevo/panels/03_The_pot.png",
+        "coffee-scenery/sarajevo/panels/04_The_cup.png",
+        "coffee-scenery/sarajevo/panels/05_The_sugar.png",
+        "coffee-scenery/sarajevo/panels/06_The_shared_morning.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/sarajevo.md",
+      "provenance_status": "documented"
     }
   ],
   "daily_references": [
@@ -1207,6 +1280,39 @@
         "A steady masthead sets orientation",
         "A changing photograph carries the scene",
         "A gold note identifies the clue"
+      ]
+    },
+    {
+      "id": "dkurien-design-styles",
+      "title": "A number, a name and an example",
+      "reviewed": "2026-12-08",
+      "creator": "@dkurien",
+      "url": "https://www.instagram.com/reel/DfetmHuR_Xz/",
+      "secondary": [],
+      "observed": [
+        "The reel keeps a stable heading and frame while examples change.",
+        "Card 12 pairs serif type and croissants. Card 16 overlaps fragments of a grayscale face and blue lettering."
+      ],
+      "lesson": "Use a repeated reading order while changing the subject, and reserve emphasis for the detail that matters.",
+      "limit": "The historical sequence and examples are the creator’s selections. Original reference art remains with its publisher.",
+      "examples": [
+        {
+          "label": "Card 2 · Bauhaus",
+          "url": "https://www.instagram.com/reel/DfetmHuR_Xz/"
+        },
+        {
+          "label": "Card 12 · 80’s Editorial",
+          "url": "https://www.instagram.com/reel/DfetmHuR_Xz/"
+        },
+        {
+          "label": "Card 16 · Deconstructivism",
+          "url": "https://www.instagram.com/reel/DfetmHuR_Xz/"
+        }
+      ],
+      "diagram": [
+        "Repeat the title position",
+        "Focus on a different object",
+        "Reassemble the objects in the tray"
       ]
     }
   ],

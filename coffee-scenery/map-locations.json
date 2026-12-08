@@ -89,5 +89,12 @@
     "coordinates": [16.36865, 48.20720],
     "scope": "Café Bräunerhof, the documented location of the 2004 and 2025 coffeehouse photographs.",
     "stories": ["vienna"]
+  },
+  {
+    "id": "sarajevo",
+    "place": "Sarajevo",
+    "coordinates": [18.43111, 43.85951],
+    "scope": "Representative marker at Baščaršija, Sarajevo’s historic bazaar and the site of the copperworker and market photographs.",
+    "stories": ["sarajevo"]
   }
 ]

@@ -45,3 +45,8 @@ Illustrated notes from *Espresso Coffee: The Science of Quality*. Each section b
 
 - [6.1 — Physico-chemical changes during storage](chapters/06_Storage_and_Packaging/6.1_Physico_Chemical_Changes/README.md)
 - [6.2 — Packaging of roasted coffee](chapters/06_Storage_and_Packaging/6.2_Packaging_of_Roasted_Coffee/README.md)
+
+### [Chapter 7 — Percolation](chapters/07_Percolation/README.md)
+
+- [7.1 — Conceptual definitions](chapters/07_Percolation/7.1_Conceptual_Definitions/README.md)
+- [7.2 — Physical and chemical characterization of percolation](chapters/07_Percolation/7.2_Physical_and_Chemical_Characterization/README.md)

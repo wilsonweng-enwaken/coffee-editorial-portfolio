@@ -1,0 +1,120 @@
+{
+  "review_date": "2026-12-08",
+  "place": "Sarajevo, Bosnia and Herzegovina",
+  "sources": [
+    {
+      "id": "C1",
+      "title": "How to spend a weekend in Sarajevo",
+      "publisher": "Tourism Association of Sarajevo Canton / Visit Sarajevo",
+      "date": "2026-01-15 (site revision shown on Bosnian-language edition)",
+      "url": "https://preapp.visitsarajevo.ba/how-to-spend-a-weekend-in-sarajevo/",
+      "locator": "Day One, 09:00 and 14:30",
+      "scope": "The guide places traditional coffee in Baščaršija. Kazandžiluk is the old copperworkers’ street where coffee pots and cups are sold. Nearby cafés serve sugar cubes and Turkish delight with coffee.",
+      "qualification": "Contemporary destination guide. A set in a photograph requires its own location and provenance."
+    },
+    {
+      "id": "C2",
+      "title": "Ethnological Collection, 75th anniversary monograph",
+      "publisher": "Museum of Sarajevo, Amra Madžarević, museum adviser",
+      "date": "2025 (title page)",
+      "url": "https://www.muzejsarajeva.ba/wp-content/uploads/2026/08/Muzej-Sarajeva-Monografija-75-godinades-240x295-mm-FINALL_compressed_compressed.pdf#page=65",
+      "locator": "Printed page 65, bilingual collection text and footnote 7",
+      "scope": "The museum inventories metal coffee pots, little cups, metal cup holders and serving platters. The term zarf refers to the holder around a handleless cup. The museum describes local handwork in tinned copper.",
+      "qualification": "Archival collection evidence for object names and materials. Actual metal and maker of a photographed implement may be unknown."
+    },
+    {
+      "id": "C3",
+      "title": "Bosnian coffee is drunk with pleasure and no haste",
+      "publisher": "Ismar Smigalovic, Visit B&H, interview with Sarajevo resident Mustafa Traljo",
+      "date": "2017-09-12",
+      "url": "https://visitbih.ba/en/bosnian-coffee-is-drunk-with-pleasure-and-no-haste/",
+      "locator": "National drink; The foundation of social life",
+      "scope": "Traljo remembers his grandparents sipping coffee together while deciding who would do what that day. He describes fine grounds warmed with boiled water in a džezva, a rising surface and a short wait for sediment to settle before serving. He recalls dipping sugar as a child. Sugar or rahat lokum could be served alongside the coffee.",
+      "qualification": "A household memory. A photograph of another family or a street cannot identify his home or relatives."
+    },
+    {
+      "id": "C4",
+      "title": "Ćejf and Bosnian Coffee",
+      "publisher": "Kentucky Folklife Program, Bowling Green Bosnia Oral History Project, interviews with Senida Husić",
+      "date": "2017 project exhibition",
+      "url": "https://kfpbosniaproject.org/cejf-and-bosnian-coffee/",
+      "locator": "Ćejf; Bosanska kafa; Making Bosnian Coffee, steps 1–7",
+      "scope": "Husić connects coffee with spending time with family and friends. The accompanying family demonstration features unfiltered coffee, a rise of foam and a pour from the džezva into a fildžan. Some people share the foam among cups with a spoon.",
+      "qualification": "Oral history of Bosnian heritage collected in Kentucky. The published preparation sequence is one family’s."
+    },
+    {
+      "id": "C5",
+      "title": "Conveying Ćeif: Three Croatian Folklore and Folklife Writings on Bosniak Coffee Culture",
+      "publisher": "Dorian Jurić, Folklorica, vol. XXIII",
+      "date": "2020-12-08 (2019 volume)",
+      "url": "https://journals.ku.edu/folklorica/article/view/14968",
+      "locator": "Article pages 24–25; DOI 10.17161/folklorica.v23i.14968",
+      "scope": "The author describes the sharing of coffee at gatherings and a household custom of nibbling sugar between sips. Coffee may also accompany lokum, baklava or baked goods.",
+      "qualification": "Historical ethnography with regional and household variation. The recalled gesture from C3 and the pattern described here need separate attribution."
+    }
+  ],
+  "story_options": [
+    {
+      "frame": 1,
+      "heading": "A tray before the first sip",
+      "copy": "A pot and a cup arrive together. Why bring both?",
+      "source_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "frame": 2,
+      "heading": "Find the copperworkers",
+      "copy": "Kazandžiluk, in Sarajevo’s old market, takes its name from the craftspeople who made copperware. Coffee pots and cups still line the street.",
+      "source_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "frame": 3,
+      "heading": "Name the pair",
+      "copy": "The džezva is the pot. The fildžan is the small, handleless cup. Where present, the metal holder around it is a zarf.",
+      "source_ids": [
+        "C2",
+        "C4"
+      ]
+    },
+    {
+      "frame": 4,
+      "heading": "Wait, then pour",
+      "copy": "One Sarajevo family lets the coffee rise, takes it off the heat and pauses for the fine grounds to settle before pouring.",
+      "source_ids": [
+        "C3",
+        "C4"
+      ]
+    },
+    {
+      "frame": 5,
+      "heading": "Sugar by the sip",
+      "copy": "Sugar can arrive on the side. Some drinkers take a small bite between sips.",
+      "source_ids": [
+        "C1",
+        "C5"
+      ]
+    },
+    {
+      "frame": 6,
+      "heading": "Before the day began",
+      "copy": "Sarajevo resident Mustafa Traljo remembers his grandparents sitting together over coffee, deciding who would do what that day.",
+      "source_ids": [
+        "C3"
+      ]
+    }
+  ],
+  "terms": {
+    "Baščaršija": "Sarajevo’s old market district",
+    "Kazandžiluk": "copperworkers’ street in the old market",
+    "džezva": "long-handled coffee pot",
+    "fildžan": "small coffee cup, traditionally handleless",
+    "zarf": "holder around a handleless cup",
+    "rahat lokum": "a sweet confection often called Turkish delight",
+    "ćejf": "the pleasure one takes in an activity, in Senida Husić’s description"
+  }
+}

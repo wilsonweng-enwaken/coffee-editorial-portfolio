@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "title": "Why is the cup empty?",
+  "release_date": "2026-12-08",
+  "edition": "First Sarajevo photographic edition",
+  "frame_count": 6,
+  "dimensions": [
+    1080,
+    1350
+  ],
+  "printed_indices_verified": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "printed_total_verified": 6,
+  "image_rights": "CC BY-SA 4.0 for the adapted edition. Individual source terms are in rights-and-credits.md.",
+  "files": [
+    {
+      "path": "panels/01_Why_is_the_cup_empty.png",
+      "bytes": 1868618,
+      "sha256": "f03d2e4127e12330d7f6c38dd9587fbe4cce757e93802ea133ebf4a837079b7f"
+    },
+    {
+      "path": "panels/02_The_copperworkers.png",
+      "bytes": 1582470,
+      "sha256": "a3edddd853c3c81b515fd9ef1b8bd79530f619ef41219f5b971e6fdf13dd4db7"
+    },
+    {
+      "path": "panels/03_The_pot.png",
+      "bytes": 840978,
+      "sha256": "3967288fb1dcce9630db90d0ffd6123ce25ddadaabbd0d6651c89e11a9dc104c"
+    },
+    {
+      "path": "panels/04_The_cup.png",
+      "bytes": 1751978,
+      "sha256": "b98888cbf23a21d6b2b1d8c4283c3d5caf994450c2efb17a12d205b5c2fb3bb2"
+    },
+    {
+      "path": "panels/05_The_sugar.png",
+      "bytes": 755497,
+      "sha256": "178d42cf239fbcadc4bd9cc0a3598db28a8d6369616d3fd9903e7d14b7733d1b"
+    },
+    {
+      "path": "panels/06_The_shared_morning.png",
+      "bytes": 1171647,
+      "sha256": "11f18495536e270eb5d20bfde4538d6ef8fcd314a20691483a5e9cfbae880e0b"
+    },
+    {
+      "path": "motion.mp4",
+      "bytes": 2049433,
+      "sha256": "3c9d016db7145d61b803dc14ed8ca73e818d2a7ce65195a229909408ecbb395b"
+    },
+    {
+      "path": "caption.txt",
+      "bytes": 1645,
+      "sha256": "b8ea84476235a8987e21320644a5aa722e1210fb3e1ce48a843a4b16c867a93b"
+    },
+    {
+      "path": "reel-caption.txt",
+      "bytes": 1476,
+      "sha256": "1e0d0e794cb595a3ff680acd9833604830a780cd04d29d6c97c3334fcd8003ef"
+    },
+    {
+      "path": "alt-text.txt",
+      "bytes": 1240,
+      "sha256": "ae389819975968e0b181d165b084c3f8e06b6099e62ffe8fe4f6abec2897e7e7"
+    },
+    {
+      "path": "photo-credits.json",
+      "bytes": 8611,
+      "sha256": "a39caff4fb11a40f62fb57fa74a074e32b3a9e0904f9b5bc9fbe421f868501f4"
+    },
+    {
+      "path": "rights-and-credits.md",
+      "bytes": 3722,
+      "sha256": "f98b6d127f5cc87845dfc8a680329e81bf5c1c7169f8366eb7f11180fc8cb3a0"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 6006,
+      "sha256": "f0fb99157ec2a34add31938546145ebbba6bd53d4a871cf31756100f63785807"
+    },
+    {
+      "path": "design-sources.json",
+      "bytes": 1216,
+      "sha256": "6ddf0bf47bd6d711e8c8ea2da28fe8089f2be46a59073a5667f29e83c5be18e1"
+    },
+    {
+      "path": "storyboard.json",
+      "bytes": 3367,
+      "sha256": "59583fdec4ac565709b2badb1f12a0daf92156655d1a8b63a1546ff6183e42a0"
+    },
+    {
+      "path": "motion-storyboard.json",
+      "bytes": 1819,
+      "sha256": "2c5489d21c25355a1c67c7fa7b8fe108f8da3458f5b5e56efc9ad00edd8e998c"
+    }
+  ]
+}

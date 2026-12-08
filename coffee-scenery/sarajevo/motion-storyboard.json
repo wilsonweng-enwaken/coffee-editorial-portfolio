@@ -1,0 +1,75 @@
+{
+  "location": "Sarajevo, Bosnia and Herzegovina",
+  "format": "Silent photographic essay with direct cuts",
+  "width": 1080,
+  "height": 1350,
+  "frame_rate": 24,
+  "cards": [
+    {
+      "position": 1,
+      "hold": 4.75,
+      "role": "Opening photograph",
+      "headline": "Why is the cup empty?",
+      "source_png": "instagram/01_Why_is_the_cup_empty.png",
+      "source_svg": "editable/01_Why_is_the_cup_empty.svg",
+      "photo_ids": [
+        "P4"
+      ]
+    },
+    {
+      "position": 2,
+      "hold": 6,
+      "role": "The craft",
+      "headline": "Before the first pour",
+      "source_png": "instagram/02_The_copperworkers.png",
+      "source_svg": "editable/02_The_copperworkers.svg",
+      "photo_ids": [
+        "P2"
+      ]
+    },
+    {
+      "position": 3,
+      "hold": 7,
+      "role": "The pot",
+      "headline": "Let the grounds settle",
+      "source_png": "instagram/03_The_pot.png",
+      "source_svg": "editable/03_The_pot.svg",
+      "photo_ids": [
+        "P4"
+      ]
+    },
+    {
+      "position": 4,
+      "hold": 5.5,
+      "role": "The cup",
+      "headline": "Now fill the cup",
+      "source_png": "instagram/04_The_cup.png",
+      "source_svg": "editable/04_The_cup.svg",
+      "photo_ids": [
+        "P3"
+      ]
+    },
+    {
+      "position": 5,
+      "hold": 6,
+      "role": "The sugar",
+      "headline": "A bite between sips",
+      "source_png": "instagram/05_The_sugar.png",
+      "source_svg": "editable/05_The_sugar.svg",
+      "photo_ids": [
+        "P1"
+      ]
+    },
+    {
+      "position": 6,
+      "hold": 7.25,
+      "role": "The conversation",
+      "headline": "What shall we do today?",
+      "source_png": "instagram/06_The_shared_morning.png",
+      "source_svg": "editable/06_The_shared_morning.svg",
+      "photo_ids": [
+        "P6"
+      ]
+    }
+  ]
+}

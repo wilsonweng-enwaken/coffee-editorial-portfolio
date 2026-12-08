@@ -1073,5 +1073,47 @@
     "status": "PENDING_RECOVERY",
     "note": "Separately linked supplement remains unavailable. The eight-panel main carousel is complete.",
     "files": []
+  },
+  {
+    "section": "7.1–7.2",
+    "version": "20261207",
+    "file_count": 8,
+    "printed_total": 8,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_NUMBERED",
+    "note": "Eight unique PNGs match printed indices 01/08–08/08.",
+    "files": [
+      "07_Percolation/Images/20261207_7.1-7.2/01_coffee_science_percolation_roadmap.png",
+      "07_Percolation/Images/20261207_7.1-7.2/02_percolation_in_espresso_coffee_science.png",
+      "07_Percolation/Images/20261207_7.1-7.2/03_coffee_cake_espresso_bed_science.png",
+      "07_Percolation/Images/20261207_7.1-7.2/04_espresso_percolation_physical_description.png",
+      "07_Percolation/Images/20261207_7.1-7.2/05_pressure_flow_through_the_cake.png",
+      "07_Percolation/Images/20261207_7.1-7.2/06_physico_chemical_espresso_science.png",
+      "07_Percolation/Images/20261207_7.1-7.2/07_extraction_yield_and_cup_quality.png",
+      "07_Percolation/Images/20261207_7.1-7.2/08_coffee_science_chapter_7_summary.png"
+    ]
+  },
+  {
+    "section": "7.3",
+    "version": "20261208",
+    "file_count": 0,
+    "printed_total": null,
+    "unique_printed_indices": [],
+    "missing_indices": null,
+    "duplicate_indices": [],
+    "status": "PENDING_RECOVERY",
+    "note": "Caption draft retained in the local source archive. Artwork and graph corrections have not been verified.",
+    "files": []
   }
 ]
