@@ -1,0 +1,104 @@
+{
+  "review_date": "2026-12-09",
+  "place": "Santos, São Paulo, Brazil",
+  "sources": [
+    {
+      "id": "C1",
+      "title": "Olhar Educativo sobre o Edifício da Bolsa Oficial do Café",
+      "publisher": "Museu do Café, educator Gabriella de Andrade Marques",
+      "date": "Undated museum exhibition",
+      "url": "https://artsandculture.google.com/story/wgUhTjuqMeI4Iw?hl=pt-BR",
+      "locator": "Torre do Relógio; Torre de Acesso; Salão do Pregão",
+      "scope": "The palace opened on 7 September 1922. Its 40-metre clock tower, facing the port, was a landmark for arriving ships. The main entrance at the opposite end has a separate, shorter domed tower. Official brokers on the trading floor represented buyers or sellers, with the president and secretaries attending. Visitors could stand around the seats.",
+      "qualification": "The presence of the clock or its distinct tower must be visible if an image is labelled as the clock tower."
+    },
+    {
+      "id": "C2",
+      "title": "Palácio da Bolsa Oficial de Café",
+      "publisher": "Museu do Café, exhibition of construction reports and original correspondence",
+      "date": "Archival records 1917–1922; exhibition undated",
+      "url": "https://artsandculture.google.com/story/sgVRGlr787xRKA",
+      "locator": "Antes da construção; letter of 27 January 1920",
+      "scope": "The state authorized the exchange to operate in April 1917. It initially occupied a different building. A 1920 letter cites 52 appointed brokers, only 46 chairs in the old hall and three fans that failed to ease the crowded summer heat. The exchange recorded trades and classified coffee. Its pre-palace classification office counted defects in 300 g samples.",
+      "qualification": "The figures of 52 brokers, 46 chairs and three fans belong to the earlier premises. The 300 g is a classification sample, not the stated capacity of brokerage tubes."
+    },
+    {
+      "id": "C3",
+      "title": "Memórias da Praça",
+      "publisher": "Museu do Café",
+      "date": "Museum oral-history programme, 2011–2015",
+      "url": "https://artsandculture.google.com/story/gwWR5t8s-HSDLQ?hl=pt-BR",
+      "locator": "A praça; Escritório; Corretor de rua; Ensacadores",
+      "scope": "Street brokers carried tubes of coffee samples to exporters. Lot, number of bags, origin, grade and other details were noted before samples circulated. Rua XV de Novembro and Rua Frei Gaspar met at Quatro Cantos, the centre of the coffee trading district. Workers received sacks arriving by rail, handled warehouse stocks and unloaded cargo near the docks.",
+      "qualification": "These accounts describe several periods. Do not place a named interviewee in the palace in 1922."
+    },
+    {
+      "id": "C4",
+      "title": "Praça · Memórias da Praça",
+      "publisher": "Museu do Café, interviews with Álvaro Vieira da Cunha and Eduardo Hayden Carvalhaes",
+      "date": "2011 interviews, pp. 2 and 5",
+      "url": "https://www.museudocafe.org.br/memoriasdapraca/praca.htm",
+      "locator": "Álvaro Vieira da Cunha, p. 2; Eduardo Hayden Carvalhaes, p. 5",
+      "scope": "Cunha recalled brokers for a buyer and seller meeting on Rua Quinze and writing the deal on a slip of paper. Carvalhaes recalled leaving samples at firms for roasting and classification, returning for an offer and relaying it to a client by telephone or telegraph.",
+      "qualification": "Use attribution for personal recollections. These anecdotes concern commercial dealings in the neighbourhood."
+    },
+    {
+      "id": "C5",
+      "title": "Workers transport coffee at the Port of Santos",
+      "publisher": "Museu do Futebol; Arquivo Público do Estado de São Paulo, photograph by Guilherme Gaensly",
+      "date": "Late 19th to early 20th century, collection dating",
+      "url": "https://artsandculture.google.com/asset/vwGoSxdWw9ZEAQ?hl=en",
+      "locator": "Photograph collection entry and caption",
+      "scope": "Men carried sacks from the São Paulo Railway Company wagons to ships at the port of Santos to load coffee for export.",
+      "qualification": "Source for context. Verify the photographer and date of any image actually reproduced separately."
+    },
+    {
+      "id": "C6",
+      "title": "Museu mostra importância do café para a cidade de Santos e a economia do País",
+      "publisher": "Prefeitura de Santos",
+      "date": "2022",
+      "url": "https://www.santos.sp.gov.br/?q=node/148208",
+      "locator": "Salão do Pregão and Hora de Saborear",
+      "scope": "Negotiations in the hall established daily quotations for coffee sacks. The 70 brokers’ seats and the board used to write down prices have been preserved. The ground-floor museum café serves coffee from Brazilian producing regions.",
+      "qualification": "Daily price quotation on the Santos exchange; do not extend to a single global or retail price."
+    },
+    {
+      "id": "C7",
+      "title": "Linha Turística tem parada para visitação no Museu do Café",
+      "publisher": "Prefeitura de Santos / Turismo Santos",
+      "date": "2018-09-28",
+      "url": "https://turismosantos.com.br/es/node/9597",
+      "locator": "Sala do Pregão and the furniture arrangement",
+      "scope": "Eleven principal seats were for the president and secretaries, with 70 more for brokers. Producers and exporters could watch from the mezzanine.",
+      "qualification": "A diagram should show roles and counts schematically unless based on a measured seating plan."
+    },
+    {
+      "id": "C8",
+      "title": "Museu do Café, institutional release",
+      "publisher": "Museu do Café",
+      "date": "Institutional release, undated",
+      "url": "https://www.museudocafe.org.br/wp-content/uploads/2017/01/release-institucional.pdf",
+      "locator": "Both pages; Bolsa Oficial de Café, Salão do Pregão and Cafeteria",
+      "scope": "The palace opened in 1922 during the national independence centenary celebrations. Trading sessions continued there into the 1950s. The restored building became the museum in 1998, with the museum coffee shop opening in 2000.",
+      "qualification": "This historic press sheet supports dated facts only. Use the current visit page for present facility and address."
+    },
+    {
+      "id": "C9",
+      "title": "Visit the Coffee Museum",
+      "publisher": "Museu do Café",
+      "date": "Current visit page, reviewed 2026-12-09",
+      "url": "https://www.museudocafe.org.br/visite",
+      "locator": "How to arrive; Museum Coffee Shop",
+      "scope": "The museum and its café are at Rua XV de Novembro, 95, in historic downtown Santos.",
+      "qualification": "No claim about hours, fees or specific beans in stock."
+    }
+  ],
+  "terms": {
+    "Bolsa Oficial de Café": "official coffee exchange",
+    "Salão do Pregão": "trading hall",
+    "corretor": "broker",
+    "saca": "sack (in the historical exchange, a unit for price quotations)",
+    "Quatro Cantos": "Four Corners, the junction of Rua XV de Novembro and Rua Frei Gaspar",
+    "Rua Quinze": "short name for Rua XV de Novembro"
+  }
+}

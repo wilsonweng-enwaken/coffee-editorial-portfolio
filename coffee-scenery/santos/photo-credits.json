@@ -1,0 +1,222 @@
+[
+  {
+    "id": "P1",
+    "title": "Torre da Bolsa Oficial do Café vista frontal.jpg",
+    "file": "clock_tower_2016.jpg",
+    "asset": "photographs/clock_tower_2016.jpg",
+    "graded": "graded/clock_tower_2016.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Torre_da_Bolsa_Oficial_do_Caf%C3%A9_vista_frontal.jpg",
+    "src": "https://commons.wikimedia.org/wiki/File:Torre_da_Bolsa_Oficial_do_Caf%C3%A9_vista_frontal.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Torre_da_Bolsa_Oficial_do_Caf%C3%A9_vista_frontal.jpg",
+    "short_source_url": "https://commons.wikimedia.org/?curid=51904271",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Torre_da_Bolsa_Oficial_do_Caf%C3%A9_vista_frontal.jpg",
+    "commons_id": 51904271,
+    "creator": "Matheus Carvalho Teixeira",
+    "date": "2016-07-24",
+    "year": "2016",
+    "location": "Clock tower of the Bolsa Oficial do Café, Santos, Brazil",
+    "location_evidence": "Photographer’s title, the building category and the monument record.",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 1936,
+    "height": 2592,
+    "source_sha1": "98e6f6c7914c997ac9c82dec70d6b02933c26923",
+    "description": "Two faces of the former coffee exchange clock tower against a blue sky. Its colonnaded upper stage is visible from the street.",
+    "changes": "Opened the shaded stone and slightly reduced blue saturation while keeping the separation between the stone and sky.",
+    "grade_parameters": {
+      "knots": [
+        3,
+        38,
+        98,
+        158,
+        216,
+        250
+      ],
+      "saturation": 0.91,
+      "midtone_offsets": [
+        1,
+        0,
+        -1
+      ]
+    },
+    "reviewed": "2026-12-09"
+  },
+  {
+    "id": "P2",
+    "title": "Embarque de café - Santos, Arquivo Público do Estado de São Paulo (GGY 11).png",
+    "file": "loading_1911.png",
+    "asset": "photographs/loading_1911.png",
+    "graded": "graded/loading_1911.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Embarque_de_caf%C3%A9_-_Santos,_Arquivo_P%C3%BAblico_do_Estado_de_S%C3%A3o_Paulo_(GGY_11).png",
+    "src": "https://commons.wikimedia.org/wiki/File:Embarque_de_caf%C3%A9_-_Santos,_Arquivo_P%C3%BAblico_do_Estado_de_S%C3%A3o_Paulo_(GGY_11).png",
+    "url": "https://commons.wikimedia.org/wiki/File:Embarque_de_caf%C3%A9_-_Santos,_Arquivo_P%C3%BAblico_do_Estado_de_S%C3%A3o_Paulo_(GGY_11).png",
+    "short_source_url": "https://commons.wikimedia.org/?curid=128721825",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Embarque_de_caf%C3%A9_-_Santos%2C_Arquivo_P%C3%BAblico_do_Estado_de_S%C3%A3o_Paulo_%28GGY_11%29.png",
+    "commons_id": 128721825,
+    "creator": "Guilherme Gaensly",
+    "date": "1911",
+    "year": "1911",
+    "location": "Port of Santos, Brazil",
+    "location_evidence": "Arquivo Público do Estado de São Paulo, Guilherme Gaensly collection, GGY 11. The catalog identifies coffee loading at Santos.",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "width": 800,
+    "height": 500,
+    "source_sha1": "5cc19f0da79614e31855ba3f2c33fc4778fb19f1",
+    "description": "Workers carry coffee sacks toward and up a gangway to a ship. Lettering at the bottom identifies the scene.",
+    "changes": "Cropped the bright red scanning surround from the sides. Preserved the photographic print, archival caption and original warm tint. Gently opened the darkest details.",
+    "grade_parameters": {
+      "knots": [
+        1,
+        34,
+        97,
+        156,
+        218,
+        254
+      ],
+      "saturation": 1.0,
+      "midtone_offsets": [
+        0,
+        0,
+        0
+      ],
+      "crop": [
+        87,
+        0,
+        711,
+        500
+      ]
+    },
+    "reviewed": "2026-12-09",
+    "requested_credit": "Public domain / Arquivo Público do Estado de São Paulo"
+  },
+  {
+    "id": "P3",
+    "title": "Bolsa do Café em Santos.jpg",
+    "file": "trading_floor_2019.jpg",
+    "asset": "photographs/trading_floor_2019.jpg",
+    "graded": "graded/trading_floor_2019.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bolsa_do_Caf%C3%A9_em_Santos.jpg",
+    "src": "https://commons.wikimedia.org/wiki/File:Bolsa_do_Caf%C3%A9_em_Santos.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Bolsa_do_Caf%C3%A9_em_Santos.jpg",
+    "short_source_url": "https://commons.wikimedia.org/?curid=81638060",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Bolsa_do_Caf%C3%A9_em_Santos.jpg",
+    "commons_id": 81638060,
+    "creator": "Joalpe",
+    "date": "2019-08-11",
+    "year": "2019",
+    "location": "Former trading hall, Museu do Café, Santos, Brazil",
+    "location_evidence": "Photographer names the museum and its monument listing. The file belongs to the Sala dos Pregões category.",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 4128,
+    "height": 2322,
+    "source_sha1": "783e874a8c8635ca918e2f552d14b83fdc10e384",
+    "description": "From above, dark chairs curve around a patterned floor. A gallery crosses the upper image and museum visitors appear in the room.",
+    "changes": "Opened the deepest wood shadows and softened the interior color cast to render the chairs and floor clearly.",
+    "grade_parameters": {
+      "knots": [
+        3,
+        38,
+        99,
+        156,
+        216,
+        251
+      ],
+      "saturation": 0.93,
+      "midtone_offsets": [
+        0,
+        -1,
+        2
+      ]
+    },
+    "reviewed": "2026-12-09"
+  },
+  {
+    "id": "P5",
+    "title": "foco 1",
+    "file": "museum_cups_2008.jpg",
+    "asset": "photographs/museum_cups_2008.jpg",
+    "graded": "graded/museum_cups_2008.jpg",
+    "source": "https://www.flickr.com/photos/f_mafra/2957507776/",
+    "src": "https://www.flickr.com/photos/f_mafra/2957507776/",
+    "url": "https://www.flickr.com/photos/f_mafra/2957507776/",
+    "short_source_url": "https://commons.wikimedia.org/?curid=11264665",
+    "original_url": "https://live.staticflickr.com/2275/2957507776_f4808005c2_o.jpg",
+    "commons_id": 11264665,
+    "creator": "Fernando Mafra",
+    "date": "2008-10-16",
+    "year": "2008",
+    "location": "Bolsa do Café, Santos, Brazil",
+    "location_evidence": "Both the creator’s Flickr page and its Commons record name the former coffee exchange in Santos.",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "width": 1023,
+    "height": 685,
+    "source_sha1": "a32f59670983f60cee7508e5dd79f6821c32a75e",
+    "description": "A tan demitasse and white saucer share a glass display shelf with a spoon, a second cup and round containers. Lettering is reflected in the glass.",
+    "changes": "Slightly brightened the cup against the shelf, softened the highlights and retained the muted warm tones and the photographer’s visible credit.",
+    "grade_parameters": {
+      "knots": [
+        2,
+        36,
+        99,
+        158,
+        217,
+        252
+      ],
+      "saturation": 0.94,
+      "midtone_offsets": [
+        1,
+        0,
+        -1
+      ]
+    },
+    "reviewed": "2026-12-09",
+    "commons_title": "Bolsa do Café 07.jpg",
+    "commons_alternate_sha1": "de9673d536c72ade8d0f51d27d604be7995be6c8"
+  },
+  {
+    "id": "P6",
+    "title": "Marc Ferrez - IMS 0071824cx113-03.jpg",
+    "file": "valongo_quay_1889.jpg",
+    "asset": "photographs/valongo_quay_1889.jpg",
+    "graded": "graded/valongo_quay_1889.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Marc_Ferrez_-_IMS_0071824cx113-03.jpg",
+    "src": "https://commons.wikimedia.org/wiki/File:Marc_Ferrez_-_IMS_0071824cx113-03.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Marc_Ferrez_-_IMS_0071824cx113-03.jpg",
+    "short_source_url": "https://commons.wikimedia.org/?curid=72843943",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Marc_Ferrez_-_IMS_0071824cx113-03.jpg",
+    "commons_id": 72843943,
+    "creator": "Marc Ferrez",
+    "date": "1889",
+    "year": "1889",
+    "location": "Cais do Valongo, Port of Santos, Brazil",
+    "location_evidence": "Instituto Moreira Salles, collection number 0071824cx113-03. The catalog title identifies the Valongo quay at Santos.",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "width": 5316,
+    "height": 4000,
+    "source_sha1": "2012e29211d3d9feddff3268427379bb4f11a757",
+    "description": "Workers, laden carts, coffee sacks and the masts of vessels fill the Valongo quay.",
+    "changes": "Gentle tonal adjustment retained the historic monochrome, tonal range and original border.",
+    "grade_parameters": {
+      "knots": [
+        1,
+        34,
+        96,
+        156,
+        218,
+        253
+      ],
+      "saturation": 1.0,
+      "midtone_offsets": [
+        0,
+        0,
+        0
+      ]
+    },
+    "reviewed": "2026-12-09",
+    "collection_credit": "Instituto Moreira Salles, 0071824cx113-03"
+  }
+]

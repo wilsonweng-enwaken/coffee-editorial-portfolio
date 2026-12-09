@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "repository": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio",
   "records": [
     {
@@ -915,6 +915,86 @@
       ],
       "case_study": "coffee-scenery/inspiration/posts/sarajevo.md",
       "provenance_status": "documented"
+    },
+    {
+      "id": "santos",
+      "repo": "santos",
+      "title": "52 brokers. 46 chairs.",
+      "place": "Santos, Brazil",
+      "date": "2026-12-09",
+      "awards": [
+        "D2005"
+      ],
+      "refs": [
+        "D2005-01"
+      ],
+      "daily": [
+        "phil-franco-city-letters"
+      ],
+      "summary": "A 1920 letter’s count of brokers and chairs opens a story about the port, coffee grading and Santos’s exchange.",
+      "provenance": "First photographic edition. The cover draws on Phil Franco’s city letters and the alignment principle in the Pylons ident. The panel figures come from the local historical sources.",
+      "applications": [
+        [
+          "1",
+          "Franco: a readable city letter holds a scene. Foraker and 4Creative: fragments form one sign.",
+          "Use three documentary scenes inside the S and set the two counts beside it at different weights and colors.",
+          "The letter identifies Santos quickly. The photographs introduce the places the later panels will explain.",
+          "The composition is a still montage of photographs from different dates."
+        ],
+        [
+          "2",
+          "Give each part room to be read",
+          "Show the 1911 gangplank photograph with its date and original framing.",
+          "The worker’s posture and the line of sacks convey the work of loading coffee.",
+          "The image records the docks in 1911."
+        ],
+        [
+          "3",
+          "Use a second scale inside the sequence",
+          "Pair the 1889 Valongo quay with an original tin diagram for the 1919 grading record.",
+          "The 300 g sample connects a large shipment with a small, repeatable check.",
+          "The port photograph and the grading record are separate sources."
+        ],
+        [
+          "4",
+          "Make the figures countable",
+          "Use 46 filled marks and six outlined marks, repeating the cover’s accent.",
+          "The reader can see and count the exact six-place shortfall.",
+          "The marks represent the count in the 1920 letter. They do not reproduce the room layout."
+        ],
+        [
+          "5",
+          "Return to a detail at a larger scale",
+          "Pair the clock tower and trading-room photographs. Label the 70 brokers’ seats.",
+          "The viewer can distinguish the exchange’s exterior from the work that took place inside.",
+          "The photographs record the preserved 1922 premises at later dates."
+        ],
+        [
+          "6",
+          "Resolve the opening question through a concrete object",
+          "Bring the view down to a museum cup and saucer and return to the word seat.",
+          "The closing panel connects the exchange’s seating shortage with the present museum visit.",
+          "The 2008 image shows a museum display. The museum’s visitor information identifies its café."
+        ]
+      ],
+      "examples": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "frame_count": 6,
+      "provenance_status": "documented",
+      "media": "Six documentary-photo panels with original montage and diagrams, with a matching silent photo essay. Adapted edition CC BY-SA 4.0.",
+      "panels": [
+        "coffee-scenery/santos/panels/01_52_brokers_46_chairs.png",
+        "coffee-scenery/santos/panels/02_At_the_gangplank.png",
+        "coffee-scenery/santos/panels/03_A_sample_of_the_cargo.png",
+        "coffee-scenery/santos/panels/04_Six_chairs_short.png",
+        "coffee-scenery/santos/panels/05_A_bigger_room.png",
+        "coffee-scenery/santos/panels/06_Coffee_at_the_exchange.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/santos.md"
     }
   ],
   "daily_references": [
@@ -1313,6 +1393,37 @@
         "Repeat the title position",
         "Focus on a different object",
         "Reassemble the objects in the tray"
+      ]
+    },
+    {
+      "id": "phil-franco-city-letters",
+      "title": "Phil Franco’s city letters",
+      "reviewed": "2026-12-09",
+      "creator": "Phil Franco (@ai.withphil)",
+      "url": "https://www.instagram.com/p/DgC1vzViA2w/",
+      "secondary": [
+        "https://www.instagram.com/p/DgC1vzViA2w/?img_index=4",
+        "https://www.instagram.com/p/DgC1vzViA2w/?img_index=5"
+      ],
+      "observed": [
+        "Dubai’s Burj Khalifa rises through a D. Venice’s Rialto Bridge crosses a V."
+      ],
+      "lesson": "A readable initial can give a documentary detail a second scale.",
+      "limit": "The supplied post is AI-labelled. The source review covers the Dubai and Venice examples. Santos uses credited documentary photography.",
+      "examples": [
+        {
+          "label": "Dubai · slide four",
+          "url": "https://www.instagram.com/p/DgC1vzViA2w/?img_index=4"
+        },
+        {
+          "label": "Venice · slide five",
+          "url": "https://www.instagram.com/p/DgC1vzViA2w/?img_index=5"
+        }
+      ],
+      "diagram": [
+        "Recognize the initial",
+        "Read the photographs inside the letter",
+        "Return to each scene in context"
       ]
     }
   ],

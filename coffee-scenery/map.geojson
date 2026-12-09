@@ -238,6 +238,23 @@
           43.85951
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "santos",
+      "properties": {
+        "title": "Santos, Brazil",
+        "description": "Museu do Café at the former Bolsa Oficial do Café, the documented trading hall and present-day museum in Santos.<br><br><a href=\"https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/santos/README.md\" target=\"_blank\" rel=\"noopener\">52 brokers. 46 chairs.</a>",
+        "marker-color": "#9e472d",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.3300825,
+          -23.9325079
+        ]
+      }
     }
   ]
 }

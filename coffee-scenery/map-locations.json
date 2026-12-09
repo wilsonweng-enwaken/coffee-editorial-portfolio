@@ -96,5 +96,17 @@
     "coordinates": [18.43111, 43.85951],
     "scope": "Representative marker at Baščaršija, Sarajevo’s historic bazaar and the site of the copperworker and market photographs.",
     "stories": ["sarajevo"]
+  },
+  {
+    "id": "santos",
+    "place": "Santos, Brazil",
+    "coordinates": [
+      -46.3300825,
+      -23.9325079
+    ],
+    "scope": "Museu do Café at the former Bolsa Oficial do Café, the documented trading hall and present-day museum in Santos.",
+    "stories": [
+      "santos"
+    ]
   }
 ]

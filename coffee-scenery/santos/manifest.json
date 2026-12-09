@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "title": "52 brokers. 46 chairs.",
+  "release_date": "2026-12-09",
+  "edition": "First Santos photographic edition",
+  "frame_count": 6,
+  "dimensions": [
+    1080,
+    1350
+  ],
+  "printed_indices_verified": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "printed_total_verified": 6,
+  "image_rights": "CC BY-SA 4.0 for the adapted edition. Individual source terms are in rights-and-credits.md.",
+  "files": [
+    {
+      "path": "panels/01_52_brokers_46_chairs.png",
+      "bytes": 671255,
+      "sha256": "028ce718b837470e21e8511a0e369556a1c8d70e517917405d556774c938c037"
+    },
+    {
+      "path": "panels/02_At_the_gangplank.png",
+      "bytes": 896149,
+      "sha256": "7dacdfd251c65c9009ebab85dae3bbd285c96e7343a3e402b72b3fe2833e6861"
+    },
+    {
+      "path": "panels/03_A_sample_of_the_cargo.png",
+      "bytes": 877294,
+      "sha256": "0f32a3f59482ced3e76ac77e8f10e536be96dc1f1270aee182a778cff702f8d0"
+    },
+    {
+      "path": "panels/04_Six_chairs_short.png",
+      "bytes": 155792,
+      "sha256": "ed5ab4d6f1c00b4606e62f9511fb2f350202a90ef2ce1fd5b04293f05cfaa600"
+    },
+    {
+      "path": "panels/05_A_bigger_room.png",
+      "bytes": 1548969,
+      "sha256": "abf20b48340419a7c51130cb2c3ef4a84fb04e4f3d0e52b8cb3bcca4fb0e84f7"
+    },
+    {
+      "path": "panels/06_Coffee_at_the_exchange.png",
+      "bytes": 1006453,
+      "sha256": "79ad039052d82ae526c4c98bcd92d849ca4d7769acac5ada1715a1dc809a6f43"
+    },
+    {
+      "path": "motion.mp4",
+      "bytes": 1846228,
+      "sha256": "dca6f87f51c1d4cd07d85c92a05dadab64b20afec54a628d9504d47a22cd5176"
+    },
+    {
+      "path": "caption.txt",
+      "bytes": 1704,
+      "sha256": "85c19fdc79c77b0bc25578bcc7ac047a4c02cc614f0c865b574e9d4d5e8d90e2"
+    },
+    {
+      "path": "reel-caption.txt",
+      "bytes": 1598,
+      "sha256": "d8485a50cbad77bbbb96f9b91985cb2c5bcf48aae076ca6e34561321d1f6f563"
+    },
+    {
+      "path": "alt-text.txt",
+      "bytes": 1434,
+      "sha256": "2f55ab0cbe8aa901d8b57d5f68abd413f257c736d1128281f9f8f084ee68e89b"
+    },
+    {
+      "path": "photo-credits.json",
+      "bytes": 9104,
+      "sha256": "24bbeef4655fef381813d5d084ee54ca69e4e3f6c26b1633f794106f8bd192dc"
+    },
+    {
+      "path": "rights-and-credits.md",
+      "bytes": 3991,
+      "sha256": "aa3637c755cd45ce81249d2f685d05dad5b4eedd7afcb986cf960e5c5da33736"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 7093,
+      "sha256": "9ee533a64550354125e0042eb826d955b4dff3110312ae826c36cc367013f34f"
+    },
+    {
+      "path": "design-sources.json",
+      "bytes": 1479,
+      "sha256": "10b356a19f577ac173ffa030d5504b818d50edc576711c19a253eb7c14ee10ee"
+    },
+    {
+      "path": "storyboard.json",
+      "bytes": 3723,
+      "sha256": "0ce71a9a2a2a7c178c58af37defd6d152554b9bcf9d6b948a1543bee08df4209"
+    },
+    {
+      "path": "motion-storyboard.json",
+      "bytes": 1054,
+      "sha256": "d654973b24961b0d9063701bc783f30ffd0ef9ce8d0c442d7f81e1cd0c7a02ed"
+    }
+  ]
+}

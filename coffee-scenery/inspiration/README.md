@@ -6,7 +6,7 @@ A traceable record of how cultural stories become visual stories: **award preced
 
 ## Every published episode
 
-The table includes all 14 episodes currently archived. Follow a case study for source examples, visual summaries, exact panel decisions and finished images. Early attribution gaps remain explicit. Publication here means archived on GitHub; it does not assert that an Instagram post is live.
+The table includes all 15 episodes currently archived. Follow a case study for source examples, visual summaries, exact panel decisions and finished images. Early attribution gaps remain explicit. Publication here means archived on GitHub; it does not assert that an Instagram post is live.
 
 | Episode / case study | 1 · Award winner | 2 · Daily reference | 3 · Application |
 |---|---|---|---|
@@ -24,6 +24,7 @@ The table includes all 14 episodes currently archived. Follow a case study for s
 | [Hong Kong · Tea or coffee?](posts/hong-kong.md) | [Imaginary Forces / Michael Riley / Kyle Cooper · 1998](awards/D1998.md) | [One letter performs the word](daily/golkar-wordography.md) | Photographs establish the place; graphics explain: Keep the diner's fans and signs, overlap an original order slip, and pair a preparation inset with a drawn cloth filter.; Golkar / Riley: a readable word carries a second idea: Two labeled strokes from coffee and milk tea form the X in MIX. |
 | [Vienna, Austria · A handle on the news](posts/vienna.md) | [Mark Porter / The Guardian Design Team · 2006](awards/D2006.md) | [Seb Intel’s graphic design styles reel](daily/seb-intel-design-styles.md) | Use newspaper-style reading hierarchy and a stable masthead. Return to the opening photo to reveal the grip, then compare the two holding positions in an original diagram. |
 | [Sarajevo · Why is the cup empty?](posts/sarajevo.md) | [Matt Dent · 2009](awards/D2009.md) | [@dkurien’s graphic styles reel](daily/dkurien-design-styles.md) | Introduce the pot, cup and sugar on their own, then bring them together in one tray. Use a consistent reading order and italic emphasis. |
+| [Santos · 52 brokers. 46 chairs.](posts/santos.md) | [4Creative and Brett Foraker · 2005](awards/D2005.md) | [Phil Franco’s city letters](daily/phil-franco-city-letters.md) | Use a city letter to gather three scenes. Repeat the cover’s accent in the six outlined marks that make the seat shortage visible. |
 
 ## Three paths into the archive
 
@@ -46,4 +47,4 @@ The table includes all 14 episodes currently archived. Follow a case study for s
 - Some Instagram references have only original frame links and our clearly labelled analytical diagrams. A cleared permanent preview remains pending; the archive does not present those diagrams as original source artwork.
 - Editable masters, original ZIPs and private source-review caches are retained separately. Generated duplicate exports may be removed locally only after a pinned remote copy passes byte/hash verification.
 
-Last reconciled: December 8, 2026. This is a retrieval and learning archive, not model-weight training or a guarantee of identical output between agents.
+Last reconciled: December 9, 2026. This is a retrieval and learning archive, not model-weight training or a guarantee of identical output between agents.

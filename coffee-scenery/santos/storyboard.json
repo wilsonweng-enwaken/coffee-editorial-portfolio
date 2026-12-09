@@ -1,0 +1,84 @@
+{
+  "title": "52 brokers. 46 chairs.",
+  "series": "Coffee Scenery",
+  "region": "Santos, São Paulo, Brazil",
+  "date": "2026-12-09",
+  "panels": [
+    {
+      "slug": "01_52_brokers_46_chairs",
+      "headline": "52 brokers. 46 chairs.",
+      "body": "In 1920, the people running the coffee exchange in Santos, Brazil, wrote to the state government. Their trading room was too small.",
+      "photos": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "sources": [
+        "C2"
+      ],
+      "alt": "A large S for Santos is assembled from three separate photographs: a clock tower, dockworkers and a trading hall. Beside it the headline contrasts the 52 appointed coffee brokers with the 46 chairs that fit in the old hall in 1920."
+    },
+    {
+      "slug": "02_At_the_gangplank",
+      "headline": "Up the gangplank",
+      "body": "In 1911 Guilherme Gaensly photographed workers at the port of Santos. Each man in the line bends under a coffee sack as he walks toward the ship.",
+      "photos": [
+        "P2"
+      ],
+      "sources": [
+        "C5"
+      ],
+      "alt": "In a black-and-white photograph from 1911, a line of workers carries heavy coffee sacks from the quay up a gangplank at the port of Santos. A man stands apart at the left of the ship."
+    },
+    {
+      "slug": "03_A_sample_of_the_cargo",
+      "headline": "A shipment in miniature",
+      "body": "On the waterfront the coffee filled sacks. At the exchange, classifiers could work with a 300-gram sample. In 1919 they counted damaged and imperfect beans to grade the sample.",
+      "photos": [
+        "P6"
+      ],
+      "sources": [
+        "C2"
+      ],
+      "alt": "Marc Ferrez’s 1889 view shows masts and cargo at the Valongo quay. Below it an original diagram of a tin and beans explains how classifiers at the coffee exchange examined a 300-gram sample in 1919."
+    },
+    {
+      "slug": "04_Six_chairs_short",
+      "headline": "Six chairs short",
+      "body": "On 27 January 1920, the exchange wrote that 52 brokers had been appointed and the old room could hold only 46 chairs. Three fans were running, and the room was still unbearably hot.",
+      "photos": [],
+      "sources": [
+        "C2"
+      ],
+      "alt": "A diagram groups 52 marks in four rows. Forty-six solid marks show the number of chairs the old room could hold. Six outlined marks show the numerical shortfall. The original letter also describes three fans running in the heat."
+    },
+    {
+      "slug": "05_A_bigger_room",
+      "headline": "A bigger room",
+      "body": "A new exchange building opened in 1922. Its clock tower faced the port. Inside, 70 seats were for brokers representing buyers and sellers. The day’s coffee prices went on a board.",
+      "photos": [
+        "P1",
+        "P3"
+      ],
+      "sources": [
+        "C1",
+        "C6",
+        "C7"
+      ],
+      "alt": "A photograph of the clock tower is paired with a wider view of the new trading hall. The curve of the dark wooden seats around the geometric floor shows where brokers met. The text identifies 70 seats for brokers."
+    },
+    {
+      "slug": "06_Coffee_at_the_exchange",
+      "headline": "Your turn for a seat",
+      "body": "The building became the Coffee Museum in 1998. Its café opened in 2000. Visitors can see the old trading hall and sit down for a coffee in the same building.",
+      "photos": [
+        "P5"
+      ],
+      "sources": [
+        "C8",
+        "C9"
+      ],
+      "alt": "A tan demitasse stands on a white saucer beside a spoon and metal tins in a museum display photographed by Fernando Mafra in 2008. The text explains that visitors can see the preserved trading hall and take a seat in the museum café."
+    }
+  ]
+}

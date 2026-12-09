@@ -1,0 +1,45 @@
+{
+  "location": "Santos, Brazil",
+  "format": "Silent photo essay",
+  "width": 1080,
+  "height": 1350,
+  "frame_rate": 24,
+  "cards": [
+    {
+      "position": 1,
+      "headline": "52 brokers. 46 chairs.",
+      "source_png": "instagram/01_52_brokers_46_chairs.png",
+      "hold": 5.25
+    },
+    {
+      "position": 2,
+      "headline": "Up the gangplank",
+      "source_png": "instagram/02_At_the_gangplank.png",
+      "hold": 5.75
+    },
+    {
+      "position": 3,
+      "headline": "A shipment in miniature",
+      "source_png": "instagram/03_A_sample_of_the_cargo.png",
+      "hold": 7.25
+    },
+    {
+      "position": 4,
+      "headline": "Six chairs short",
+      "source_png": "instagram/04_Six_chairs_short.png",
+      "hold": 7.75
+    },
+    {
+      "position": 5,
+      "headline": "A bigger room",
+      "source_png": "instagram/05_A_bigger_room.png",
+      "hold": 7.5
+    },
+    {
+      "position": 6,
+      "headline": "Your turn for a seat",
+      "source_png": "instagram/06_Coffee_at_the_exchange.png",
+      "hold": 6.25
+    }
+  ]
+}
