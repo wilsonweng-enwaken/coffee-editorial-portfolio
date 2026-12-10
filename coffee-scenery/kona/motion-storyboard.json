@@ -1,0 +1,45 @@
+{
+  "location": "Kona, Hawaiʻi Island",
+  "format": "Silent photo essay",
+  "width": 1080,
+  "height": 1350,
+  "frame_rate": 24,
+  "cards": [
+    {
+      "position": 1,
+      "headline": "Kona snow",
+      "source_png": "instagram/01_Kona_snow.png",
+      "hold": 5.75
+    },
+    {
+      "position": 2,
+      "headline": "After the first soaking rain",
+      "source_png": "instagram/02_After_the_rain.png",
+      "hold": 8.0
+    },
+    {
+      "position": 3,
+      "headline": "Where a cherry begins",
+      "source_png": "instagram/03_Where_a_cherry_begins.png",
+      "hold": 7.5
+    },
+    {
+      "position": 4,
+      "headline": "Red today. Green for later.",
+      "source_png": "instagram/04_Red_today.png",
+      "hold": 6.5
+    },
+    {
+      "position": 5,
+      "headline": "When school followed the harvest",
+      "source_png": "instagram/05_When_school_followed.png",
+      "hold": 8.5
+    },
+    {
+      "position": 6,
+      "headline": "At about six",
+      "source_png": "instagram/06_At_about_six.png",
+      "hold": 7.5
+    }
+  ]
+}

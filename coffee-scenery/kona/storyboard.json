@@ -1,0 +1,86 @@
+{
+  "title": "Kona snow",
+  "series": "Coffee Scenery",
+  "region": "Kona, Hawaiʻi Island, United States",
+  "date": "2026-12-10",
+  "panels": [
+    {
+      "slug": "01_Kona_snow",
+      "headline": "Kona snow",
+      "body": "On Hawaiʻi Island, coffee growers have a name for the days their branches turn white. They call the blossoms Kona snow.",
+      "photos": [
+        "P1"
+      ],
+      "sources": [
+        "C1",
+        "C4"
+      ],
+      "alt": "Against a pale paper background, the words “Kona snow” lead to a close photograph of white coffee blossoms at Greenwell Coffee Farm. Fine horizontal rules break around the flower. The text explains that local growers call these white blooms Kona snow."
+    },
+    {
+      "slug": "02_After_the_rain",
+      "headline": "After the first soaking rain",
+      "body": "After a dry spell, the first soaking rain can wake resting buds. In Kona, blossoms often open a week or two later. Further showers can bring another wave.",
+      "photos": [
+        "P2"
+      ],
+      "sources": [
+        "C1",
+        "C2"
+      ],
+      "alt": "White blossoms line a leafy branch in South Kona. A small timing chart marks the soaking rain, then the usual flowering window from one to two weeks later. Fresh showers can bring another wave of flowers."
+    },
+    {
+      "slug": "03_Where_a_cherry_begins",
+      "headline": "Where a cherry begins",
+      "body": "At the base of a pollinated flower, a small green fruit starts to grow. In Hawaiʻi, a coffee cherry commonly takes six to eight months to ripen. Its seeds are the coffee beans.",
+      "photos": [],
+      "sources": [
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "alt": "Three original botanical sketches show an open white flower, a green fruit, and a ripe red cherry. A cutaway beside the ripe cherry shows the pair of seeds inside. Ripening commonly takes six to eight months. The stages illustrate red-fruited coffee."
+    },
+    {
+      "slug": "04_Red_today",
+      "headline": "Red today. Green for later.",
+      "body": "One cherry is red. Its neighbours are still green. A picker can take the ripe fruit today and leave its neighbours to ripen. The same tree gets more than one visit.",
+      "photos": [
+        "P3"
+      ],
+      "sources": [
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "alt": "A real branch at Kona Coffee Living History Farm carries one red cherry alongside several green ones. Two leaders identify green fruit to leave and the red fruit to pick. Cherries on one branch ripen at different times."
+    },
+    {
+      "slug": "05_When_school_followed",
+      "headline": "When school followed the harvest",
+      "body": "A Kona harvest can take four to eight picking rounds. The work once shaped the school year: district schools scheduled a break at harvest so children could help their families.",
+      "photos": [
+        "P5"
+      ],
+      "sources": [
+        "C2",
+        "C5",
+        "C7"
+      ],
+      "alt": "A small documentary photograph from October 1999 shows a Kona picker beside a coffee tree, with a basket at the waist. Beside it a diagram shows a typical four to eight picking rounds. The historical school break let children help their families during harvest."
+    },
+    {
+      "slug": "06_At_about_six",
+      "headline": "At about six",
+      "body": "Lily Kong grew up on her family’s coffee farm in Keauhou. At about six, she gathered fallen cherries and helped dry the crop.",
+      "photos": [
+        "P4"
+      ],
+      "sources": [
+        "C5"
+      ],
+      "alt": "A wide photograph shows the Uchida family’s wooden coffee mill at Kona Coffee Living History Farm in Captain Cook in 2012. Separately, text recounts Lily Kong’s childhood in Keauhou. At about six she collected fallen cherries and helped dry the crop on her family’s farm."
+    }
+  ]
+}

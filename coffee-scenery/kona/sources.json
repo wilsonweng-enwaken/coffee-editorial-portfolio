@@ -1,0 +1,93 @@
+{
+  "review_date": "2026-12-10",
+  "place": "Kona, western Hawaiʻi Island, United States",
+  "sources": [
+    {
+      "id": "C1",
+      "title": "Understanding Flowering in Coffee, Signals, Pollination and Why Some Flowers Fail",
+      "publisher": "Kona Coffee Farmers Association",
+      "date": "Undated online article",
+      "url": "https://konacoffeefarmers.org/education/understanding-flowering-in-coffee-signals-pollination-and-why-some-flowers-fail/",
+      "locator": "Opening and Environmental Signals That Trigger Flowering",
+      "scope": "Kona growers call the white blossoms Kona snow. Dry weather pauses the development of flower buds. A substantial rain after the dry period can bring many flowers into bloom together.",
+      "qualification": "The name describes the blossoms on the trees. Weather and flower development vary from one farm to another."
+    },
+    {
+      "id": "C2",
+      "title": "Growing Coffee in Hawaii",
+      "publisher": "H. C. Bittenbender and Virginia Easton Smith, University of Hawaiʻi at Mānoa, College of Tropical Agriculture and Human Resources",
+      "date": "2008-03, revised edition",
+      "url": "https://www3.ctahr.hawaii.edu/oc/freepubs/pdf/coffee08.pdf",
+      "locator": "Page 6, seasonal rainfall in the Kona coffee belt. Pages 32–33, Harvesting.",
+      "scope": "A typical Kona flowering begins a week or two after the first soaking rain that follows a dry winter spell. Further heavy showers in March and April can prompt successive flushes. The guide describes four to eight picking rounds in a typical Kona season and notes that the ripening window varies with elevation.",
+      "qualification": "The interval describes a typical bloom following sufficient rain. Timings and number of visits differ among fields and seasons."
+    },
+    {
+      "id": "C3",
+      "title": "Pest Management Strategic Plan for Coffee Production in Hawaiʻi",
+      "publisher": "Mike Kawate, Cathy Tarutani and H. C. Bittenbender, for a Hawaiʻi growers and agricultural specialists workshop sponsored by Hawaiʻi Farm Bureau Federation, Hawaiʻi Department of Agriculture and Western Integrated Pest Management Center",
+      "date": "2010-01, reporting an April 2007 workshop",
+      "url": "https://ipmdata.ipmcenters.org/documents/pmsps/HIcoffeePMSP.pdf#page=23",
+      "locator": "Pages 12 and 23, cultural practices and crop stages",
+      "scope": "Fruit commonly takes six to eight months to ripen. Different stages can be present on the same tree. Selective hand harvesting entails returning as more fruit ripens. The growing-season example for lower elevations in Kona runs from late August to December.",
+      "qualification": "Use six to eight months as a regional guide. Crop timing shifts with elevation, weather and variety."
+    },
+    {
+      "id": "C4",
+      "title": "Learn About Kona Coffee",
+      "publisher": "Kona Coffee Council",
+      "date": "Undated online reference",
+      "url": "https://www.konacoffeecouncil.org/page-692163",
+      "locator": "Harvest overview and dictionary entries for Cherry and Kona Snow",
+      "scope": "Each tree may be visited several times as the fruits ripen at different times. The council describes the sweet scent of the white flowers and the change from green fruit through yellow and orange to deep red in the coffee discussed.",
+      "qualification": "Ripe color depends on cultivar. The red sequence here illustrates red-fruited coffee."
+    },
+    {
+      "id": "C5",
+      "title": "“Mama” Lily Kong: Keauhou Kupuna",
+      "publisher": "Kate Kealani H. Winter, Ke Ola Magazine",
+      "date": "2015, January–February issue",
+      "url": "https://keolamagazine.com/people/mama-lily-kong-keauhou-kupuna/",
+      "locator": "Profile paragraphs beginning “Mama Lily began farming” and “After a day of working up mauka”",
+      "scope": "Lily Kong grew up on her family’s Keauhou coffee farm. At about six she gathered fallen coffee fruit and helped dry the crop. During her childhood, Kona district schools scheduled vacations for harvest so children could help. The profile describes the family carrying firewood and fruit and the animals that helped carry the harvest to the mill.",
+      "qualification": "Use Kong’s name and Keauhou location when retelling her experience. An archival image of a different person must retain its own description."
+    },
+    {
+      "id": "C6",
+      "title": "A Social History of Kona",
+      "publisher": "Center for Oral History, University of Hawaiʻi at Mānoa",
+      "date": "1981-06; photograph in the source dated circa 1960s",
+      "url": "https://oralhistory.hawaii.edu/a-social-history-of-kona/",
+      "locator": "Caption under the project description and transcripts link",
+      "scope": "The oral-history archive identifies a circa-1960s photograph of children with child-sized coffee-picking baskets. The image is credited to the courtesy of Isabelo Sebastian.",
+      "qualification": "This catalog caption supports the historical detail about baskets. It does not identify Lily Kong. The image requires separate verification of reuse terms before reproduction."
+    },
+    {
+      "id": "C7",
+      "title": "January 2017 — The Independent Voice",
+      "publisher": "Kona Coffee Farmers Association",
+      "date": "2017-01",
+      "url": "https://konacoffeefarmers.org/newsletter/january-2017-the-independent-voice/",
+      "locator": "Hand Picked Kona Coffee",
+      "scope": "A Kona growers’ newsletter remembers public schools adjusting their calendar so families could work during harvest and describes hand picking and quality checks in the field.",
+      "qualification": "The school schedule is a historical practice. Breaks varied over the years."
+    },
+    {
+      "id": "C8",
+      "title": "Uchida Farm House",
+      "publisher": "Kona Historical Society",
+      "date": "Undated museum site description",
+      "url": "https://konahistorical.org/uchida-farm-house",
+      "locator": "Opening description of the farm, coffee mill and farmhouse",
+      "scope": "The Kona Coffee Living History Farm interprets the life of the Uchida family, originally from Kumamoto, Japan. The historic coffee mill is part of their farm.",
+      "qualification": "The Uchida mill in the final photograph is separate from Lily Kong’s family farm in Keauhou."
+    }
+  ],
+  "terms": {
+    "Kona snow": "Local name for the flushes of white flowers seen on Kona coffee trees.",
+    "cherry": "The fruit of the coffee plant. Inside are the seeds that become coffee beans.",
+    "flush": "One group of flowers opening around the same time."
+  },
+  "story_logic": "A shower can open a wave of flowers. Successive flowerings help account for staggered ripening. Pickers revisit trees, and the seasonal demand for labor once shaped local school holidays.",
+  "image_rule": "Photographs document different places and moments in Kona. An illustrated crop sequence represents a typical pattern. Do not present separate images as a time lapse of a single tree, or identify a pictured worker as Lily Kong without supporting metadata."
+}

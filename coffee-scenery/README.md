@@ -29,3 +29,4 @@ Visual stories about coffee, people and place.
 - [Vienna, Austria · A handle on the news](vienna/README.md) — 6 frames · [design study](inspiration/posts/vienna.md)
 - [Sarajevo · Why is the cup empty?](sarajevo/README.md) — 6 frames · [design study](inspiration/posts/sarajevo.md)
 - [Santos · 52 brokers. 46 chairs.](santos/README.md) — 6 frames · [design study](inspiration/posts/santos.md)
+- [Kona · Kona snow](kona/README.md) — 6 frames · [design study](inspiration/posts/kona.md)

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "repository": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio",
   "records": [
     {
@@ -995,6 +995,87 @@
         "coffee-scenery/santos/panels/06_Coffee_at_the_exchange.png"
       ],
       "case_study": "coffee-scenery/inspiration/posts/santos.md"
+    },
+    {
+      "id": "kona",
+      "repo": "kona",
+      "title": "Kona snow",
+      "place": "Kona, Hawaiʻi Island",
+      "date": "2026-12-10",
+      "awards": [
+        "P1997"
+      ],
+      "refs": [
+        "P1997-11",
+        "P1997-16"
+      ],
+      "daily": [
+        "346eur-shizen"
+      ],
+      "summary": "One white coffee blossom leads from a soaking rain to staggered harvests and Lily Kong’s memories of growing up in Keauhou.",
+      "provenance": "First Kona edition. The cover adapts @346eur’s spacing and Fehn’s accommodation of a living form. The farming evidence has its own sources.",
+      "applications": [
+        [
+          "1",
+          "A quiet field around one flower",
+          "Set fine parallel rules around the real blossom, ending the lines at its silhouette.",
+          "The empty space lets the reader see the petals and learn the local name.",
+          "The cover photographs a blossom at Greenwell Coffee Farm. Shizen is a layout precedent."
+        ],
+        [
+          "2",
+          "Change the scale inside the same reading order",
+          "Move from the single bloom to a branch and label rain and flowering on a short time scale.",
+          "Readers can connect the bloom to a typical rain-to-flower delay.",
+          "The photograph has its own date. The delay is an extension-guide range."
+        ],
+        [
+          "3",
+          "Explain time with a drawing",
+          "Draw three stages and a cutaway showing the seeds in a ripe cherry.",
+          "The interval between flower and fruit becomes legible.",
+          "The scientific illustration depicts red-fruited coffee. Its timing is typical."
+        ],
+        [
+          "4",
+          "Let labels follow the object",
+          "Use two leader lines to identify red and green cherries on one real branch.",
+          "A picker’s decision is legible at a glance.",
+          "The photograph is from Kona Coffee Living History Farm and shows one cluster."
+        ],
+        [
+          "5",
+          "Keep the date attached to the image",
+          "Use a small 1999 picker photograph and a separate diagram for repeated harvest rounds.",
+          "The reader can connect staggered ripening with labour without losing the documentary date.",
+          "The school-calendar recollections describe an earlier period."
+        ],
+        [
+          "6",
+          "Close on a remembered task",
+          "Give Lily Kong’s childhood account its own text area beside a credited mill photograph.",
+          "Fallen cherries and drying make the work imaginable at a child’s scale.",
+          "The mill documents the Uchida farm in 2012. Kong recalled her own family’s farm in Keauhou."
+        ]
+      ],
+      "examples": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "frame_count": 6,
+      "provenance_status": "documented",
+      "media": "Individual photo adaptations retain the source licence listed in rights-and-credits.md. The set includes original explanatory graphics.",
+      "panels": [
+        "coffee-scenery/kona/panels/01_Kona_snow.png",
+        "coffee-scenery/kona/panels/02_After_the_rain.png",
+        "coffee-scenery/kona/panels/03_Where_a_cherry_begins.png",
+        "coffee-scenery/kona/panels/04_Red_today.png",
+        "coffee-scenery/kona/panels/05_When_school_followed.png",
+        "coffee-scenery/kona/panels/06_At_about_six.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/kona.md"
     }
   ],
   "daily_references": [
@@ -1424,6 +1505,38 @@
         "Recognize the initial",
         "Read the photographs inside the letter",
         "Return to each scene in context"
+      ]
+    },
+    {
+      "id": "346eur-shizen",
+      "title": "One flower on a gray field",
+      "reviewed": "2026-12-10",
+      "creator": "@346eur",
+      "url": "https://www.instagram.com/p/DgkWDSuDR5Y/",
+      "secondary": [
+        "https://www.instagram.com/p/DgkWDSuDR5Y/?img_index=5",
+        "https://www.instagram.com/p/DgkWDSuDR5Y/?img_index=6"
+      ],
+      "observed": [
+        "Shizen places one white flower and a dark vase in a quiet field.",
+        "Yūgen repeats the spacing of a heading, vertical characters and explanatory copy."
+      ],
+      "lesson": "Leave room to look at a natural form before reading the explanation.",
+      "limit": "The two selected posters document a creator’s visual treatment. The Kona cultural and agricultural evidence comes from its own sources.",
+      "examples": [
+        {
+          "label": "Shizen · slide five",
+          "url": "https://www.instagram.com/p/DgkWDSuDR5Y/?img_index=5"
+        },
+        {
+          "label": "Yūgen · slide six",
+          "url": "https://www.instagram.com/p/DgkWDSuDR5Y/?img_index=6"
+        }
+      ],
+      "diagram": [
+        "Look at the flower",
+        "Read the local term",
+        "Follow the bloom into the harvest"
       ]
     }
   ],

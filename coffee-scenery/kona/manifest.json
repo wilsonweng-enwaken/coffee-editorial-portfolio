@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "title": "Kona snow",
+  "release_date": "2026-12-10",
+  "edition": "First Kona photographic edition",
+  "frame_count": 6,
+  "dimensions": [
+    1080,
+    1350
+  ],
+  "printed_indices_verified": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "printed_total_verified": null,
+  "image_rights": "Individual photo adaptations retain the source licence listed in rights-and-credits.md. The set includes original explanatory graphics.",
+  "files": [
+    {
+      "path": "panels/01_Kona_snow.png",
+      "bytes": 1080474,
+      "sha256": "fa6a104eca4d9b52981d5afa1218ebe2187ae00d8a4d2190fb41196f00cc5744"
+    },
+    {
+      "path": "panels/02_After_the_rain.png",
+      "bytes": 901047,
+      "sha256": "f1c85696643e1c2701dd32b3c12ff3ee8ad72114edaaf26e3a1795f933cb0c51"
+    },
+    {
+      "path": "panels/03_Where_a_cherry_begins.png",
+      "bytes": 158105,
+      "sha256": "da215f835977209c55f856551bc0cea4b554b6dfb7216066f07b9ae193fe3b59"
+    },
+    {
+      "path": "panels/04_Red_today.png",
+      "bytes": 661826,
+      "sha256": "6bf808ead8a63e66d38f6d99546dc177a0853eae6b884d1f347b4499f369dd86"
+    },
+    {
+      "path": "panels/05_When_school_followed.png",
+      "bytes": 617730,
+      "sha256": "c2a0b8df226e1f062931043b8de925bdb8d8625c718b5a3a7d44d3f18941a776"
+    },
+    {
+      "path": "panels/06_At_about_six.png",
+      "bytes": 1377463,
+      "sha256": "1f34b59aed5c07610b69311f3fd5bd3d8e58076afd02fee9f96edffa805fecf6"
+    },
+    {
+      "path": "motion.mp4",
+      "bytes": 1537892,
+      "sha256": "f22e829fa671dde19e9d3e6da192519e7d73e6f61400b35a73faa6d4ce0ee086"
+    },
+    {
+      "path": "caption.txt",
+      "bytes": 1990,
+      "sha256": "7b4101cad9ae15d4cad356fba65f60b0bf0706edd84da0a832cd185598a2ad47"
+    },
+    {
+      "path": "reel-caption.txt",
+      "bytes": 1790,
+      "sha256": "b40f0baa5e1252e46a30060101eefbd2fc8434d620584c07a1e003661fffcaef"
+    },
+    {
+      "path": "alt-text.txt",
+      "bytes": 1630,
+      "sha256": "c6f09a2846ddd136924dbe7849097c3482c6da903e8734553892ae593b95d475"
+    },
+    {
+      "path": "photo-credits.json",
+      "bytes": 9623,
+      "sha256": "4265a17070650cb292496796cb0eb9c005bd1718148adc923b3b4ea21162a4c3"
+    },
+    {
+      "path": "rights-and-credits.md",
+      "bytes": 4099,
+      "sha256": "a50af43251ded9ce084a26a23b1003d512cf2d5bd230445f17eddb2fb75ea639"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 7124,
+      "sha256": "bc80d384c977165bfa5895ecbce93588b962aa2d04d0a4df05c69e59301e6efe"
+    },
+    {
+      "path": "design-sources.json",
+      "bytes": 2828,
+      "sha256": "3e1cc6370f8444be43756a70295604f587d769158f31e924a1ca253c0de7d3c2"
+    },
+    {
+      "path": "storyboard.json",
+      "bytes": 3867,
+      "sha256": "2fd6161cda6c9f01d54629a6ceb090605a2d15438b009692e2e30418d3fd7d23"
+    },
+    {
+      "path": "motion-storyboard.json",
+      "bytes": 1053,
+      "sha256": "5003965e036ab82fdf3241d749ce861a292c31e885e7a3b6da45ef51aadbf572"
+    }
+  ]
+}

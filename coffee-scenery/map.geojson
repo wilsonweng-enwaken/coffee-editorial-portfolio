@@ -255,6 +255,23 @@
           -23.9325079
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "kona",
+      "properties": {
+        "title": "Kona, Hawaiʻi Island",
+        "description": "Representative Kona marker at Kona Coffee Living History Farm in Captain Cook. The story also covers Greenwell Coffee Farm and Lily Kong’s recollections from Keauhou.<br><br><a href=\"https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/kona/README.md\" target=\"_blank\" rel=\"noopener\">Kona snow</a>",
+        "marker-color": "#9e472d",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.91361,
+          19.49
+        ]
+      }
     }
   ]
 }
