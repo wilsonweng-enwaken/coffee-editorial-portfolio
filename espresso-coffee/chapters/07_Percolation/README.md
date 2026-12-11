@@ -1,9 +1,11 @@
 # Chapter 7 — Percolation
 
-M. Petracco’s chapter in *Espresso Coffee: The Science of Quality*, second edition, explains how water passes through compacted coffee and how solids and oils contribute to the beverage. This set covers §§7.1–7.2, pp. 259–266.
+M. Petracco’s chapter in *Espresso Coffee: The Science of Quality*, second edition, explains how water passes through compacted coffee and how solids and oils contribute to the beverage. The archive has four original eight-panel carousels spanning §§7.1–7.2 and §§7.4–7.5.10.
 
 - [7.1 — Conceptual definitions](7.1_Conceptual_Definitions/README.md)
 - [7.2 — Physical and chemical characterization of the percolation process](7.2_Physical_and_Chemical_Characterization/README.md)
+- [7.4 — The espresso machine](7.4_The_Espresso_Machine/README.md)
+- [7.5 — Parameters influencing percolation](7.5_Parameters_Influencing_Percolation/README.md)
 
 [Original Instagram caption draft](Text_and_Captions/20261207_7.1-7.2_Instagram_Caption_Draft.txt) · [Source and reading notes](Source_notes_20261207.md) · [Page audit](../00_Index_and_Registers/Page_Completeness_Audit.md) · [All chapters](../README.md)
 

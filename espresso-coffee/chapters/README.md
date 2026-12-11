@@ -1,6 +1,6 @@
 # Espresso Coffee — Chapters 2–7
 
-258 original image files, organized by chapter and subsection. This is a preservation archive: individual pages, alternate versions and composite sheets retain their original artwork. Source dates run from 4 November to 7 December 2026.
+282 original image files, organized by chapter and subsection. This is a preservation archive: individual pages, alternate versions and composite sheets retain their original artwork. Source dates run from 4 November to 11 December 2026.
 
 [Page completeness audit](00_Index_and_Registers/Page_Completeness_Audit.md) · [Image inventory](00_Index_and_Registers/Image_Register.csv) · [Downloadable visual directory](Directory.html)
 
@@ -22,3 +22,5 @@ The 5 December release adds the complete §6.2 main carousel and the original §
 The 8 December release adds the original eight-panel [§§7.1–7.2 carousel](07_Percolation/README.md), its caption draft and source notes.
 
 The 8 December recovery also adds [all remaining §§6.1.2–6.1.3 artwork](06_Storage_and_Packaging/6.1_Physico_Chemical_Changes/README.md).
+
+The 11 December release adds the original [§7.4](07_Percolation/7.4_The_Espresso_Machine/README.md) and [§7.5](07_Percolation/7.5_Parameters_Influencing_Percolation/README.md) material, three complete eight-panel carousels with captions and source notes.

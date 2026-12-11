@@ -60,3 +60,11 @@ Reviewed 2 December 2026. Printed indices were read with macOS Vision and compos
 |---|---:|---:|---|
 | [§§7.1–7.2 · Percolation](../07_Percolation/README.md) | 8 | 8 | COMPLETE_NUMBERED. Unique original images, 01/08–08/08. |
 | §7.3 · Modelling of the percolation process | 0 | 8 in draft | DRAFT_CORRECTION_PENDING. Slides 4 and 5 need graph corrections. |
+
+## Chapter 7 recovery update · 11 December 2026
+
+| Series | Archived artwork | Printed total | Result |
+|---|---:|---:|---|
+| [§7.4](../07_Percolation/7.4_The_Espresso_Machine/README.md) | 8 | 8 | COMPLETE_NUMBERED. Eight unique original PNGs match printed 01/08–08/08. The separate preview is a contact sheet. |
+| [§7.5–7.5.4](../07_Percolation/7.5_Parameters_Influencing_Percolation/README.md) | 8 | 8 | COMPLETE_NUMBERED. Eight unique original PNGs match printed 01/08–08/08. |
+| [§7.5.5–7.5.10](../07_Percolation/7.5_Parameters_Influencing_Percolation/README.md) | 8 | 8 | COMPLETE_NUMBERED. Eight unique original PNGs match printed 01/08–08/08. |

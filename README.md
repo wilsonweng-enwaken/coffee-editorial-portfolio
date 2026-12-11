@@ -82,3 +82,5 @@ Illustrated notes from *Espresso Coffee: The Science of Quality*. Each section b
 
 - [7.1 — Conceptual definitions](espresso-coffee/chapters/07_Percolation/7.1_Conceptual_Definitions/README.md)
 - [7.2 — Physical and chemical characterization of percolation](espresso-coffee/chapters/07_Percolation/7.2_Physical_and_Chemical_Characterization/README.md)
+- [7.4 — The espresso machine](espresso-coffee/chapters/07_Percolation/7.4_The_Espresso_Machine/README.md)
+- [7.5 — Parameters influencing percolation](espresso-coffee/chapters/07_Percolation/7.5_Parameters_Influencing_Percolation/README.md)

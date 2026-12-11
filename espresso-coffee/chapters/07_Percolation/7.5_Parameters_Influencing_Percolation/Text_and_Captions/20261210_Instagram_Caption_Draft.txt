@@ -1,0 +1,27 @@
+**COFFEE SCIENCE | 7.5 — The Hidden Architecture of Espresso**
+
+Why can two espresso shots brewed at the same temperature and pressure taste completely different?
+
+The answer lies partly in the microscopic architecture of the coffee puck.
+
+In today's exploration, we look at four fundamental variables influencing espresso percolation:
+
+• Coffee dose — the relationship between quantity, resistance and extraction.
+• Particle size distribution — why perfectly uniform particles are not necessarily desirable.
+• Puck porosity — how the spaces between particles regulate water flow.
+• Puck geometry — how thickness, diameter, swelling and headspace influence extraction.
+
+An espresso puck is essentially a porous chemical reactor. Larger particles provide a structural framework, while finer particles increase the surface area available for extraction and influence hydraulic resistance.
+
+The challenge is to balance extraction efficiency with water permeability.
+
+There is no single mathematical point that defines the perfect espresso. Instead, there is a space of interacting variables within which excellent espresso can exist.
+
+Making espresso is an art grounded in physics, chemistry and engineering.
+
+Which variable do you find most difficult to control when dialing in espresso?
+
+📚 Reference:
+Illy, A. & Viani, R. (eds.). (2005). *Espresso Coffee: The Science of Quality*, 2nd ed. Chapter 7, Sections 7.5–7.5.4, pp. 274–279.
+
+#CoffeeScience #EspressoScience #CoffeeExtraction #SpecialtyCoffee #Enwaken

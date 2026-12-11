@@ -1136,5 +1136,95 @@
     "note": "Eight local draft PNGs, 01/08–08/08. Slides 4 and 5 need graph corrections. No panels are archived publicly.",
     "files": [],
     "draft_artwork_count": 8
+  },
+  {
+    "section": "7.4",
+    "version": "20261209",
+    "file_count": 8,
+    "printed_total": 8,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_NUMBERED",
+    "note": "Eight unique original PNGs match printed 01/08–08/08. The separate preview is a contact sheet.",
+    "files": [
+      "07_Percolation/7.4_The_Espresso_Machine/Images/20261209/01_overview.png",
+      "07_Percolation/7.4_The_Espresso_Machine/Images/20261209/02_history.png",
+      "07_Percolation/7.4_The_Espresso_Machine/Images/20261209/03_pump.png",
+      "07_Percolation/7.4_The_Espresso_Machine/Images/20261209/04_heat_exchanger.png",
+      "07_Percolation/7.4_The_Espresso_Machine/Images/20261209/05_extraction_chamber.png",
+      "07_Percolation/7.4_The_Espresso_Machine/Images/20261209/06_water_treatment.png",
+      "07_Percolation/7.4_The_Espresso_Machine/Images/20261209/07_modern_engineering.png",
+      "07_Percolation/7.4_The_Espresso_Machine/Images/20261209/08_takeaways_references.png"
+    ]
+  },
+  {
+    "section": "7.5–7.5.4",
+    "version": "20261210",
+    "file_count": 8,
+    "printed_total": 8,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_NUMBERED",
+    "note": "Eight unique original PNGs match printed 01/08–08/08.",
+    "files": [
+      "07_Percolation/7.5_Parameters_Influencing_Percolation/Images/20261210/parameters_influencing_espresso_percolation.png",
+      "07_Percolation/7.5_Parameters_Influencing_Percolation/Images/20261210/the_10_variables_of_espresso.png",
+      "07_Percolation/7.5_Parameters_Influencing_Percolation/Images/20261210/espresso_portion_coffee_science_infographic.png",
+      "07_Percolation/7.5_Parameters_Influencing_Percolation/Images/20261210/portion_in_practice_coffee_dosing.png",
+      "07_Percolation/7.5_Parameters_Influencing_Percolation/Images/20261210/particle_size_distribution_in_espresso.png",
+      "07_Percolation/7.5_Parameters_Influencing_Percolation/Images/20261210/espresso_s_mixed_grind_science.png",
+      "07_Percolation/7.5_Parameters_Influencing_Percolation/Images/20261210/coffee_science_cake_porosity.png",
+      "07_Percolation/7.5_Parameters_Influencing_Percolation/Images/20261210/cake_shape_geometry_and_headspace.png"
+    ]
+  },
+  {
+    "section": "7.5.5–7.5.10",
+    "version": "20261211",
+    "file_count": 8,
+    "printed_total": 8,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_NUMBERED",
+    "note": "Eight unique original PNGs match printed 01/08–08/08.",
+    "files": [
+      "07_Percolation/7.5_Parameters_Influencing_Percolation/Images/20261211/enwaken_7_5_01_water_quality.png",
+      "07_Percolation/7.5_Parameters_Influencing_Percolation/Images/20261211/enwaken_7_5_02_water_treatment.png",
+      "07_Percolation/7.5_Parameters_Influencing_Percolation/Images/20261211/enwaken_7_5_03_hardness_ph_flow.png",
+      "07_Percolation/7.5_Parameters_Influencing_Percolation/Images/20261211/enwaken_7_5_04_temperature.png",
+      "07_Percolation/7.5_Parameters_Influencing_Percolation/Images/20261211/enwaken_7_5_05_pressure.png",
+      "07_Percolation/7.5_Parameters_Influencing_Percolation/Images/20261211/enwaken_7_5_06_percolation_time.png",
+      "07_Percolation/7.5_Parameters_Influencing_Percolation/Images/20261211/enwaken_7_5_07_preinfusion.png",
+      "07_Percolation/7.5_Parameters_Influencing_Percolation/Images/20261211/enwaken_7_5_08_machine_cleanliness.png"
+    ]
   }
 ]

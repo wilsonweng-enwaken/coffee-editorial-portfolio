@@ -1,0 +1,31 @@
+**COFFEE SCIENCE | 7.4 — The Engineering Behind Espresso ☕**
+
+What actually happens inside an espresso machine when you press the brewing button?
+
+Behind every small cup of espresso is a sophisticated engineering system that brings together thermodynamics, fluid mechanics, materials science, water chemistry and automatic control.
+
+In this chapter, we explore:
+
+• **The evolution of espresso machines:** from early steam-powered designs to spring-lever machines and electrically driven pumps.
+
+• **The pump:** how rotary and vibration pumps generate the pressure needed to overcome the hydraulic resistance of the coffee puck.
+
+• **The heat exchanger:** how heat is transferred to brewing water without necessarily mixing it with the water inside the steam boiler.
+
+• **The extraction chamber:** how temperature stability, water distribution and pressure release influence extraction and consistency.
+
+• **Water chemistry:** why calcium, magnesium, alkalinity and mineral deposits matter to both coffee flavour and equipment longevity.
+
+• **Modern engineering:** independent boilers, saturated group heads, PID temperature control, pressure profiling and intelligent pre-infusion.
+
+One of the most important breakthroughs in espresso machine history was the separation of pressure generation from temperature generation, allowing engineers to control these two fundamental variables more independently.
+
+An espresso machine is more than a kitchen appliance. It is a miniature chemical engineering system designed to transform water and ground coffee into a remarkably complex beverage.
+
+The more we understand the machine, the more intentionally we can brew.
+
+📖 Reference: M. Petracco (2005). *Espresso Coffee: The Science of Quality*, 2nd Edition, Chapter 7, Section 7.4, pp. 270–274.
+
+Which matters most to you in an espresso machine: temperature stability, pressure control or flow control?
+
+#CoffeeScience #EspressoMachine #CoffeeEngineering #SpecialtyCoffee #Enwaken
