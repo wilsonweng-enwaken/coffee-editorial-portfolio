@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "title": "Coffee by the jeepful",
+  "release_date": "2026-12-11",
+  "edition": "First Yipao photographic edition",
+  "frame_count": 6,
+  "dimensions": [
+    1080,
+    1350
+  ],
+  "printed_indices_verified": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "printed_total_verified": null,
+  "image_rights": "Each photo adaptation retains the individual license in rights-and-credits.md.",
+  "files": [
+    {
+      "path": "panels/01_Coffee_by_the_jeepful.png",
+      "bytes": 1269313,
+      "sha256": "8514493de8bda0769a5f907515a372c99a1c15bfa97813040a48a77ed8927f66"
+    },
+    {
+      "path": "panels/02_From_the_plaza.png",
+      "bytes": 1548490,
+      "sha256": "1a416f6a298a19f174c48c103bbd270ab31d037a719d797c8885ace58f4980a4"
+    },
+    {
+      "path": "panels/03_A_jeep_load.png",
+      "bytes": 1044419,
+      "sha256": "fca9fcd834aa447db81d9a07bb3dce188a240d4d0d5f63ba10aa2e2f6a986f25"
+    },
+    {
+      "path": "panels/04_When_work_becomes_a_parade.png",
+      "bytes": 1395758,
+      "sha256": "6086c1a96cab53f80d4759fa029173106dd6bda3edf3cf3cbdeb10f8155f680f"
+    },
+    {
+      "path": "panels/05_A_harvest_on_wheels.png",
+      "bytes": 1589185,
+      "sha256": "88c3d447c035752ca31f3f8645243a0bca056831cf9906610c7e004f7ece9006"
+    },
+    {
+      "path": "panels/06_A_house_on_the_move.png",
+      "bytes": 890203,
+      "sha256": "4ab5f1b0183a6bd12a7130a3a1d9c501d49bd2ad792904958b5f25d9d98c0d41"
+    },
+    {
+      "path": "motion.mp4",
+      "bytes": 2352751,
+      "sha256": "b71abd8f87431410bf6bd552829b2e2a840ab771d0ebc60794274096212c73eb"
+    },
+    {
+      "path": "caption.txt",
+      "bytes": 1984,
+      "sha256": "b7bfcb9c0b632b4f254e954654ebb5549da320a25278abba978b86e5d2e0eb33"
+    },
+    {
+      "path": "reel-caption.txt",
+      "bytes": 1820,
+      "sha256": "5d6ea5ce266a59569d2952ad245582b8057f68446e635c68fe7c89b2b6f3cf1b"
+    },
+    {
+      "path": "alt-text.txt",
+      "bytes": 1389,
+      "sha256": "66bdb9426b2a84bb5bae578ab3d1fa9c5b08bca542ee5481a3e9413af43c99a5"
+    },
+    {
+      "path": "photo-credits.json",
+      "bytes": 11806,
+      "sha256": "8374df6b5a00b342d3d83606cb5d01a347e317715c990a3bc6792ed6f7644d50"
+    },
+    {
+      "path": "rights-and-credits.md",
+      "bytes": 8434,
+      "sha256": "7431e7b55e340385e4eb3f3888e55490c56cd9c25e91dcca923504e6d2e5c7fd"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 8497,
+      "sha256": "bb892d3e0610b7650abc56e76d4700b59f37a53eb148230f05008843cfde5234"
+    },
+    {
+      "path": "design-sources.json",
+      "bytes": 2039,
+      "sha256": "c9ee1b48cc1a68e28247f5ee93f2ab72f33686fe697f114c0354eb27041670d4"
+    },
+    {
+      "path": "storyboard.json",
+      "bytes": 3581,
+      "sha256": "909cc2cb887047f310b8f62534b71695afedfc7366d44ca5f6d861dc4181a495"
+    },
+    {
+      "path": "motion-storyboard.json",
+      "bytes": 1088,
+      "sha256": "347bec7993d3a4580c3bc689d6472223150f999daf485802a55e4c157143e262"
+    }
+  ]
+}

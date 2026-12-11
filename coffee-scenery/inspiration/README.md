@@ -6,7 +6,7 @@ A traceable record of how cultural stories become visual stories: **award preced
 
 ## Every published episode
 
-The table includes all 16 episodes currently archived. Follow a case study for source examples, visual summaries, exact panel decisions and finished images. Early attribution gaps remain explicit. Publication here means archived on GitHub; it does not assert that an Instagram post is live.
+The table includes all 17 episodes currently archived. Follow a case study for source examples, visual summaries, exact panel decisions and finished images. Early attribution gaps remain explicit. Publication here means archived on GitHub; it does not assert that an Instagram post is live.
 
 | Episode / case study | 1 · Award winner | 2 · Daily reference | 3 · Application |
 |---|---|---|---|
@@ -26,6 +26,7 @@ The table includes all 16 episodes currently archived. Follow a case study for s
 | [Sarajevo · Why is the cup empty?](posts/sarajevo.md) | [Matt Dent · 2009](awards/D2009.md) | [@dkurien’s graphic styles reel](daily/dkurien-design-styles.md) | Introduce the pot, cup and sugar on their own, then bring them together in one tray. Use a consistent reading order and italic emphasis. |
 | [Santos · 52 brokers. 46 chairs.](posts/santos.md) | [4Creative and Brett Foraker · 2005](awards/D2005.md) | [Phil Franco’s city letters](daily/phil-franco-city-letters.md) | Use a city letter to gather three scenes. Repeat the cover’s accent in the six outlined marks that make the seat shortage visible. |
 | [Kona · Kona snow](posts/kona.md) | [Sverre Fehn · 1997](awards/P1997.md) | [@346eur’s Shizen and Yūgen slides](daily/346eur-shizen.md) | Let the ruled field stop around a real blossom, then carry the reader from the branch to a family’s harvest. |
+| [Colombia · Coffee by the jeepful](posts/colombia-yipao.md) | [Zaha Hadid · 2004](awards/P2004.md) | [Creative Concept Institute · Leading Lines](daily/creative-concept-leading-lines.md) | Follow the curve of a mountain road to a jeep, then use existing edges to make its loads visible. |
 
 ## Three paths into the archive
 
@@ -48,4 +49,4 @@ The table includes all 16 episodes currently archived. Follow a case study for s
 - Some Instagram references have only original frame links and our clearly labelled analytical diagrams. A cleared permanent preview remains pending; the archive does not present those diagrams as original source artwork.
 - Editable masters, original ZIPs and private source-review caches are retained separately. Generated duplicate exports may be removed locally only after a pinned remote copy passes byte/hash verification.
 
-Last reconciled: December 10, 2026. This is a retrieval and learning archive, not model-weight training or a guarantee of identical output between agents.
+Last reconciled: December 11, 2026. This is a retrieval and learning archive, not model-weight training or a guarantee of identical output between agents.

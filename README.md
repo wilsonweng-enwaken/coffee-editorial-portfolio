@@ -28,6 +28,7 @@ Visual stories about the rituals, places, and people around a cup of coffee. Eac
 | Sarajevo, Bosnia and Herzegovina | [Why is the cup empty?](coffee-scenery/sarajevo/README.md) |
 | Santos, Brazil | [52 brokers. 46 chairs.](coffee-scenery/santos/README.md) |
 | Kona, Hawaiʻi Island | [Kona snow](coffee-scenery/kona/README.md) |
+| Eje Cafetero, Colombia | [Coffee by the jeepful](coffee-scenery/colombia-yipao/README.md) |
 
 ## Espresso Coffee
 

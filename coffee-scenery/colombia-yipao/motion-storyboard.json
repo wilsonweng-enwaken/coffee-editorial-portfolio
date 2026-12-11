@@ -1,0 +1,45 @@
+{
+  "location": "Eje Cafetero, Colombia",
+  "format": "Silent photo essay",
+  "width": 1080,
+  "height": 1350,
+  "frame_rate": 24,
+  "cards": [
+    {
+      "position": 1,
+      "headline": "Coffee by the jeepful",
+      "source_png": "instagram/01_Coffee_by_the_jeepful.png",
+      "hold": 6.25
+    },
+    {
+      "position": 2,
+      "headline": "From the plaza to the finca",
+      "source_png": "instagram/02_From_the_plaza.png",
+      "hold": 7.5
+    },
+    {
+      "position": 3,
+      "headline": "A jeep-load is a measure",
+      "source_png": "instagram/03_A_jeep_load.png",
+      "hold": 8.25
+    },
+    {
+      "position": 4,
+      "headline": "When work becomes a parade",
+      "source_png": "instagram/04_When_work_becomes_a_parade.png",
+      "hold": 7.0
+    },
+    {
+      "position": 5,
+      "headline": "A harvest on wheels",
+      "source_png": "instagram/05_A_harvest_on_wheels.png",
+      "hold": 6.75
+    },
+    {
+      "position": 6,
+      "headline": "A house on the move",
+      "source_png": "instagram/06_A_house_on_the_move.png",
+      "hold": 7.5
+    }
+  ]
+}

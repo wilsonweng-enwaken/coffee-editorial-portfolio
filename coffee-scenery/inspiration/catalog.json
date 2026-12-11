@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "repository": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio",
   "records": [
     {
@@ -1076,6 +1076,86 @@
         "coffee-scenery/kona/panels/06_At_about_six.png"
       ],
       "case_study": "coffee-scenery/inspiration/posts/kona.md"
+    },
+    {
+      "id": "colombia-yipao",
+      "repo": "colombia-yipao",
+      "title": "Coffee by the jeepful",
+      "place": "Eje Cafetero, Colombia",
+      "date": "2026-12-11",
+      "awards": [
+        "P2004"
+      ],
+      "refs": [
+        "P2004-01"
+      ],
+      "daily": [
+        "creative-concept-leading-lines"
+      ],
+      "summary": "A mountain road leads to a Willys jeep and the expression un yipao de café. The series follows loads of coffee, plantains and household belongings through Colombia’s coffee region.",
+      "provenance": "First photographic edition. Creative Concept Institute and Vitra Fire Station informed how readers follow the images. Separate local sources ground the story.",
+      "applications": [
+        [
+          "1",
+          "Follow the existing road",
+          "Trace the road bend with one gold guide toward the Willys.",
+          "The reader finds the vehicle before reading the phrase for a jeep-load.",
+          "The Calarcá road photograph leaves the cargo unidentified."
+        ],
+        [
+          "2",
+          "Find a line in repetition",
+          "Use the parked jeeps to lead into a simple plaza-to-farm diagram.",
+          "Readers can connect the lineup to the transport service described by El Ocaso.",
+          "The diagram shows the endpoints. The parked jeeps were photographed in 2010."
+        ],
+        [
+          "3",
+          "Show what the phrase measures",
+          "Place an original side view of a loaded jeep below the Quimbaya hills.",
+          "A jeep-load becomes a visible unit tied to the land where coffee grows.",
+          "The drawing illustrates one possible load. The hills have their own photographic date."
+        ],
+        [
+          "4",
+          "Use spectators to locate the action",
+          "Let the line of onlookers frame the raised front wheels.",
+          "The photograph makes a pique legible as a festival performance.",
+          "The sacks in the 2024 Calarcá image have unspecified contents."
+        ],
+        [
+          "5",
+          "Let the cargo set the scale",
+          "Frame the jeep broadside so the hanging plantains remain visible above it.",
+          "The height and silhouette show how much the vehicle can hold.",
+          "The photograph documents Pereira’s 2006 Harvest Festival."
+        ],
+        [
+          "6",
+          "Lead inward to one household object",
+          "Use short labels to point out the cupboard and framed picture.",
+          "One domestic detail explains what a trasteo represents.",
+          "The photograph records a festival display of a household move."
+        ]
+      ],
+      "examples": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "frame_count": 6,
+      "provenance_status": "documented",
+      "media": "Each photo adaptation retains the individual license in rights-and-credits.md. The explanatory illustrations are original.",
+      "panels": [
+        "coffee-scenery/colombia-yipao/panels/01_Coffee_by_the_jeepful.png",
+        "coffee-scenery/colombia-yipao/panels/02_From_the_plaza.png",
+        "coffee-scenery/colombia-yipao/panels/03_A_jeep_load.png",
+        "coffee-scenery/colombia-yipao/panels/04_When_work_becomes_a_parade.png",
+        "coffee-scenery/colombia-yipao/panels/05_A_harvest_on_wheels.png",
+        "coffee-scenery/colombia-yipao/panels/06_A_house_on_the_move.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/colombia-yipao.md"
     }
   ],
   "daily_references": [
@@ -1537,6 +1617,30 @@
         "Look at the flower",
         "Read the local term",
         "Follow the bloom into the harvest"
+      ]
+    },
+    {
+      "id": "creative-concept-leading-lines",
+      "title": "A line needs a destination",
+      "reviewed": "2026-12-11",
+      "creator": "Creative Concept Institute (@creativeconcept.co)",
+      "url": "https://www.instagram.com/p/DgSd1FDlzrH/?img_index=3",
+      "observed": [
+        "The tunnel’s walls and paving converge toward a small figure.",
+        "Two thin red guides and a circle show the destination."
+      ],
+      "lesson": "Choose one edge already present in a photograph and trace only enough of it to reveal a meaningful detail.",
+      "limit": "The stadium composition informed the reading path. The coffee practices are sourced separately.",
+      "examples": [
+        {
+          "label": "Composition Rules · Leading Lines, slide 3",
+          "url": "https://www.instagram.com/p/DgSd1FDlzrH/?img_index=3"
+        }
+      ],
+      "diagram": [
+        "Find an edge",
+        "Locate the thing it leads to",
+        "Add a guide only where the reader needs it"
       ]
     }
   ],

@@ -1,0 +1,9 @@
+# A line needs a destination
+
+Creative Concept Institute’s third frame is titled *Leading Lines*. The camera looks from a stadium tunnel towards one person on the ground ahead. Before you see the fine red overlay, the angle of the walls, railings and paving already carries your eye towards the figure. The small circle verifies the destination. The large heading and short sentence sit on plain paper above the photograph, leaving the view intact. The post was inspected in Safari on 11 December 2026. [Creative Concept Institute, 28 November 2026](https://www.instagram.com/p/DgSd1FDlzrH/?img_index=3)
+
+The repeatable exercise is to look for two things in the photograph. Which edge will the eye follow? What will it discover at the other end? In a busy picture, trace only enough of that edge to bring the reader to one meaningful detail. When several angles point in different directions, crop to keep the one that serves the story.
+
+Zaha Hadid’s Vitra Fire Station in Weil am Rhein provides an architectural comparison. The 2004 Pritzker essay describes the nearby roads and hills that gave direction to the plan. In the studio’s aerial site painting the building belongs to a larger field. In the prize archive photograph the sharp edge of the roof makes the approach visible at walking scale. The photograph is item P2004-01 in the November 2026 study. The Foundation’s drawing is a supplementary reference verified on 11 December. [Pritzker photograph and award](https://www.pritzkerprize.com/laureates/2004) · [Prize essay, p. 3](https://www.pritzkerprize.com/sites/default/files/file_fields/field_files_inline/2004_essay_1.pdf#page=3) · [Zaha Hadid Foundation collection](https://zhfoundation.com/collections/vitra-fire-station/)
+
+[Episode](../../colombia-yipao/README.md) · [Case study](../posts/colombia-yipao.md)

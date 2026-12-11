@@ -2,100 +2,171 @@
   {
     "id": "united-arab-emirates",
     "place": "United Arab Emirates",
-    "coordinates": [54.4, 24.0],
+    "coordinates": [
+      54.4,
+      24.0
+    ],
     "scope": "Gahwa and hospitality across the UAE. Approximate country marker.",
-    "stories": ["uae-gahwa", "uae-story"]
+    "stories": [
+      "uae-gahwa",
+      "uae-story"
+    ]
   },
   {
     "id": "south-india",
     "place": "South India",
-    "coordinates": [77.1, 12.2],
+    "coordinates": [
+      77.1,
+      12.2
+    ],
     "scope": "South Indian filter coffee. Approximate regional marker.",
-    "stories": ["india"]
+    "stories": [
+      "india"
+    ]
   },
   {
     "id": "aichi",
     "place": "Aichi, Japan",
-    "coordinates": [136.84, 35.25],
+    "coordinates": [
+      136.84,
+      35.25
+    ],
     "scope": "Café morning service around Nagoya and Ichinomiya.",
-    "stories": ["japan"]
+    "stories": [
+      "japan"
+    ]
   },
   {
     "id": "vietnam",
     "place": "Vietnam",
-    "coordinates": [107.7, 15.9],
+    "coordinates": [
+      107.7,
+      15.9
+    ],
     "scope": "Vietnamese iced milk coffee. Approximate country marker.",
-    "stories": ["vietnam"]
+    "stories": [
+      "vietnam"
+    ]
   },
   {
     "id": "naples",
     "place": "Naples, Italy",
-    "coordinates": [14.25, 40.85],
+    "coordinates": [
+      14.25,
+      40.85
+    ],
     "scope": "The Neapolitan caffè sospeso tradition.",
-    "stories": ["italy-naples"]
+    "stories": [
+      "italy-naples"
+    ]
   },
   {
     "id": "ethiopia",
     "place": "Ethiopia",
-    "coordinates": [39.5, 9.1],
+    "coordinates": [
+      39.5,
+      9.1
+    ],
     "scope": "Ethiopian coffee ceremony. Approximate country marker.",
-    "stories": ["ethiopia"]
+    "stories": [
+      "ethiopia"
+    ]
   },
   {
     "id": "richmond-virginia",
     "place": "Richmond, Virginia",
-    "coordinates": [-77.46, 37.54],
+    "coordinates": [
+      -77.46,
+      37.54
+    ],
     "scope": "The Ethiopian coffee ceremony as documented in Richmond by the Virginia Folklife Program.",
-    "stories": ["ethiopia"]
+    "stories": [
+      "ethiopia"
+    ]
   },
   {
     "id": "turkiye",
     "place": "Türkiye",
-    "coordinates": [35.1, 39.0],
+    "coordinates": [
+      35.1,
+      39.0
+    ],
     "scope": "Reading coffee grounds after the last sip. Approximate country marker.",
-    "stories": ["turkiye"]
+    "stories": [
+      "turkiye"
+    ]
   },
   {
     "id": "costa-rica",
     "place": "Costa Rica",
-    "coordinates": [-84.1, 9.9],
+    "coordinates": [
+      -84.1,
+      9.9
+    ],
     "scope": "Coffee brewed through a chorreador. Approximate country marker.",
-    "stories": ["costa-rica"]
+    "stories": [
+      "costa-rica"
+    ]
   },
   {
     "id": "singapore",
     "place": "Singapore",
-    "coordinates": [103.85, 1.30],
+    "coordinates": [
+      103.85,
+      1.3
+    ],
     "scope": "The language of ordering kopi at a kopitiam.",
-    "stories": ["singapore"]
+    "stories": [
+      "singapore"
+    ]
   },
   {
     "id": "little-havana",
     "place": "Little Havana, Miami",
-    "coordinates": [-80.22, 25.77],
+    "coordinates": [
+      -80.22,
+      25.77
+    ],
     "scope": "The Calle Ocho counter at Los Pinareños Fruteria.",
-    "stories": ["miami-little-havana"]
+    "stories": [
+      "miami-little-havana"
+    ]
   },
   {
     "id": "hong-kong",
     "place": "Hong Kong",
-    "coordinates": [114.17, 22.31],
+    "coordinates": [
+      114.17,
+      22.31
+    ],
     "scope": "Yuenyeung at Hong Kong cha chaan teng diners.",
-    "stories": ["hong-kong"]
+    "stories": [
+      "hong-kong"
+    ]
   },
   {
     "id": "vienna",
     "place": "Vienna, Austria",
-    "coordinates": [16.36865, 48.20720],
+    "coordinates": [
+      16.36865,
+      48.2072
+    ],
     "scope": "Café Bräunerhof, the documented location of the 2004 and 2025 coffeehouse photographs.",
-    "stories": ["vienna"]
+    "stories": [
+      "vienna"
+    ]
   },
   {
     "id": "sarajevo",
     "place": "Sarajevo",
-    "coordinates": [18.43111, 43.85951],
+    "coordinates": [
+      18.43111,
+      43.85951
+    ],
     "scope": "Representative marker at Baščaršija, Sarajevo’s historic bazaar and the site of the copperworker and market photographs.",
-    "stories": ["sarajevo"]
+    "stories": [
+      "sarajevo"
+    ]
   },
   {
     "id": "santos",
@@ -119,6 +190,18 @@
     "scope": "Representative Kona marker at Kona Coffee Living History Farm in Captain Cook. The story also covers Greenwell Coffee Farm and Lily Kong’s recollections from Keauhou.",
     "stories": [
       "kona"
+    ]
+  },
+  {
+    "id": "calarca",
+    "place": "Calarcá, Quindío, Colombia",
+    "coordinates": [
+      -75.64054,
+      4.53057
+    ],
+    "scope": "Representative marker at Plaza de Bolívar in Calarcá, one of the towns shown. Other photographs come from Salento, Quimbaya and Pereira.",
+    "stories": [
+      "colombia-yipao"
     ]
   }
 ]

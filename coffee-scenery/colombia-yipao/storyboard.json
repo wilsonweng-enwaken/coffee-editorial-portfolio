@@ -1,0 +1,86 @@
+{
+  "title": "Coffee by the jeepful",
+  "series": "Coffee Scenery",
+  "region": "Eje Cafetero, Colombia",
+  "date": "2026-12-11",
+  "panels": [
+    {
+      "slug": "01_Coffee_by_the_jeepful",
+      "headline": "Coffee by the jeepful",
+      "body": "In Colombia’s coffee region, a jeep became a way to measure a harvest. Un yipao de café means a jeep-load of coffee.",
+      "photos": [
+        "P1"
+      ],
+      "sources": [
+        "C1",
+        "C2"
+      ],
+      "alt": "A small loaded vehicle follows a bend in a palm-lined road in Calarcá. A gold line picks up the curve of the road beside it. The headline introduces a Colombian expression for a jeep-load of coffee. The cargo in this photograph is unidentified."
+    },
+    {
+      "slug": "02_From_the_plaza",
+      "headline": "From the plaza to the finca",
+      "body": "In Salento, you can catch a Willys from the main square to Finca El Ocaso, a coffee farm in the rural district of Palestina.",
+      "photos": [
+        "P2"
+      ],
+      "sources": [
+        "C3"
+      ],
+      "alt": "A diagonal row of Willys jeeps sits under palms in Salento. The nearest blue grille gives way to a row of red ones. Below, a simple diagram connects the main square and the coffee farm El Ocaso in Palestina."
+    },
+    {
+      "slug": "03_A_jeep_load",
+      "headline": "A jeep-load is a measure",
+      "body": "Farmers used the Willys to carry coffee down mountain roads. In local speech the vehicle became a measure: un yipao de café, as much coffee as a jeep carries.",
+      "photos": [
+        "P3"
+      ],
+      "sources": [
+        "C2",
+        "C5"
+      ],
+      "alt": "A photograph of coffee growing on hills in Quimbaya sits above an original side-view drawing of a Willys stacked with coffee sacks. The drawing explains the phrase “un yipao de café,” a jeep-load of coffee."
+    },
+    {
+      "slug": "04_When_work_becomes_a_parade",
+      "headline": "When work becomes a parade",
+      "body": "At the National Coffee Festival in Calarcá, crowds watch a pique. The driver tips the jeep back and lifts its front wheels off the street.",
+      "photos": [
+        "P4"
+      ],
+      "sources": [
+        "C4",
+        "C5"
+      ],
+      "alt": "Spectators line a street in Calarcá at the 2024 National Coffee Festival. A dark jeep tips back with sacks tied behind it. The photograph shows a parade manoeuvre called a pique."
+    },
+    {
+      "slug": "05_A_harvest_on_wheels",
+      "headline": "A harvest on wheels",
+      "body": "At Pereira’s 2006 harvest festival, bunches of green plantains filled the back of a Willys. Its load showed the crowd another crop grown in coffee country.",
+      "photos": [
+        "P5"
+      ],
+      "sources": [
+        "C1",
+        "C2",
+        "C5"
+      ],
+      "alt": "At the harvest festival in Pereira, bunches of green plantains rise above the roof and spill over the back of a blue jeep. The driver can be seen through the open side."
+    },
+    {
+      "slug": "06_A_house_on_the_move",
+      "headline": "A house on the move",
+      "body": "At the same festival, a different jeep carried a wooden cupboard with a framed picture still on the front. A trasteo recreates moving day for a rural household.",
+      "photos": [
+        "P6"
+      ],
+      "sources": [
+        "C1",
+        "C4"
+      ],
+      "alt": "A small 2006 photograph shows a red jeep at the Pereira harvest festival carrying tall wooden furniture and a framed picture. Two labels point to the objects. This trasteo display represents a household move."
+    }
+  ]
+}

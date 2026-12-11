@@ -272,6 +272,23 @@
           19.49
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "calarca",
+      "properties": {
+        "title": "Calarcá, Quindío, Colombia",
+        "description": "Representative marker at Plaza de Bolívar in Calarcá, one of the towns shown. Other photographs come from Salento, Quimbaya and Pereira.<br><br><a href=\"https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/colombia-yipao/README.md\" target=\"_blank\" rel=\"noopener\">Coffee by the jeepful</a>",
+        "marker-color": "#9e472d",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.64054,
+          4.53057
+        ]
+      }
     }
   ]
 }
