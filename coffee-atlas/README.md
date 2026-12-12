@@ -1,0 +1,39 @@
+# Coffee Atlas
+
+Coffee stories about the places, rituals and rooms people share.
+
+[![World map of Coffee Scenery and Room for Coffee. Select to open the interactive map.](story-map.svg)](https://cdn.jsdelivr.net/gh/wilsonweng-enwaken/coffee-editorial-portfolio@main/coffee-atlas/story-map.svg)
+
+[Open the interactive map](https://cdn.jsdelivr.net/gh/wilsonweng-enwaken/coffee-editorial-portfolio@main/coffee-atlas/story-map.svg) and select a pin or label to read its story. Use **Both**, **Coffee Scenery**, or **Room for Coffee** to filter the map. Green circles mark Coffee Scenery and terracotta squares mark Room for Coffee. Broad locations use representative positions.
+
+## Coffee Scenery
+
+[Series archive](../coffee-scenery/README.md)
+
+- **United Arab Emirates** · [The language of hospitality](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/uae/the-language-of-hospitality/README.md)
+- **United Arab Emirates** · [A small cup. A large welcome.](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/uae/a-small-cup-a-large-welcome/README.md)
+- **South India** · [First, wait. Then, pour.](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/india/README.md)
+- **Aichi, Japan** · [A regional breakfast custom](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/japan/README.md)
+- **Vietnam** · [Inside Vietnamese iced milk coffee](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/vietnam/README.md)
+- **Naples, Italy** · [An espresso for someone you’ll never meet](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/italy-naples/README.md)
+- **Ethiopia and a documented diaspora event** · [Coffee makes time to talk](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/ethiopia/README.md)
+- **Türkiye** · [After the last sip](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/turkiye/README.md)
+- **Costa Rica** · [Through the cloth](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/costa-rica/README.md)
+- **Singapore** · [Say it at the counter.](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/singapore/README.md)
+- **Little Havana, Miami** · [Six seconds on Calle Ocho](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/miami-little-havana/README.md)
+- **Hong Kong** · [Tea or coffee?](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/hong-kong/README.md)
+- **Vienna, Austria** · [A handle on the news](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/vienna/README.md)
+- **Sarajevo, Bosnia and Herzegovina** · [Why is the cup empty?](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/sarajevo/README.md)
+- **Santos, Brazil** · [52 brokers. 46 chairs.](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/santos/README.md)
+- **Kona, Hawaiʻi Island** · [Kona snow](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/kona/README.md)
+- **Eje Cafetero, Colombia** · [Coffee by the jeepful](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/colombia-yipao/README.md)
+- **Greece** · [Coffee, water, air.](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/greece-frappe/README.md)
+
+## Room for Coffee
+
+[Series archive](https://github.com/wilsonweng-enwaken/room-for-coffee)
+
+- **Café Aalto, Helsinki, Finland** · [001 · A table above the books](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/cafe-aalto/README.md)
+- **Paley Park, Midtown Manhattan, New York City** · [002 · A waterfall on 53rd Street](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/paley-park/README.md)
+- **Indian Coffee House, Thampanoor, Thiruvananthapuram, Kerala, India** · [003 · The next table is uphill](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/indian-coffee-house/README.md)
+- **A Brasileira do Chiado, Lisbon, Portugal** · [004 · A poet saves you a seat](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/a-brasileira/README.md)

@@ -1,6 +1,8 @@
 # Coffee Editorial Portfolio
 
-Two series by Wilson Weng on how coffee is made, experienced, and understood. The work combines research, editorial writing, and visual storytelling.
+Three series by Wilson Weng on how coffee is made, experienced, and understood. The work combines research, editorial writing, and visual storytelling.
+
+[Explore Coffee Atlas](coffee-atlas/README.md) to find Coffee Scenery and Room for Coffee stories on one map.
 
 ## Coffee Scenery
 
@@ -30,6 +32,12 @@ Visual stories about the rituals, places, and people around a cup of coffee. Eac
 | Kona, Hawaiʻi Island | [Kona snow](coffee-scenery/kona/README.md) |
 | Eje Cafetero, Colombia | [Coffee by the jeepful](coffee-scenery/colombia-yipao/README.md) |
 | Greece | [Coffee, water, air.](coffee-scenery/greece-frappe/README.md) |
+
+## Room for Coffee
+
+Architecture from a seat at the table. See how a café gallery, a park, a spiral aisle or an empty chair shapes a coffee break.
+
+[Explore Room for Coffee and its map](https://github.com/wilsonweng-enwaken/room-for-coffee) · [Architectural design library](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/design-library/README.md)
 
 ## Espresso Coffee
 
