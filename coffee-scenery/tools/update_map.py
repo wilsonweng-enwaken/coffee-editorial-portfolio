@@ -29,6 +29,7 @@ LABEL_OFFSETS = {
     "vietnam": (12, 19),
     "naples": (-12, -9),
     "sarajevo": (-12, 30),
+    "thessaloniki": (12, 46),
     "ethiopia": (-12, 6),
     "costa-rica": (-12, 16),
     "singapore": (12, 19),

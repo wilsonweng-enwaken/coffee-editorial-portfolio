@@ -1,0 +1,45 @@
+{
+  "location": "Greece",
+  "format": "Silent photo essay",
+  "width": 1080,
+  "height": 1350,
+  "frame_rate": 24,
+  "cards": [
+    {
+      "position": 1,
+      "headline": "Coffee, water, air.",
+      "source_png": "instagram/01_Coffee_water_air.png",
+      "hold": 6
+    },
+    {
+      "position": 2,
+      "headline": "Watch the foam rise",
+      "source_png": "instagram/02_Watch_the_foam_rise.png",
+      "hold": 8.25
+    },
+    {
+      "position": 3,
+      "headline": "The summer of 1957",
+      "source_png": "instagram/03_The_summer_of_1957.png",
+      "hold": 9.25
+    },
+    {
+      "position": 4,
+      "headline": "How sweet?",
+      "source_png": "instagram/04_How_sweet.png",
+      "hold": 8.75
+    },
+    {
+      "position": 5,
+      "headline": "What stays on the glass",
+      "source_png": "instagram/05_What_stays_on_the_glass.png",
+      "hold": 7.75
+    },
+    {
+      "position": 6,
+      "headline": "Time to talk",
+      "source_png": "instagram/06_Time_to_talk.png",
+      "hold": 7.0
+    }
+  ]
+}

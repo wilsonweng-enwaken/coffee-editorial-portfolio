@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "repository": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio",
   "records": [
     {
@@ -1156,6 +1156,87 @@
         "coffee-scenery/colombia-yipao/panels/06_A_house_on_the_move.png"
       ],
       "case_study": "coffee-scenery/inspiration/posts/colombia-yipao.md"
+    },
+    {
+      "id": "greece-frappe",
+      "repo": "greece-frappe",
+      "title": "Coffee, water, air.",
+      "place": "Greece",
+      "date": "2026-12-12",
+      "awards": [
+        "D2020B"
+      ],
+      "refs": [
+        "D2020B-05",
+        "D2020B-06"
+      ],
+      "daily": [
+        "counterspace-in-type"
+      ],
+      "summary": "A tall Greek frappé raises a question about foam. The story follows the air in the glass, the drink’s early record, and the time it gives people to talk.",
+      "provenance": "First Greek frappé edition. Universal Sans and the daily reel informed matched outlines and supporting copy placement.",
+      "applications": [
+        [
+          "1",
+          "Give the subject its own space",
+          "Hold the headline together at left and give the Corfu glass a clear field.",
+          "The foam boundary and the setting become legible.",
+          "The photograph documents one serving."
+        ],
+        [
+          "2",
+          "Compare two states at one scale",
+          "Repeat the glass outline and change the fill to mark air trapped after shaking.",
+          "Readers can see how trapped air increases the mixture’s volume.",
+          "The levels are schematic. The Mykonos photograph is a separate example."
+        ],
+        [
+          "3",
+          "Make chronology visible",
+          "Place the July advertisement and the later fair account in separate columns.",
+          "Readers can distinguish a dated record from a recollection.",
+          "The exhibition grounds photograph was taken in 2017."
+        ],
+        [
+          "4",
+          "Repeat the reading position",
+          "Keep each Greek word directly above its pronunciation and meaning.",
+          "A reader can scan three sweetness choices.",
+          "The image documents one Chania serving with ice cream."
+        ],
+        [
+          "5",
+          "Use the space inside an outline",
+          "Repeat the glass outline and pick out the residual foam.",
+          "Readers can see the shapes remembered in the interview.",
+          "The original drawing interprets a recollection."
+        ],
+        [
+          "6",
+          "Let the scene carry the ending",
+          "Pair an attributed quotation with a wider documentary view.",
+          "The ending connects sipping slowly to conversation.",
+          "The 2019 Ladadika scene and 2004 interview are independent records."
+        ]
+      ],
+      "examples": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "frame_count": 6,
+      "provenance_status": "documented",
+      "media": "The photo adaptations keep their individual licenses, recorded in rights-and-credits.md. The explanatory illustrations are original.",
+      "panels": [
+        "coffee-scenery/greece-frappe/panels/01_Coffee_water_air.png",
+        "coffee-scenery/greece-frappe/panels/02_Watch_the_foam_rise.png",
+        "coffee-scenery/greece-frappe/panels/03_The_summer_of_1957.png",
+        "coffee-scenery/greece-frappe/panels/04_How_sweet.png",
+        "coffee-scenery/greece-frappe/panels/05_What_stays_on_the_glass.png",
+        "coffee-scenery/greece-frappe/panels/06_Time_to_talk.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/greece-frappe.md"
     }
   ],
   "daily_references": [
@@ -1641,6 +1722,30 @@
         "Find an edge",
         "Locate the thing it leads to",
         "Add a guide only where the reader needs it"
+      ]
+    },
+    {
+      "id": "counterspace-in-type",
+      "title": "Making room inside a letter and across a page",
+      "reviewed": "2026-12-12",
+      "creator": "@a_designer_my, with credit to 無鹽以兌(有課)",
+      "url": "https://www.instagram.com/p/Dgh-8BLTB63/",
+      "observed": [
+        "Two drawings of 妙 show how stroke weight affects their internal spaces.",
+        "The reel groups supporting lines along one edge of a latte photograph."
+      ],
+      "lesson": "Keep the outline fixed when comparing the contents. Group supporting text to leave room for the image.",
+      "limit": "The reel supplies comparative layout and drawing methods. Separate sources document the Greek coffee story.",
+      "examples": [
+        {
+          "label": "Original reel",
+          "url": "https://www.instagram.com/p/Dgh-8BLTB63/"
+        }
+      ],
+      "diagram": [
+        "Keep the outline",
+        "Change one condition",
+        "Describe the visible result"
       ]
     }
   ],

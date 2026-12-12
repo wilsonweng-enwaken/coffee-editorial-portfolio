@@ -29,6 +29,7 @@ Visual stories about the rituals, places, and people around a cup of coffee. Eac
 | Santos, Brazil | [52 brokers. 46 chairs.](coffee-scenery/santos/README.md) |
 | Kona, Hawaiʻi Island | [Kona snow](coffee-scenery/kona/README.md) |
 | Eje Cafetero, Colombia | [Coffee by the jeepful](coffee-scenery/colombia-yipao/README.md) |
+| Greece | [Coffee, water, air.](coffee-scenery/greece-frappe/README.md) |
 
 ## Espresso Coffee
 

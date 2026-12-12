@@ -289,6 +289,23 @@
           4.53057
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "thessaloniki",
+      "properties": {
+        "title": "Thessaloniki, Greece",
+        "description": "Representative marker at the Thessaloniki International Exhibition Centre. The story also documents Corfu, Mykonos and Chania.<br><br><a href=\"https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/greece-frappe/README.md\" target=\"_blank\" rel=\"noopener\">Coffee, water, air.</a>",
+        "marker-color": "#9e472d",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.9554,
+          40.6278
+        ]
+      }
     }
   ]
 }

@@ -1,0 +1,86 @@
+{
+  "review_date": "2026-12-12",
+  "place": "Greece, with the 1957 fair account specific to Thessaloniki",
+  "sources": [
+    {
+      "id": "C1",
+      "title": "When the Greeks toss the demitasse",
+      "publisher": "Daniel Young, Los Angeles Times",
+      "date": "2004-08-18",
+      "url": "https://www.latimes.com/style/la-fo-frappe18aug18-story.html",
+      "locator": "Elena Votsi interview, foam discussion and recipe",
+      "scope": "Young interviewed Greek jewellery designer Elena Votsi about the time the drink allows for conversation. Novelist Amanda Michalopoulou recalled watching foam leave shapes on a glass at an island café. Shaking cold water and instant coffee incorporates air, creating a layer of foam. A straw reaches the coffee underneath.",
+      "qualification": "The designers’ recollections give individual experiences. The article illustrates recipe variation and describes the fair origin story current at the time."
+    },
+    {
+      "id": "C2",
+      "title": "How to make the Best Greek Frappe coffee",
+      "publisher": "Eli K. Giannopoulos, My Greek Dish",
+      "date": "Undated web recipe, checked 2026-12-12",
+      "url": "https://www.mygreekdish.com/recipe/greek-frappe-coffee-recipe-iced-coffee/",
+      "locator": "What is Greek Frappe coffee, Variations and instructions",
+      "scope": "A little cold water and instant coffee are shaken or frothed together, with sugar if desired, then served with ice, more cold water and optionally milk. Three common orders are skétos (unsweetened), métrios (medium sweetness) and glykós (sweet).",
+      "qualification": "Milk is a separate preference. Sugar quantities vary among recipes. The Greek words here are dictionary forms. A customer asking for one would often use the accusative forms skéto, métrio and glykó."
+    },
+    {
+      "id": "C3",
+      "title": "The Lowdown on Athens Coffee Culture",
+      "publisher": "This is Athens, the Official Athens Guide",
+      "date": "Undated, checked 2026-12-12",
+      "url": "https://www.thisisathens.org/cafes-bakeries/athenian-coffee-shop-culture",
+      "locator": "Opening paragraph and Frappé section",
+      "scope": "The city visitor guide observes Athenians lingering over a single coffee and describes frappé as an iced instant-coffee drink with a foamy top.",
+      "qualification": "An observation about café culture rather than a fixed time anyone spends at a table. Other styles of coffee are popular today."
+    },
+    {
+      "id": "C4",
+      "title": "Ιστορίες της ΔΕΘ: «Η Δαλιδά και η Βίκυ Λέανδρος»",
+      "publisher": "Ta Nea",
+      "date": "2013-09-06",
+      "url": "https://www.tanea.gr/2013/09/06/greece/istories-tis-deth-i-dalida-kai-i-biky-leandros/",
+      "locator": "The September 1957 fair anecdote",
+      "scope": "A widely told Thessaloniki trade-fair story names exhibitor Dimitris Vakondios. In the telling, he tried the shaker used for a chocolate drink with his own instant coffee.",
+      "qualification": "This is a retrospective account. Treat the fair episode as an attributed story and avoid identifying a first inventor from it."
+    },
+    {
+      "id": "C5",
+      "title": "Coffee in Thessaloniki, Citymag issue 080",
+      "publisher": "Citymag Thessaloniki",
+      "date": "2024-10",
+      "url": "https://citymagthess.gr/wp-content/uploads/2024/09/Citymag-080-%CE%9F%CE%BA%CF%84%CF%8E%CE%B2%CF%81%CE%B9%CE%BF%CF%82-2024.pdf#page=24",
+      "locator": "Coffee feature, PDF page 24",
+      "scope": "The local magazine dates an advertisement for Nescafé frappé in Kathimerini to 11 July 1957, two months ahead of the September trade fair. The Greek distributor in the advertisement was the firm that employed Vakondios.",
+      "qualification": "The advertisement establishes earlier use of the name. It does not establish whether that drink had a shaken foam head."
+    },
+    {
+      "id": "C6",
+      "title": "Η ιστορία της ανακάλυψης του φραπέ. Αλήθεια ή αστικός μύθος;",
+      "publisher": "Antikleidi, with reproductions of period advertising",
+      "date": "2017-10-09",
+      "url": "https://antikleidi.com/2017/10/09/frappe_myth/",
+      "locator": "Reproduced advertisements and discussion of the foam in the final section",
+      "scope": "Greek press adverts for cold instant coffee preceded the famous fair story. The article compares the flat drinks in earlier advertising with the foamy version seen later.",
+      "qualification": "Cite the period evidence and the fair story independently. The shape of a drink in an illustration cannot settle how every cup was made."
+    },
+    {
+      "id": "C7",
+      "title": "At the café, Greek conversation with audio",
+      "publisher": "Greek Lessons Online",
+      "date": "Undated, checked 2026-12-12",
+      "url": "https://greeklessons.online/greek-conversations/at-the-cafe",
+      "locator": "Dialogue ordering coffee in Greek",
+      "scope": "The lesson gives the spoken sweetness choices σκέτο, μέτριο and γλυκό and the example έναν φραπέ με γάλα. The sample sentence in the carousel combines the same construction with the medium-sweet preference.",
+      "qualification": "The sentence in the carousel is an original example order. Greek-language speakers vary the word order and politeness formula."
+    },
+    {
+      "id": "C8",
+      "title": "Συμβολή στην Ιστορία του Φραπέ",
+      "publisher": "Kathimerini",
+      "date": "2017",
+      "url": "https://www.kathimerini.gr/society/925538/symvoli-stin-istoria-toy-frape/",
+      "locator": "Historical account citing Kathimerini’s 11 July 1957 advertisement",
+      "scope": "The newspaper cites its own July 1957 edition and reproduces the distributor’s wording for Nescafé frappé. This places the advertised name earlier than the autumn trade fair.",
+      "qualification": "The archival mention supports the printed name. It does not establish the composition of the foam in the advertised drink."
+    }
+  ]
+}

@@ -31,3 +31,4 @@ Visual stories about coffee, people and place.
 - [Santos · 52 brokers. 46 chairs.](santos/README.md) — 6 frames · [design study](inspiration/posts/santos.md)
 - [Kona · Kona snow](kona/README.md) — 6 frames · [design study](inspiration/posts/kona.md)
 - [Colombia · Coffee by the jeepful](colombia-yipao/README.md) — 6 frames · [design study](inspiration/posts/colombia-yipao.md)
+- [Greece · Coffee, water, air.](greece-frappe/README.md) — 6 frames · [design study](inspiration/posts/greece-frappe.md)

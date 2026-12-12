@@ -203,5 +203,17 @@
     "stories": [
       "colombia-yipao"
     ]
+  },
+  {
+    "id": "thessaloniki",
+    "place": "Thessaloniki, Greece",
+    "coordinates": [
+      22.9554,
+      40.6278
+    ],
+    "scope": "Representative marker at the Thessaloniki International Exhibition Centre. The story also documents Corfu, Mykonos and Chania.",
+    "stories": [
+      "greece-frappe"
+    ]
   }
 ]

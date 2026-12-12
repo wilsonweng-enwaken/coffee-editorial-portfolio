@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "title": "Coffee, water, air.",
+  "release_date": "2026-12-12",
+  "frame_count": 6,
+  "dimensions": [
+    1080,
+    1350
+  ],
+  "printed_indices_verified": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "printed_total_verified": null,
+  "image_rights": "The photo adaptations keep their individual licenses, recorded in rights-and-credits.md. The explanatory illustrations are original.",
+  "files": [
+    {
+      "path": "panels/01_Coffee_water_air.png",
+      "bytes": 634427,
+      "sha256": "c0a6a792621887be36a8e70e44adaf2d5a58de5ba41345c510f34d6b8a442b30"
+    },
+    {
+      "path": "panels/02_Watch_the_foam_rise.png",
+      "bytes": 413117,
+      "sha256": "e20b39c64dac998e89458a2e1c955e00942552071f22eba20fee1aa3f8e29358"
+    },
+    {
+      "path": "panels/03_The_summer_of_1957.png",
+      "bytes": 992508,
+      "sha256": "e015e9a55f8d3bb0e49c163453388125ba8c4a80d2a3847f9b80533d45a0aff7"
+    },
+    {
+      "path": "panels/04_How_sweet.png",
+      "bytes": 590186,
+      "sha256": "d7fc898acc5c740cdd4bec3d7ce632ecba12023dc6d15abf11fe763f4930105f"
+    },
+    {
+      "path": "panels/05_What_stays_on_the_glass.png",
+      "bytes": 143735,
+      "sha256": "279a5566dc86b9a75d818274d0f818a38a09aba988e8e1e8ee7c900fb6b7362b"
+    },
+    {
+      "path": "panels/06_Time_to_talk.png",
+      "bytes": 1590619,
+      "sha256": "8604461f2019d6c082dab86367ad0bbb41276093adad188ae5e3770eeed6c6c0"
+    },
+    {
+      "path": "motion.mp4",
+      "bytes": 1505080,
+      "sha256": "bc1446e9db5185bf4b54628326260f5002728c7e6d7177fec1a8bd2f0256e4a8"
+    },
+    {
+      "path": "caption.txt",
+      "bytes": 1836,
+      "sha256": "0aed8ce43a773ea9c354544d1396f05b2f85035b6f44fbd1eff34accfa8b50dc"
+    },
+    {
+      "path": "reel-caption.txt",
+      "bytes": 1601,
+      "sha256": "f77b52108dadf06b4daa0923cf925f90d528576b18990b55ccdc5ffcea0d3a28"
+    },
+    {
+      "path": "alt-text.txt",
+      "bytes": 1460,
+      "sha256": "9f53556e83a73719759a54c124201315639264bbd7d3498029471cd988db0ce4"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 6097,
+      "sha256": "a894753731db81283d855135bfc41eb8beb4bcf18b1584c5270a331c3ebc0847"
+    },
+    {
+      "path": "design-sources.json",
+      "bytes": 2318,
+      "sha256": "de6d6fa7168bb1ba89273348576d0795e36be4d2741a01271c19b418f5696b7e"
+    },
+    {
+      "path": "photo-credits.json",
+      "bytes": 10317,
+      "sha256": "a7adac4ff31bcf9a8f2bec06f0c926b9e0c86d0ce1d6949f6546ca6f0c297798"
+    },
+    {
+      "path": "rights-and-credits.md",
+      "bytes": 7019,
+      "sha256": "ae1f9ff2fbcaf81568d121eb27a858690b8b896282258d4c48f175a80318f4f3"
+    },
+    {
+      "path": "storyboard.json",
+      "bytes": 3663,
+      "sha256": "260d605b22fde90705f2568ce0bad198b94191a326592b5a2c393c84fe15462f"
+    },
+    {
+      "path": "motion-storyboard.json",
+      "bytes": 1023,
+      "sha256": "d22a60ec9b2e37ae6df2d22e6674ed17caa08f16b119996ea20d3e54110aae1e"
+    }
+  ]
+}

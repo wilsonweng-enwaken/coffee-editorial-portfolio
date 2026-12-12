@@ -1,0 +1,86 @@
+{
+  "title": "Coffee, water, air.",
+  "series": "Coffee Scenery",
+  "region": "Greece",
+  "date": "2026-12-12",
+  "panels": [
+    {
+      "slug": "01_Coffee_water_air",
+      "headline": "Coffee, water, air.",
+      "body": "A Greek frappé can wear a thick cap of foam before a drop of milk goes in. Where does it come from?",
+      "photos": [
+        "P1"
+      ],
+      "sources": [
+        "C1",
+        "C2"
+      ],
+      "alt": "A tall frappé stands on a wooden table overlooking a beach in Corfu. Tan foam sits above dark coffee. On the left, the title names three ingredients: coffee, water and air."
+    },
+    {
+      "slug": "02_Watch_the_foam_rise",
+      "headline": "Watch the foam rise",
+      "body": "Shake instant coffee with a little cold water. Air gets trapped in bubbles and the mixture expands. Pour over ice, then top up with cold water. Milk is optional.",
+      "photos": [
+        "P2"
+      ],
+      "sources": [
+        "C1",
+        "C2"
+      ],
+      "alt": "Two matching glass outlines compare dissolved coffee before and after shaking. The second has a tan layer of bubbles above the liquid. Beside them a photograph from Mykonos shows a thick foam cap and a dark coffee layer."
+    },
+    {
+      "slug": "03_The_summer_of_1957",
+      "headline": "The summer of 1957",
+      "body": "A July newspaper ad already used the name frappé. A later account credits Dimitris Vakondios with shaking instant coffee at the Thessaloniki fair that summer. The ad leaves his technique an open question.",
+      "photos": [
+        "P5"
+      ],
+      "sources": [
+        "C4",
+        "C5",
+        "C6",
+        "C8"
+      ],
+      "alt": "Two short entries distinguish the July 1957 printed Greek advertisement from the story told about Dimitris Vakondios at the trade fair later that summer. A separate wide view shows the Thessaloniki exhibition grounds in 2017."
+    },
+    {
+      "slug": "04_How_sweet",
+      "headline": "How sweet?",
+      "body": "Order it skéto for unsweetened, métrio for medium-sweet or glykó for sweet. Milk is a separate choice.",
+      "photos": [
+        "P3"
+      ],
+      "sources": [
+        "C1",
+        "C2",
+        "C7"
+      ],
+      "alt": "Three Greek words for ordering a frappé are paired with pronunciation and sweetness. A photograph in Chania shows a local serving with vanilla ice cream, a glass of water and outdoor chairs. The example order asks for a medium-sweet frappé."
+    },
+    {
+      "slug": "05_What_stays_on_the_glass",
+      "headline": "What stays on the glass",
+      "body": "Greek novelist Amanda Michalopoulou remembered older men sipping frappés in island cafés. As they drank, foam left shapes like little maps on the glass. An original drawing interprets her recollection.",
+      "photos": [],
+      "sources": [
+        "C1"
+      ],
+      "alt": "Two spare line drawings show a full glass and a partially emptied one. In the second, broken islands of foam cling to the exposed glass above the coffee. The illustration interprets novelist Amanda Michalopoulou’s recollection of island cafés."
+    },
+    {
+      "slug": "06_Time_to_talk",
+      "headline": "Time to talk",
+      "body": "Asked about the frappé in 2004, Greek jewellery designer Elena Votsi said, “It prolongs the opportunity to talk.”",
+      "photos": [
+        "P6"
+      ],
+      "sources": [
+        "C1",
+        "C3"
+      ],
+      "alt": "People sit outdoors in the shade of café and restaurant awnings in Ladadika, Thessaloniki, in 2019. Beside the scene, a line from Elena Votsi’s 2004 interview describes the extra time a frappé gives people to talk."
+    }
+  ]
+}
