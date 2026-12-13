@@ -37,3 +37,4 @@ Coffee stories about the places, rituals and rooms people share.
 - **Paley Park, Midtown Manhattan, New York City** · [002 · A waterfall on 53rd Street](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/paley-park/README.md)
 - **Indian Coffee House, Thampanoor, Thiruvananthapuram, Kerala, India** · [003 · The next table is uphill](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/indian-coffee-house/README.md)
 - **A Brasileira do Chiado, Lisbon, Portugal** · [004 · A poet saves you a seat](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/a-brasileira/README.md)
+- **Confeitaria Colombo, Rua Gonçalves Dias 32, Centro, Rio de Janeiro, Brazil** · [005 · Where does the café end?](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/confeitaria-colombo/README.md)
