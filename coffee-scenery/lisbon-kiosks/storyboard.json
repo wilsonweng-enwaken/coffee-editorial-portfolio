@@ -1,0 +1,36 @@
+{
+  "title": "Coffee on the square",
+  "source_date": "2026-12-14",
+  "frames": [
+    {
+      "title": "Coffee on the square",
+      "detail": "A yellow kiosk opens onto green chairs and tables at Largo da Sé. The cover pairs F Delventhal’s photograph with an original detail drawing.",
+      "file": "panels/01_Coffee_on_the_square.png"
+    },
+    {
+      "title": "Rossio, 1869",
+      "detail": "A black-and-white glass-negative view shows Rossio before 1919. The archive dates Lisbon’s first kiosk there to 1869. The photo provides later context.",
+      "file": "panels/02_Rossio_1869.png"
+    },
+    {
+      "title": "Uma bica, por favor.",
+      "detail": "A photographed 2019 kiosk menu at Largo da Sé sits beside two cups on Avenida da Liberdade in 2023. The phrase means “An espresso, please.”",
+      "file": "panels/03_Uma_bica.png"
+    },
+    {
+      "title": "Look at the roofs.",
+      "detail": "Two photographed kiosks and their original pictograms compare the green scallops at Largo da Sé with the dark dome at Praça Luís de Camões.",
+      "file": "panels/04_Look_at_the_roofs.png"
+    },
+    {
+      "title": "Where’s the café?",
+      "detail": "A wide photograph shows tables tucked beside a path in Jardim Alfredo Keil. Window, table and shade form a simple reading of the scene.",
+      "file": "panels/05_Where_is_the_cafe.png"
+    },
+    {
+      "title": "After dark",
+      "detail": "A red kiosk glows beneath a row of white globe lights in Príncipe Real in a photograph made in January 2016.",
+      "file": "panels/06_After_dark.png"
+    }
+  ]
+}

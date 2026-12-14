@@ -1,0 +1,104 @@
+{
+  "title": "Coffee on the square",
+  "source_date": "2026-12-14",
+  "dimensions": [
+    1080,
+    1350
+  ],
+  "printed_indices_verified": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "printed_total_verified": 6,
+  "files": [
+    {
+      "path": "panels/01_Coffee_on_the_square.png",
+      "blob": "e247ff797ebbfcc66c18a014fa0c49a19b747f16",
+      "sha256": "43bde91492cac541bf98f905a05dca372e92d043d48fc5b43bef2b4413f27781",
+      "bytes": 1451623
+    },
+    {
+      "path": "panels/02_Rossio_1869.png",
+      "blob": "ae8b0a47b9fa5b096540a321c569428f2a2484ae",
+      "sha256": "1e9e6a73dad8ecf762987e2f99a3b771359244dda5c6fce7a11275488e1e1dac",
+      "bytes": 799650
+    },
+    {
+      "path": "panels/03_Uma_bica.png",
+      "blob": "1a758b32619dde9e15d72db2df9460796eb8be9c",
+      "sha256": "fe30432946f5ee29d63fc2183de9f55cc57027c2b34f65f016761506e4745e28",
+      "bytes": 1017090
+    },
+    {
+      "path": "panels/04_Look_at_the_roofs.png",
+      "blob": "7a1f8f270e99cca25aa99f3543edeec9dc87d457",
+      "sha256": "f5a50543c13b3fb944cf2486fd59908610873363c5fd1e9021633e0b9d16bed1",
+      "bytes": 1287477
+    },
+    {
+      "path": "panels/05_Where_is_the_cafe.png",
+      "blob": "99ddf9984d54a88a40f42577a4688421410570e1",
+      "sha256": "e702772244dcf5d04e137bd8099cabee6425437cc6dc425ffe650978c2422fc1",
+      "bytes": 1699329
+    },
+    {
+      "path": "panels/06_After_dark.png",
+      "blob": "f82f7bfbb1129c8846882cbdf2e56305d73c6504",
+      "sha256": "b1f562eeac6b2bace2e54304dae44b53e481dcabc4951c1e7c815b9deabe1b39",
+      "bytes": 1096035
+    },
+    {
+      "path": "caption.txt",
+      "blob": "cff4fb82d6b318bcf1e9852d5b3539b9bb94367c",
+      "sha256": "ca4a8a042de98fe784f955af65c321fe2bb9e32cae1983f903f3ce6b9890b6e1",
+      "bytes": 1327
+    },
+    {
+      "path": "reel-caption.txt",
+      "blob": "d90e757f9dc8a801e4e1332f39ef25f20fcfd4b1",
+      "sha256": "26f7b7a174f1eff547a41464892d837ebbdd8d5b8f1efbba4c05cc4325b947cd",
+      "bytes": 1346
+    },
+    {
+      "path": "alt-text.txt",
+      "blob": "1d2573dd915f46d1fa6f69303075e4f3ab0e164c",
+      "sha256": "09d8316b141d9400284582cea0b32a068692d03526a309c1d9c9b01f63d1903d",
+      "bytes": 962
+    },
+    {
+      "path": "photo-credits.json",
+      "blob": "f419fbdf589efc71250f1b179b601495892cc84a",
+      "sha256": "c8a4ae9f834ae48d859d7cf7096380b5f21930f7bea95c1e9a2de2c32e059aa8",
+      "bytes": 6647
+    },
+    {
+      "path": "rights-and-credits.md",
+      "blob": "d793917056f1139aa06b1e838707b7e2c9a5187e",
+      "sha256": "5b0c423892fe6c5a44b0f9baa15d8d3ff225a5963f6e9bdee244f0c7ef7ed605",
+      "bytes": 4512
+    },
+    {
+      "path": "design-notes.md",
+      "blob": "897cdbce611f82db2b61571454d3632a5596e127",
+      "sha256": "4592501d23a57242ee96b5c280965b48ae4c84e5134cc64cff2ac4289f165c46",
+      "bytes": 6446
+    },
+    {
+      "path": "motion-storyboard.json",
+      "blob": "426169de1f8bc341ae5e73b94580c31dcb65f175",
+      "sha256": "af1df856262b420645383f62c88a2d32a3f30c0d51292d1c3bf8561a098a9ab5",
+      "bytes": 924
+    },
+    {
+      "path": "motion.mp4",
+      "blob": "5203770880d5c66830427f06b0a7c0cd6b14ff98",
+      "sha256": "ababf9525c7cb9df366313ce4adea12d092d6a323f1e1fcd40b1762a085c5685",
+      "bytes": 9259177
+    }
+  ],
+  "photo_essay_duration_seconds": 48.416666666666664
+}

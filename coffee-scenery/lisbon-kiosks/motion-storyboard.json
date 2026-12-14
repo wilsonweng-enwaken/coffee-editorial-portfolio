@@ -1,0 +1,42 @@
+{
+  "format": "Silent photo essay",
+  "width": 1080,
+  "height": 1350,
+  "frame_rate": 24,
+  "duration": 48.541666666666664,
+  "motion": "Two adjoining panels move left at a fixed speed. A held frame opens and closes each of the five moves.",
+  "transition_frames": 18,
+  "step_pixels": 60,
+  "cards": [
+    {
+      "name": "01_Coffee_on_the_square.png",
+      "start_frame": 0,
+      "hold_frames": 144
+    },
+    {
+      "name": "02_Rossio_1869.png",
+      "start_frame": 161,
+      "hold_frames": 192
+    },
+    {
+      "name": "03_Uma_bica.png",
+      "start_frame": 370,
+      "hold_frames": 192
+    },
+    {
+      "name": "04_Look_at_the_roofs.png",
+      "start_frame": 579,
+      "hold_frames": 192
+    },
+    {
+      "name": "05_Where_is_the_cafe.png",
+      "start_frame": 788,
+      "hold_frames": 192
+    },
+    {
+      "name": "06_After_dark.png",
+      "start_frame": 997,
+      "hold_frames": 168
+    }
+  ]
+}

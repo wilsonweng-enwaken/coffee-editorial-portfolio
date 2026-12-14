@@ -1,0 +1,186 @@
+[
+  {
+    "id": "bica",
+    "title": "Lisbon, kiosk on Largo da Sé.JPG",
+    "creator": "Dguendel",
+    "location": "Largo da Sé, Lisbon",
+    "date": "2017-01-28",
+    "frames": "4",
+    "source": "https://commons.wikimedia.org/wiki/File:Lisbon,_kiosk_on_Largo_da_S%C3%A9.JPG",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "archived_dimensions": [
+      1843,
+      2764
+    ],
+    "source_dimensions": [
+      1843,
+      2764
+    ],
+    "sha256": "bbed70b14a385492500e023efdb0c5dbc621403d66103260a15120cb0e5d703e",
+    "treatment": "Gently warmed, compressed bright highlights and softened saturation; photographed colors retained. Crops vary by frame.",
+    "original": "photographs/bica.jpg",
+    "graded": "graded/bica.jpg"
+  },
+  {
+    "id": "kiosk",
+    "title": "Quiosque Lisboa (50767918796).jpg",
+    "creator": "F Delventhal",
+    "location": "Largo da Sé, Lisbon",
+    "date": "2019-12-23",
+    "frames": "1",
+    "source": "https://commons.wikimedia.org/wiki/File:Quiosque_Lisboa_(50767918796).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "archived_dimensions": [
+      1280,
+      1707
+    ],
+    "source_dimensions": [
+      3024,
+      4032
+    ],
+    "sha256": "6d8c00c65144a3fae5374af26d890828a948fd80ebf33decc1acf38248103b10",
+    "treatment": "Gently warmed, compressed bright highlights and softened saturation; photographed colors retained. Crops vary by frame.",
+    "original": "photographs/kiosk.jpg",
+    "graded": "graded/kiosk.jpg"
+  },
+  {
+    "id": "refresco",
+    "title": "Quiosque do Refresco (50756665607).jpg",
+    "creator": "F Delventhal",
+    "location": "Largo da Sé, Lisbon",
+    "date": "2019-12-23",
+    "frames": "3",
+    "source": "https://commons.wikimedia.org/wiki/File:Quiosque_do_Refresco_(50756665607).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "archived_dimensions": [
+      1280,
+      960
+    ],
+    "source_dimensions": [
+      4032,
+      3024
+    ],
+    "sha256": "21bf7b823b32f768d394461b2b41b30e0444679a0f7e9013f46736ec831a7ac6",
+    "treatment": "Gently warmed, compressed bright highlights and softened saturation; photographed colors retained. Crops vary by frame.",
+    "original": "photographs/refresco.jpg",
+    "graded": "graded/refresco.jpg"
+  },
+  {
+    "id": "camoes",
+    "title": "Lisbon, kiosk on the Praça Luís de Camões.JPG",
+    "creator": "Dguendel",
+    "location": "Praça Luís de Camões, Lisbon",
+    "date": "2017-01-27",
+    "frames": "4",
+    "source": "https://commons.wikimedia.org/wiki/File:Lisbon,_kiosk_on_the_Pra%C3%A7a_Lu%C3%ADs_de_Cam%C3%B5es.JPG",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "archived_dimensions": [
+      1843,
+      2764
+    ],
+    "source_dimensions": [
+      1843,
+      2764
+    ],
+    "sha256": "deb015f30761d3b4a1537d6713ae146dfb88bba3a67fb5a2aa462af4bc3c8ff7",
+    "treatment": "Gently warmed, compressed bright highlights and softened saturation; photographed colors retained. Crops vary by frame.",
+    "original": "photographs/camoes.jpg",
+    "graded": "graded/camoes.jpg"
+  },
+  {
+    "id": "coffee",
+    "title": "Coffee and Water - Avenida da Liberdade - Lisbon (52748222857).jpg",
+    "creator": "Haydn Blackey",
+    "location": "Avenida da Liberdade, Lisbon",
+    "date": "2023-03-13",
+    "frames": "3",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_and_Water_-_Avenida_da_Liberdade_-_Lisbon_(52748222857).jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "archived_dimensions": [
+      1611,
+      2291
+    ],
+    "source_dimensions": [
+      1611,
+      2291
+    ],
+    "sha256": "0169010262e1ebd24d5a688924a6a72ecc7954e16c63e337ce53235e4de3a8cc",
+    "treatment": "Gently warmed, compressed bright highlights and softened saturation; photographed colors retained. Crops vary by frame.",
+    "original": "photographs/coffee.jpg",
+    "graded": "graded/coffee.jpg"
+  },
+  {
+    "id": "historic",
+    "title": "BAR000287 - Praça Dom Pedro IV e praça Dom João da Câmara.jpg",
+    "creator": "José Artur Leitão Bárcia / Arquivo Municipal de Lisboa",
+    "location": "Rossio and Praça Dom João da Câmara, Lisbon",
+    "date": "Before 1919",
+    "frames": "2",
+    "source": "https://commons.wikimedia.org/wiki/File:BAR000287_-_Pra%C3%A7a_Dom_Pedro_IV_e_pra%C3%A7a_Dom_Jo%C3%A3o_da_C%C3%A2mara.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "archived_dimensions": [
+      2048,
+      1536
+    ],
+    "source_dimensions": [
+      2048,
+      1536
+    ],
+    "sha256": "2d40dfb5b9f244f91e8f91b9d9d5d6b0836d4799f065c07e68d86bfec5ed5d12",
+    "treatment": "Original black-and-white tones with a mild contrast lift. Crops vary by frame.",
+    "original": "photographs/historic.jpg",
+    "graded": "graded/historic.jpg"
+  },
+  {
+    "id": "garden",
+    "title": "Café no Jardim Alfredo Keil, Lisboa.jpg",
+    "creator": "Joehawkins",
+    "location": "Jardim Alfredo Keil, Praça da Alegria, Lisbon",
+    "date": "2017-11-11",
+    "frames": "5",
+    "source": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_no_Jardim_Alfredo_Keil,_Lisboa.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "archived_dimensions": [
+      4608,
+      2592
+    ],
+    "source_dimensions": [
+      4608,
+      2592
+    ],
+    "sha256": "fae2de2e6ea9d1c62f2462cad66c4d0007421ca84bf2c2c2c5b9a84dfb8136b3",
+    "treatment": "Gently warmed, compressed bright highlights and softened saturation; photographed colors retained. Crops vary by frame.",
+    "original": "photographs/garden.jpg",
+    "graded": "graded/garden.jpg"
+  },
+  {
+    "id": "red",
+    "title": "Lisbon Red Kiosk (24396802770).jpg",
+    "creator": "Pedro Ribeiro Simões",
+    "location": "Príncipe Real, Lisbon",
+    "date": "2016-01-27",
+    "frames": "6",
+    "source": "https://commons.wikimedia.org/wiki/File:Lisbon_Red_Kiosk_(24396802770).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "archived_dimensions": [
+      3513,
+      2733
+    ],
+    "source_dimensions": [
+      3513,
+      2733
+    ],
+    "sha256": "9c0d94b94897aedd46e4eb923a96a817470c5ca2ec809e2b836999c47a3a56cf",
+    "treatment": "Lifted shadow detail while retaining the dark surround and lamp highlights. Crops vary by frame.",
+    "original": "photographs/red.jpg",
+    "graded": "graded/red.jpg"
+  }
+]
