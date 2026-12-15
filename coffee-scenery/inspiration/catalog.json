@@ -1393,23 +1393,24 @@
         ]
       ],
       "examples": [
-        {
-          "panel": 1,
-          "path": "coffee-scenery/sweden-seven-kinds/panels/01_Why_seven.png"
-        },
-        {
-          "panel": 3,
-          "path": "coffee-scenery/sweden-seven-kinds/panels/03_Counting_kindness.png"
-        },
-        {
-          "panel": 4,
-          "path": "coffee-scenery/sweden-seven-kinds/panels/04_One_possible_plate.png"
-        },
-        {
-          "panel": 6,
-          "path": "coffee-scenery/sweden-seven-kinds/panels/06_Room_for_eight.png"
-        }
-      ]
+        1,
+        3,
+        4,
+        6
+      ],
+      "frame_count": 7,
+      "provenance_status": "documented",
+      "media": "Photo adaptations retain the attribution and licence of each panel. The original grid study includes a reduced version of panel 3 under CC BY-SA 4.0.",
+      "panels": [
+        "coffee-scenery/sweden-seven-kinds/panels/01_Why_seven.png",
+        "coffee-scenery/sweden-seven-kinds/panels/02_Kafferep.png",
+        "coffee-scenery/sweden-seven-kinds/panels/03_Counting_kindness.png",
+        "coffee-scenery/sweden-seven-kinds/panels/04_One_possible_plate.png",
+        "coffee-scenery/sweden-seven-kinds/panels/05_The_cookbook.png",
+        "coffee-scenery/sweden-seven-kinds/panels/06_Room_for_eight.png",
+        "coffee-scenery/sweden-seven-kinds/panels/07_One_bun.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/sweden-seven-kinds.md"
     }
   ],
   "daily_references": [
