@@ -1,0 +1,108 @@
+{
+  "id": "sweden-seven-kinds",
+  "title": "Why seven?",
+  "date": "2026-12-15",
+  "published_url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/sweden-seven-kinds/README.md",
+  "artwork_dimensions": [
+    1080,
+    1350
+  ],
+  "printed_total": 7,
+  "photo_credits": "photo-credits.json",
+  "rights": "rights-and-credits.md",
+  "caption": "caption.txt",
+  "alt_text": "alt-text.txt",
+  "carousel_zip_sha256": "a79de6b01f434fbe79513503109429cdf292c058b3e5222deb9f16772b1a6fcc",
+  "panels": [
+    {
+      "path": "coffee-scenery/sweden-seven-kinds/panels/01_Why_seven.png",
+      "printed_index": 1,
+      "printed_total": 7,
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "bytes": 1839249,
+      "blob": "7adf7a6f9d44765a55230324b3ad2eba73dbd0cb",
+      "sha256": "8b61ec90675b7164e468cbfe425d343a794ad72e9c16a810a1a6ef29178b9943"
+    },
+    {
+      "path": "coffee-scenery/sweden-seven-kinds/panels/02_Kafferep.png",
+      "printed_index": 2,
+      "printed_total": 7,
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "bytes": 733856,
+      "blob": "f664d6361c3d1be8ddc35f55b3254af376a9e79f",
+      "sha256": "26987f3cb18e641e59125c799f95de56a536b287e672251f505e00d7f6ca0343"
+    },
+    {
+      "path": "coffee-scenery/sweden-seven-kinds/panels/03_Counting_kindness.png",
+      "printed_index": 3,
+      "printed_total": 7,
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "bytes": 1021728,
+      "blob": "753fb370a1877e62834ffba99f9b77cb1cfebf8d",
+      "sha256": "cdbec03deede8f285f958d5af450a784cd76f9124716c29c0f837c4f2c292b7e"
+    },
+    {
+      "path": "coffee-scenery/sweden-seven-kinds/panels/04_One_possible_plate.png",
+      "printed_index": 4,
+      "printed_total": 7,
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "bytes": 247549,
+      "blob": "8931a04c0fdb3ced0eee2d1eb69aeea22c537c82",
+      "sha256": "9f6b1eeb0a679de4878e09e02cab8fc2942c9fb3ddcf5b276873ad247d6a2355"
+    },
+    {
+      "path": "coffee-scenery/sweden-seven-kinds/panels/05_The_cookbook.png",
+      "printed_index": 5,
+      "printed_total": 7,
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "bytes": 1215202,
+      "blob": "23debf6bfd4154ea22bfbb6d8d2db337e40c25fa",
+      "sha256": "fed05171619080f50182f9a17d5ffd9c88853e4eb468016a82267d851ac1e563"
+    },
+    {
+      "path": "coffee-scenery/sweden-seven-kinds/panels/06_Room_for_eight.png",
+      "printed_index": 6,
+      "printed_total": 7,
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "bytes": 1048399,
+      "blob": "d00064c65cdf0c045bae1eb5fe7d262fe3f210c2",
+      "sha256": "8229876ad5f67ef7cb2bd3ffe7f75fd60b7efe522f252c32f09406f96d366992"
+    },
+    {
+      "path": "coffee-scenery/sweden-seven-kinds/panels/07_One_bun.png",
+      "printed_index": 7,
+      "printed_total": 7,
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "bytes": 1529358,
+      "blob": "3b7a276e21423469e3dc9e0d2c8eb64b3cd41926",
+      "sha256": "3489a3918500a51ba8c19494ea8e918e5d3469bbf2c2731cf39e0f40156fa19f"
+    }
+  ],
+  "original_grid_study": {
+    "file": "grid-study.jpg",
+    "bytes": 797318,
+    "blob": "4b18df9f2918a20f46f0b4cb26a5ef5462af3908",
+    "sha256": "4fb18b5ae907e2d5c49a358081eb0648023f982b3305072722638578ca7d5765"
+  }
+}

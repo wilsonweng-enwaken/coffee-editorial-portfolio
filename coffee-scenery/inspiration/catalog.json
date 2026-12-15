@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "repository": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio",
   "records": [
     {
@@ -1237,6 +1237,179 @@
         "coffee-scenery/greece-frappe/panels/06_Time_to_talk.png"
       ],
       "case_study": "coffee-scenery/inspiration/posts/greece-frappe.md"
+    },
+    {
+      "id": "lisbon-kiosks",
+      "repo": "lisbon-kiosks",
+      "title": "Coffee on the square",
+      "place": "Lisbon, Portugal",
+      "date": "2026-12-14",
+      "awards": [
+        "D2024"
+      ],
+      "refs": [
+        "D2024-02",
+        "D2024-16",
+        "D2024-17",
+        "D2024-18",
+        "D2024-19",
+        "D2024-20"
+      ],
+      "daily": [
+        "lisbon-kiosk-design-references"
+      ],
+      "summary": "Lisbon’s coffee kiosks serve from a window and turn squares and gardens into places to sit.",
+      "provenance": "PosterLad is the applied layout study. The reel supplied with the brief has a separately reviewed source record and proposed applications.",
+      "applications": [
+        [
+          "1",
+          "Local color and recognition",
+          "Yellow field and green trim carry the palette from Largo da Sé into the cover pictogram.",
+          "Readers can find the serving window and seating in one view.",
+          "The image documents a specific kiosk photographed in 2019."
+        ],
+        [
+          "2",
+          "Change in pace and period",
+          "Place the year in the headline and keep the historical photo monochrome with its own date note.",
+          "The dated headline and photo caption separate the opening from the later view.",
+          "The photograph dates before 1919. The municipal archive supplies the 1869 date."
+        ],
+        [
+          "3",
+          "Parallel evidence and language",
+          "Give the ordering phrase a large line and set the photographed menu and coffee cups side by side with place and year labels.",
+          "A reader can say the phrase and identify what it orders.",
+          "The menu and cups come from two places and dates."
+        ],
+        [
+          "4",
+          "Aligned comparison and place emblems",
+          "Place two kiosk photos on a shared baseline above original roof pictograms.",
+          "Readers can compare scalloped trim and a tiered dome at a glance.",
+          "These are illustrative reductions of the photographed rooflines."
+        ],
+        [
+          "5",
+          "Sequence the outdoor café",
+          "Set window, table and shade in a three-part strip beneath the garden view.",
+          "The diagram shows how the café extends from the kiosk into the garden.",
+          "The strip uses the photograph as evidence and leaves distances unspecified."
+        ],
+        [
+          "6",
+          "Close with a visual echo",
+          "Use a plum field around the night image so the white globe lamps answer the scalloped rhythm.",
+          "Readers can recognize the kiosk after dark from its lights.",
+          "The photograph records one evening in Príncipe Real in 2016."
+        ]
+      ],
+      "examples": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "frame_count": 6,
+      "provenance_status": "documented",
+      "media": "Photo adaptations retain their attribution and reuse terms. Frames 3 and 5 have their own share-alike notices.",
+      "panels": [
+        "coffee-scenery/lisbon-kiosks/panels/01_Coffee_on_the_square.png",
+        "coffee-scenery/lisbon-kiosks/panels/02_Rossio_1869.png",
+        "coffee-scenery/lisbon-kiosks/panels/03_Uma_bica.png",
+        "coffee-scenery/lisbon-kiosks/panels/04_Look_at_the_roofs.png",
+        "coffee-scenery/lisbon-kiosks/panels/05_Where_is_the_cafe.png",
+        "coffee-scenery/lisbon-kiosks/panels/06_After_dark.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/lisbon-kiosks.md"
+    },
+    {
+      "id": "sweden-seven-kinds",
+      "repo": "sweden-seven-kinds",
+      "title": "Why seven?",
+      "place": "Sweden",
+      "date": "2026-12-15",
+      "awards": [
+        "D2006"
+      ],
+      "refs": [
+        "D2006-01",
+        "D2006-03"
+      ],
+      "daily": [
+        "sweden-seven-kinds-grid-study"
+      ],
+      "summary": "A Swedish coffee party poses a question about hospitality. Seven kinds of cookies could seem just right. A museum in Halland advertised eight, and a cup with a single bun brings the story back to everyday fika.",
+      "provenance": "The Design Chutney’s grid carousel and The Guardian relaunch are documented layout studies. The additional daily link was supplied but has no verified application in this edition.",
+      "applications": [
+        [
+          "1",
+          "Palette and narrative question",
+          "Use the red italic word seven against the blue title and the photographed café.",
+          "The number becomes the question before the reader knows the answer.",
+          "The photograph does not establish the number of kinds served."
+        ],
+        [
+          "2",
+          "Typographic hierarchy and archival photography",
+          "Place the translated term next to the heading and preserve the photograph in monochrome.",
+          "A reader can connect kafferep with a named social gathering.",
+          "Elin Anrep photographed the group in Djursholm in 1920. The photo does not date the custom."
+        ],
+        [
+          "3",
+          "Five-column comparison",
+          "Use one column for the count, two for the verdict and two for the basket photograph.",
+          "The reader can compare six, seven and eight at a glance.",
+          "The values describe an old social convention recorded by the museum. The basket is illustrative context."
+        ],
+        [
+          "4",
+          "Radial diagram",
+          "Distribute cookies and labels in seven equal sectors around a cup. Keep the labels horizontal.",
+          "Readers can match the Swedish name to each distinguishing shape or flavor.",
+          "The drawings follow one assortment documented by Visit Sweden."
+        ],
+        [
+          "5",
+          "Pattern and photographic evidence",
+          "Repeat the cover’s checked pattern beside the photographed chocolate and vanilla schackrutor.",
+          "The decorative pattern becomes recognizable as a baking technique.",
+          "The photograph shows a batch made from the book. ICA supplies the contest counts."
+        ],
+        [
+          "6",
+          "An exception at a named site",
+          "Move the red emphasis from seven to eight and place it above the fortress photograph.",
+          "Readers can see how Halland complicates the earlier convention.",
+          "The radio article announced the 2014 event. The fortress photo dates from about 2017."
+        ],
+        [
+          "7",
+          "A simpler closing image",
+          "Give the cup and one bun a quiet frame with a short invitation.",
+          "The ending brings the reader from historical etiquette to a familiar coffee break.",
+          "The photograph’s exact Swedish location is unspecified."
+        ]
+      ],
+      "examples": [
+        {
+          "panel": 1,
+          "path": "coffee-scenery/sweden-seven-kinds/panels/01_Why_seven.png"
+        },
+        {
+          "panel": 3,
+          "path": "coffee-scenery/sweden-seven-kinds/panels/03_Counting_kindness.png"
+        },
+        {
+          "panel": 4,
+          "path": "coffee-scenery/sweden-seven-kinds/panels/04_One_possible_plate.png"
+        },
+        {
+          "panel": 6,
+          "path": "coffee-scenery/sweden-seven-kinds/panels/06_Room_for_eight.png"
+        }
+      ]
     }
   ],
   "daily_references": [
@@ -1746,6 +1919,52 @@
         "Keep the outline",
         "Change one condition",
         "Describe the visible result"
+      ]
+    },
+    {
+      "id": "lisbon-kiosk-design-references",
+      "title": "Lisbon kiosk design references",
+      "reviewed": "2026-12-14",
+      "creator": "Shaan Johari, linked in the brief; Vratislav Pecka / PosterLad, documented application",
+      "url": "https://www.instagram.com/reel/DgGaMp_DCp4/",
+      "observed": [
+        "Fixed numbered motion specimen window",
+        "Equal poster cells and a cropped next column crossing the swipe boundary"
+      ],
+      "lesson": "Keep positions stable for comparison. A visible continuation can suggest what comes next.",
+      "limit": "Johari’s source has proposed applications. PosterLad is the reference documented in the finished episode.",
+      "examples": [
+        {
+          "label": "User-linked reel",
+          "url": "https://www.instagram.com/reel/DgGaMp_DCp4/"
+        },
+        {
+          "label": "Applied PosterLad carousel",
+          "url": "https://www.instagram.com/p/DgXWOZ6jeIp/?img_index=4"
+        }
+      ]
+    },
+    {
+      "id": "sweden-seven-kinds-grid-study",
+      "title": "The Design Chutney · Grid Systems Every Designer MUST Know",
+      "reviewed": "2026-12-15",
+      "creator": "The Design Chutney / @thedesignchutney",
+      "url": "https://www.instagram.com/p/DgMmMXQlfAx/?img_index=6",
+      "observed": [
+        "Panel 5 repeats the Skyline page with rows and columns exposed.",
+        "Panel 6 repeats the Beacon Academy poster with guides converging on the opening."
+      ],
+      "lesson": "Use a column grid to compare different values and a radial grid to give comparable objects equal visual rank.",
+      "limit": "The carousel is an applied reference. The additional link has no documented application in this edition.",
+      "examples": [
+        {
+          "label": "Applied review, panels 5–6",
+          "url": "https://www.instagram.com/p/DgMmMXQlfAx/?img_index=6"
+        },
+        {
+          "label": "Additional user-provided reference, application undocumented",
+          "url": "https://www.instagram.com/p/DgF2IjsI_VC/?img_index=4"
+        }
       ]
     }
   ],

@@ -6,7 +6,7 @@ A traceable record of how cultural stories become visual stories: **award preced
 
 ## Every published episode
 
-The table includes all 18 episodes currently archived. Follow a case study for source examples, visual summaries, exact panel decisions and finished images. Early attribution gaps remain explicit. Publication here means archived on GitHub; it does not assert that an Instagram post is live.
+The table includes all 20 episodes currently archived. Follow a case study for source examples, visual summaries, exact panel decisions and finished images. Early attribution gaps remain explicit. Publication here means archived on GitHub; it does not assert that an Instagram post is live.
 
 | Episode / case study | 1 · Award winner | 2 · Daily reference | 3 · Application |
 |---|---|---|---|
@@ -28,6 +28,8 @@ The table includes all 18 episodes currently archived. Follow a case study for s
 | [Kona · Kona snow](posts/kona.md) | [Sverre Fehn · 1997](awards/P1997.md) | [@346eur’s Shizen and Yūgen slides](daily/346eur-shizen.md) | Let the ruled field stop around a real blossom, then carry the reader from the branch to a family’s harvest. |
 | [Colombia · Coffee by the jeepful](posts/colombia-yipao.md) | [Zaha Hadid · 2004](awards/P2004.md) | [Creative Concept Institute · Leading Lines](daily/creative-concept-leading-lines.md) | Follow the curve of a mountain road to a jeep, then use existing edges to make its loads visible. |
 | [Greece · Coffee, water, air.](posts/greece-frappe.md) | [Briton Smith and Family Type · 2020](awards/D2020B.md) | [Counterspace and layout](daily/counterspace-in-type.md) | Keep the glass outline fixed to compare dissolved and shaken coffee and show the foam left behind. |
+| [Lisbon · Coffee on the square](posts/lisbon-kiosks.md) | [Dentsu Tokyo · 2024](awards/D2024.md) | [Lisbon reference review](daily/lisbon-kiosk-design-references.md) | Compare the kiosk rooflines at the same reading position and carry the grid into the photo essay. |
+| [Sweden · Why seven?](posts/sweden-seven-kinds.md) | [The Guardian · 2006](awards/D2006.md) | [The Design Chutney · grid systems](daily/sweden-seven-kinds-grid-study.md) | Use a five-column comparison for the count and a radial grid for the assorted cookies. |
 
 ## Three paths into the archive
 
@@ -50,4 +52,4 @@ The table includes all 18 episodes currently archived. Follow a case study for s
 - Some Instagram references have only original frame links and our clearly labelled analytical diagrams. A cleared permanent preview remains pending; the archive does not present those diagrams as original source artwork.
 - Editable masters, original ZIPs and private source-review caches are retained separately. Generated duplicate exports may be removed locally only after a pinned remote copy passes byte/hash verification.
 
-Last reconciled: December 12, 2026. This is a retrieval and learning archive, not model-weight training or a guarantee of identical output between agents.
+Last reconciled: December 14, 2026. This is a retrieval and learning archive, not model-weight training or a guarantee of identical output between agents.

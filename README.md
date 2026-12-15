@@ -32,6 +32,8 @@ Visual stories about the rituals, places, and people around a cup of coffee. Eac
 | Kona, Hawaiʻi Island | [Kona snow](coffee-scenery/kona/README.md) |
 | Eje Cafetero, Colombia | [Coffee by the jeepful](coffee-scenery/colombia-yipao/README.md) |
 | Greece | [Coffee, water, air.](coffee-scenery/greece-frappe/README.md) |
+| Portugal · Lisbon | [Coffee on the square](coffee-scenery/lisbon-kiosks/README.md) |
+| Sweden | [Why seven?](coffee-scenery/sweden-seven-kinds/README.md) |
 
 ## Room for Coffee
 

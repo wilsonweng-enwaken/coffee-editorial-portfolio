@@ -28,6 +28,8 @@ Coffee stories about the places, rituals and rooms people share.
 - **Kona, Hawaiʻi Island** · [Kona snow](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/kona/README.md)
 - **Eje Cafetero, Colombia** · [Coffee by the jeepful](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/colombia-yipao/README.md)
 - **Greece** · [Coffee, water, air.](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/greece-frappe/README.md)
+- **Lisbon, Portugal** · [Coffee on the square](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/lisbon-kiosks/README.md)
+- **Sweden** · [Why seven?](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/sweden-seven-kinds/README.md)
 
 ## Room for Coffee
 

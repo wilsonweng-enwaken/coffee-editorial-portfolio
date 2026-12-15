@@ -306,6 +306,40 @@
           40.6278
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "lisbon-kiosks",
+      "properties": {
+        "title": "Largo da Sé, Lisbon",
+        "description": "Largo da Sé kiosk represents a story spanning several documented Lisbon sites. Location source: https://thelink.berlin/objekt/quiosques-quiosque-jardim-augusto-rosa-unbekannt-pt-lissabon-um-1920/<br><br><a href=\"https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/lisbon-kiosks/README.md\" target=\"_blank\" rel=\"noopener\">Coffee on the square</a>",
+        "marker-color": "#9e472d",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.13367,
+          38.70968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "varberg",
+      "properties": {
+        "title": "Varberg Fortress, Sweden",
+        "description": "Representative marker at Varberg Fortress, the museum site discussed on panel 6. The episode also draws on other Swedish locations and traditions. Location: https://mapcarta.com/36499146<br><br><a href=\"https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/sweden-seven-kinds/README.md\" target=\"_blank\" rel=\"noopener\">Why seven?</a>",
+        "marker-color": "#9e472d",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2404,
+          57.10611
+        ]
+      }
     }
   ]
 }

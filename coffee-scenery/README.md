@@ -32,3 +32,5 @@ Visual stories about coffee, people and place.
 - [Kona · Kona snow](kona/README.md) — 6 frames · [design study](inspiration/posts/kona.md)
 - [Colombia · Coffee by the jeepful](colombia-yipao/README.md) — 6 frames · [design study](inspiration/posts/colombia-yipao.md)
 - [Greece · Coffee, water, air.](greece-frappe/README.md) — 6 frames · [design study](inspiration/posts/greece-frappe.md)
+- [Lisbon · Coffee on the square](lisbon-kiosks/README.md) — 6 frames · [design study](inspiration/posts/lisbon-kiosks.md)
+- [Sweden · Why seven?](sweden-seven-kinds/README.md) — 7 frames · [design study](inspiration/posts/sweden-seven-kinds.md)

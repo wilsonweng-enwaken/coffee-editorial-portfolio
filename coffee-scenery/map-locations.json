@@ -215,5 +215,31 @@
     "stories": [
       "greece-frappe"
     ]
+  },
+  {
+    "id": "lisbon-kiosks",
+    "place": "Largo da Sé, Lisbon",
+    "label": "Lisbon coffee kiosks",
+    "coordinates": [
+      -9.13367,
+      38.70968
+    ],
+    "scope": "Largo da Sé kiosk represents a story spanning several documented Lisbon sites. Location source: https://thelink.berlin/objekt/quiosques-quiosque-jardim-augusto-rosa-unbekannt-pt-lissabon-um-1920/",
+    "stories": [
+      "lisbon-kiosks"
+    ]
+  },
+  {
+    "id": "varberg",
+    "place": "Varberg Fortress, Sweden",
+    "label": "Varberg, Sweden",
+    "coordinates": [
+      12.2404,
+      57.10611
+    ],
+    "scope": "Representative marker at Varberg Fortress, the museum site discussed on panel 6. The episode also draws on other Swedish locations and traditions. Location: https://mapcarta.com/36499146",
+    "stories": [
+      "sweden-seven-kinds"
+    ]
   }
 ]
