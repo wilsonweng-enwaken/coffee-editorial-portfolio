@@ -68,3 +68,11 @@ Reviewed 2 December 2026. Printed indices were read with macOS Vision and compos
 | [§7.4](../07_Percolation/7.4_The_Espresso_Machine/README.md) | 8 | 8 | COMPLETE_NUMBERED. Eight unique original PNGs match printed 01/08–08/08. The separate preview is a contact sheet. |
 | [§7.5–7.5.4](../07_Percolation/7.5_Parameters_Influencing_Percolation/README.md) | 8 | 8 | COMPLETE_NUMBERED. Eight unique original PNGs match printed 01/08–08/08. |
 | [§7.5.5–7.5.10](../07_Percolation/7.5_Parameters_Influencing_Percolation/README.md) | 8 | 8 | COMPLETE_NUMBERED. Eight unique original PNGs match printed 01/08–08/08. |
+
+## Chapter 8 recovery update · 16 December 2026
+
+| Series | Archived artwork | Printed total | Result |
+|---|---:|---:|---|
+| [§§8.2.3–8.4, revised](../08_The_Cup/README.md) | 10 | — | All ten originals match the source index by title. The filenames give the order and the graphics carry section numbers. |
+| §§8.1–8.1.2 draft | 0 | 10 in draft | Two local draft panels. Earlier branding and missing originals remain open. |
+| §§8.1.3–8.2.2.6 | 0 | Unverified | Eight gallery entries observed. Original PNGs remain pending. |

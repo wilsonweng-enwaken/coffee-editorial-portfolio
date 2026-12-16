@@ -34,3 +34,5 @@ Visual stories about coffee, people and place.
 - [Greece · Coffee, water, air.](greece-frappe/README.md) — 6 frames · [design study](inspiration/posts/greece-frappe.md)
 - [Lisbon · Coffee on the square](lisbon-kiosks/README.md) — 6 frames · [design study](inspiration/posts/lisbon-kiosks.md)
 - [Sweden · Why seven?](sweden-seven-kinds/README.md) — 7 frames · [design study](inspiration/posts/sweden-seven-kinds.md)
+
+- [Yogyakarta · Kopi joss](indonesia-kopi-joss/README.md) — 6 frames · [design study](inspiration/posts/indonesia-kopi-joss.md)

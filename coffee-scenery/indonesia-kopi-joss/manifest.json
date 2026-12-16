@@ -1,0 +1,96 @@
+{
+  "id": "indonesia-kopi-joss",
+  "title": "Kopi joss",
+  "subtitle": "A coffee named after a sound",
+  "date": "2026-12-16",
+  "printed_total": 6,
+  "dimensions": [
+    1080,
+    1350
+  ],
+  "caption": "caption.txt",
+  "alt_text": "alt-text.txt",
+  "photo_credits": "photo-credits.json",
+  "rights": "rights-and-credits.md",
+  "carousel_zip_sha256": "f7eb49e0067e2af7b60c90799924a36781850d62c09dc1990664646a903933ee",
+  "artwork": [
+    {
+      "path": "coffee-scenery/indonesia-kopi-joss/panels/01_Kopi_Joss.png",
+      "bytes": 1437101,
+      "blob": "e8a5f80231f42e461a3f245084b861be94fc207a",
+      "sha256": "dcf4267d2cb4f3131195fc99562f75a4ff9e1278776f898d32aa952b83e16a8a",
+      "printed_index": 1,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "coffee-scenery/indonesia-kopi-joss/panels/02_The_hiss.png",
+      "bytes": 1612795,
+      "blob": "848c3bcf0ddac32d0614bc67d057bc72e7f0c231",
+      "sha256": "d68b33982faae6efc8758c428dfbd4ae8fad03b883f111faa794b1723cbe6631",
+      "printed_index": 2,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "coffee-scenery/indonesia-kopi-joss/panels/03_At_the_stall.png",
+      "bytes": 2306887,
+      "blob": "bc569da16b73a18c7f7b709e0d73cd5236a0488e",
+      "sha256": "a71d27283fdd9b6b107257002c3d8bccdf56f56e41a63e1be502dd7078a89f55",
+      "printed_index": 3,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "coffee-scenery/indonesia-kopi-joss/panels/04_Fifty_metres.png",
+      "bytes": 2533162,
+      "blob": "82b1280e0a7ccadbd8c184948ac684374f9683a4",
+      "sha256": "f45720ca47a1d6bcc2dcf0d289a2aa7eecbf87af3e741198f21c25bf77eda96b",
+      "printed_index": 4,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "coffee-scenery/indonesia-kopi-joss/panels/05_Across_the_tracks.png",
+      "bytes": 2234894,
+      "blob": "ce20b0ea8fc176fdca2b1601d63b4d589a80db2d",
+      "sha256": "8234f42c3e7a500438dce9191e3b5f32d49eacb057cc13167ac2b3d5d2e3fcca",
+      "printed_index": 5,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "coffee-scenery/indonesia-kopi-joss/panels/06_Until_your_train.png",
+      "bytes": 2072616,
+      "blob": "2028b87003170224be38ede2b150d5538e4166d5",
+      "sha256": "034f65539e9f23575ec8ea80155ed0f4ca430b139f067f78e263de8b2d6a246e",
+      "printed_index": 6,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "coffee-scenery/indonesia-kopi-joss/swipe-study.jpg",
+      "bytes": 916159,
+      "blob": "d771e79122147a45bb49b393a3b94c7dfa905fb1",
+      "sha256": "162446867783e18533b9a0b5d5ba63ffb25c7cc091ab65a57ed71a4397f6ef50"
+    }
+  ]
+}

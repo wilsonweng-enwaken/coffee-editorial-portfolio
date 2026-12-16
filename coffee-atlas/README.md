@@ -30,6 +30,7 @@ Coffee stories about the places, rituals and rooms people share.
 - **Greece** · [Coffee, water, air.](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/greece-frappe/README.md)
 - **Lisbon, Portugal** · [Coffee on the square](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/lisbon-kiosks/README.md)
 - **Sweden** · [Why seven?](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/sweden-seven-kinds/README.md)
+- **Yogyakarta, Indonesia** · [Kopi joss](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/indonesia-kopi-joss/README.md)
 
 ## Room for Coffee
 

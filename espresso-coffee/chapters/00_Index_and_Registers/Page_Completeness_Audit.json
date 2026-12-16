@@ -1226,5 +1226,28 @@
       "07_Percolation/7.5_Parameters_Influencing_Percolation/Images/20261211/enwaken_7_5_07_preinfusion.png",
       "07_Percolation/7.5_Parameters_Influencing_Percolation/Images/20261211/enwaken_7_5_08_machine_cleanliness.png"
     ]
+  },
+  {
+    "section": "8.2.3–8.4",
+    "version": "20261215_Revised",
+    "file_count": 10,
+    "printed_total": null,
+    "unique_printed_indices": [],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_UNNUMBERED_SOURCE_SET",
+    "note": "Ten original 1254 × 1254 PNGs match the titles and order of the source’s 01–10 index. The artwork carries section numbers. Carousel order appears in the filenames, with no printed carousel index or total.",
+    "files": [
+      "08_The_Cup/Images/20261215_Revised/01_Cover.png",
+      "08_The_Cup/8.2_Organoleptic_Characteristics/Images/20261215_Revised/02_Espresso_Cupping.png",
+      "08_The_Cup/8.2_Organoleptic_Characteristics/Images/20261215_Revised/03_Three_Preparations.png",
+      "08_The_Cup/8.2_Organoleptic_Characteristics/Images/20261215_Revised/04_Instrumental_Testing.png",
+      "08_The_Cup/8.2_Organoleptic_Characteristics/Images/20261215_Revised/05_Predicting_Quality.png",
+      "08_The_Cup/8.3_Espresso_Definition/Images/20261215_Revised/06_Inside_Italian_Espresso.png",
+      "08_The_Cup/8.3_Espresso_Definition/Images/20261215_Revised/07_The_Italian_Single.png",
+      "08_The_Cup/8.4_Espresso_Milk_Mixes/Images/20261215_Revised/08_Espresso_and_Milk.png",
+      "08_The_Cup/8.4_Espresso_Milk_Mixes/Images/20261215_Revised/09_Science_of_Foam.png",
+      "08_The_Cup/8.4_Espresso_Milk_Mixes/Images/20261215_Revised/10_Making_Cappuccino.png"
+    ]
   }
 ]

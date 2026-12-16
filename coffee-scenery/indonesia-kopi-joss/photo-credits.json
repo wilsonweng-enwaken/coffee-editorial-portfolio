@@ -1,0 +1,164 @@
+[
+  {
+    "id": "9530043",
+    "file": "photographs/glass.jpg",
+    "creator": "Ivan Lanin",
+    "date": "2008-08-10 21:26",
+    "location": "Angkringan Lik Man, north of Tugu Station, Yogyakarta, Indonesia",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kopi_Joss.jpg",
+    "title": "Kopi Joss.jpg",
+    "notes": "Ivan Lanin identifies the coffee with red-hot charcoal and the stall. Vapor and a spoon are visible. The light on the surface is overexposed. The exact moment the charcoal enters the drink is not shown.",
+    "archived_dimensions": [
+      960,
+      1280
+    ],
+    "source_dimensions": [
+      960,
+      1280
+    ],
+    "sha256": "24c855eb538c14cdb9916cd44099df7402f5dc1d40df1a9254f1a5788203d6e8",
+    "derivative_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Kopi_Joss.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Kopi_Joss.jpg",
+    "key": "glass",
+    "frames": "1",
+    "treatment": "The cover isolates the glass, spoon, vapor and saucer with a hand-drawn outline and a soft mask, then prints the source photograph in a warm, grainy monochrome.",
+    "graded": "graded/glass.jpg"
+  },
+  {
+    "id": "172192853",
+    "file": "photographs/counter.jpg",
+    "creator": "Alharomain354",
+    "date": "2025-01-05 22:47:16",
+    "location": "Yogyakarta, Indonesia",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Some_food_at_the_angkringan.jpg",
+    "title": "Some food at the angkringan.jpg",
+    "notes": "A lit angkringan food counter with skewers and snacks. Photo coordinates place the scene in Yogyakarta. The name of the stall is unrecorded.",
+    "archived_dimensions": [
+      1280,
+      2275
+    ],
+    "source_dimensions": [
+      2296,
+      4080
+    ],
+    "sha256": "324c8761c4cb21ffcb6a440009acc4e98d586aef2258b820b8b195df501a1797",
+    "derivative_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Some_food_at_the_angkringan.jpg/1280px-Some_food_at_the_angkringan.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Some_food_at_the_angkringan.jpg",
+    "key": "counter",
+    "frames": "3",
+    "treatment": "Warm shadows and restrained highlights. Vertical crop of the hanging light and counter. This is a Yogyakarta angkringan, with no attribution to Lik Man.",
+    "graded": "graded/counter.jpg"
+  },
+  {
+    "id": "195120145",
+    "file": "photographs/skewers.jpg",
+    "creator": "Aqilla Rahmi",
+    "date": "2026-04-19 21:12:50",
+    "location": "Yogyakarta, Indonesia",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aneka_Sate_Angkringan_Yogyakarta.jpg",
+    "title": "Aneka Sate Angkringan Yogyakarta.jpg",
+    "notes": "The photographer describes skewered accompaniments to nasi kucing. The image identifies Yogyakarta, with no vendor name.",
+    "archived_dimensions": [
+      1280,
+      2276
+    ],
+    "source_dimensions": [
+      2268,
+      4032
+    ],
+    "sha256": "a247eb6c819bd1f7f846e98c3f1d34f52e5693f209c222d21db49112f97364c2",
+    "derivative_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Aneka_Sate_Angkringan_Yogyakarta.jpg/1280px-Aneka_Sate_Angkringan_Yogyakarta.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Aneka_Sate_Angkringan_Yogyakarta.jpg",
+    "key": "skewers",
+    "frames": "3",
+    "treatment": "A close crop keeps the trays, skewers and contrasting greens. This is a second stall view in Yogyakarta.",
+    "graded": "graded/skewers.jpg"
+  },
+  {
+    "id": "118013428",
+    "file": "photographs/street.jpg",
+    "creator": "Jorge Franganillo",
+    "date": "2018-08-05 20:13:38",
+    "location": "Jalan Malioboro, Yogyakarta, Indonesia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Malioboro_at_night.jpg",
+    "title": "Malioboro at night.jpg",
+    "notes": "Horse-drawn carriages and groups of people on Malioboro at night. A separate street scene south of the station.",
+    "archived_dimensions": [
+      1280,
+      720
+    ],
+    "source_dimensions": [
+      4479,
+      2519
+    ],
+    "sha256": "91c2b7f79171f6ea2dca6eaf8aa6403cfd9abc36a09f4fdd69b9302dabc5554e",
+    "derivative_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Malioboro_at_night.jpg/1280px-Malioboro_at_night.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Malioboro_at_night.jpg",
+    "key": "street",
+    "frames": "3, 4",
+    "treatment": "An edge of the street photograph on frame 3 continues onto frame 4. Color balanced for the streetlights. The photo shows Jalan Malioboro in 2018, a separate evening scene from the report about mats.",
+    "graded": "graded/street.jpg"
+  },
+  {
+    "id": "156423212",
+    "file": "photographs/station.jpg",
+    "creator": "Fhikri Latifi",
+    "date": "2021-11-26 18:03:14",
+    "location": "Tugu Station, Yogyakarta, Indonesia",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Pintu_Timur_Stasiun_Tugu_Yogyakarta.jpg",
+    "title": "Pintu Timur Stasiun Tugu Yogyakarta.jpg",
+    "notes": "East entrance of Yogyakarta railway station, photographed after sunset.",
+    "archived_dimensions": [
+      1280,
+      720
+    ],
+    "source_dimensions": [
+      4000,
+      2250
+    ],
+    "sha256": "578e64223ffe5f5a173720078760528a6c3bb5769e9d568bda33ca9ac3702947",
+    "derivative_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Pintu_Timur_Stasiun_Tugu_Yogyakarta.jpg/1280px-Pintu_Timur_Stasiun_Tugu_Yogyakarta.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Pintu_Timur_Stasiun_Tugu_Yogyakarta.jpg",
+    "key": "station",
+    "frames": "5",
+    "treatment": "A warm panoramic crop retains the station name and façade. This east entrance photograph identifies the station and does not depict the relocation.",
+    "graded": "graded/station.jpg"
+  },
+  {
+    "id": "106226638",
+    "file": "photographs/train.jpg",
+    "creator": "Wisnufdewantara",
+    "date": "2016-03-03 20:19:28",
+    "location": "Tugu Station, Yogyakarta, Indonesia",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kereta_Pramex_melintas_di_Peron_Stasiun_Tugu_Jogja,_malam_hari_dengan_sorot_lampu.jpg",
+    "title": "Kereta Pramex melintas di Peron Stasiun Tugu Jogja, malam hari dengan sorot lampu.jpg",
+    "notes": "Prambanan Express train passing through a beam of light at Tugu Station at night.",
+    "archived_dimensions": [
+      1280,
+      848
+    ],
+    "source_dimensions": [
+      4928,
+      3264
+    ],
+    "sha256": "b4ee586e5368d78d53fd79919eb7fde1cbbc66d303f4379c910421ff376c5651",
+    "derivative_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Kereta_Pramex_melintas_di_Peron_Stasiun_Tugu_Jogja%2C_malam_hari_dengan_sorot_lampu.jpg/1280px-Kereta_Pramex_melintas_di_Peron_Stasiun_Tugu_Jogja%2C_malam_hari_dengan_sorot_lampu.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Kereta_Pramex_melintas_di_Peron_Stasiun_Tugu_Jogja%2C_malam_hari_dengan_sorot_lampu.jpg",
+    "key": "train",
+    "frames": "5, 6",
+    "treatment": "The edge in frame 5 continues to the train on frame 6. Increased low-light contrast and retained the cyan doors and orange light. An archival station photograph from 2016.",
+    "graded": "graded/train.jpg"
+  }
+]

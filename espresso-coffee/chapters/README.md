@@ -1,6 +1,6 @@
-# Espresso Coffee — Chapters 2–7
+# Espresso Coffee — Chapters 2–8
 
-282 original image files, organized by chapter and subsection. This is a preservation archive: individual pages, alternate versions and composite sheets retain their original artwork. Source dates run from 4 November to 11 December 2026.
+292 original image files, organized by chapter and subsection. This is a preservation archive: individual pages, alternate versions and composite sheets retain their original artwork. Source dates run from 4 November to 11 December 2026.
 
 [Page completeness audit](00_Index_and_Registers/Page_Completeness_Audit.md) · [Image inventory](00_Index_and_Registers/Image_Register.csv) · [Downloadable visual directory](Directory.html)
 
@@ -12,6 +12,7 @@ The audit checks the printed page index and total. Complete numbered sets have e
 - [Chapter 5 — Grinding](05_Grinding/README.md)
 - [Chapter 6 — Storage and Packaging](06_Storage_and_Packaging/README.md)
 - [Chapter 7 — Percolation](07_Percolation/README.md)
+- [Chapter 8 — The Cup](08_The_Cup/README.md)
 
 Recovered ZIP packages were CRC-tested and every archived PNG was decoded. Page numbering was read using OCR, with composite and ambiguous variants visually checked. This recovery does not constitute a new scientific review of every claim. Source book photographs and presenter video packages are outside this public image archive.
 
@@ -24,3 +25,5 @@ The 8 December release adds the original eight-panel [§§7.1–7.2 carousel](07
 The 8 December recovery also adds [all remaining §§6.1.2–6.1.3 artwork](06_Storage_and_Packaging/6.1_Physico_Chemical_Changes/README.md).
 
 The 11 December release adds the original [§7.4](07_Percolation/7.4_The_Espresso_Machine/README.md) and [§7.5](07_Percolation/7.5_Parameters_Influencing_Percolation/README.md) material, three complete eight-panel carousels with captions and source notes.
+
+The 16 December release archives the revised [§§8.2.3–8.4 carousel](08_The_Cup/README.md) with its caption and source notes. Ten original 1254 × 1254 PNGs match the titles and order of the source’s 01–10 index. The artwork carries section numbers. Carousel order appears in the filenames, with no printed carousel index or total.

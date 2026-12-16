@@ -34,6 +34,7 @@ Visual stories about the rituals, places, and people around a cup of coffee. Eac
 | Greece | [Coffee, water, air.](coffee-scenery/greece-frappe/README.md) |
 | Portugal · Lisbon | [Coffee on the square](coffee-scenery/lisbon-kiosks/README.md) |
 | Sweden | [Why seven?](coffee-scenery/sweden-seven-kinds/README.md) |
+| Indonesia · Yogyakarta | [Kopi joss](coffee-scenery/indonesia-kopi-joss/README.md) |
 
 ## Room for Coffee
 
@@ -95,3 +96,10 @@ Illustrated notes from *Espresso Coffee: The Science of Quality*. Each section b
 - [7.2 — Physical and chemical characterization of percolation](espresso-coffee/chapters/07_Percolation/7.2_Physical_and_Chemical_Characterization/README.md)
 - [7.4 — The espresso machine](espresso-coffee/chapters/07_Percolation/7.4_The_Espresso_Machine/README.md)
 - [7.5 — Parameters influencing percolation](espresso-coffee/chapters/07_Percolation/7.5_Parameters_Influencing_Percolation/README.md)
+
+### [Chapter 8 — The cup](espresso-coffee/chapters/08_The_Cup/README.md)
+
+- [8.1 — Physical and chemical characterization of the espresso beverage](espresso-coffee/chapters/08_The_Cup/8.1_Physical_and_Chemical_Characterization/README.md)
+- [8.2 — Organoleptic characteristics of espresso](espresso-coffee/chapters/08_The_Cup/8.2_Organoleptic_Characteristics/README.md)
+- [8.3 — Espresso definition again](espresso-coffee/chapters/08_The_Cup/8.3_Espresso_Definition/README.md)
+- [8.4 — Espresso–milk mixes](espresso-coffee/chapters/08_The_Cup/8.4_Espresso_Milk_Mixes/README.md)

@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Kopi joss",
+    "detail": "A coffee named after a sound. A 2008 photograph from Lik Man’s stall in Yogyakarta shows the glass, spoon and saucer. Its recorded time is 21:26.",
+    "file": "panels/01_Kopi_Joss.png"
+  },
+  {
+    "title": "Hear that hiss?",
+    "detail": "An original overhead illustration shows the moment hot charcoal meets coffee. Bubbles suggest foam and radiating marks suggest sound.",
+    "file": "panels/02_The_hiss.png"
+  },
+  {
+    "title": "At the stall",
+    "detail": "The story begins at a roadside stall near Tugu Station, where station workers and pedicab drivers were regulars. Separate views of Yogyakarta show a food counter, skewers and the edge of a street.",
+    "file": "panels/03_At_the_stall.png"
+  },
+  {
+    "title": "50 m",
+    "detail": "In 2016 a reporter described about 50 metres of pavement mats by the stall. A 2018 photograph on Malioboro Street gives local atmosphere. It shows a different street.",
+    "file": "panels/04_Fifty_metres.png"
+  },
+  {
+    "title": "Across the tracks",
+    "detail": "A simple diagram locates the vendors’ 2021 move from north of Tugu Station to Slasar Malioboro on the south side. A photograph shows the station’s east entrance.",
+    "file": "panels/05_Across_the_tracks.png"
+  },
+  {
+    "title": "The hiss fades. The talk goes on.",
+    "detail": "A passing train at Tugu closes the story. Ngangkring means spending time talking and eating at a stall. The train photograph was made in 2016.",
+    "file": "panels/06_Until_your_train.png"
+  }
+]

@@ -52,3 +52,10 @@ Illustrated notes from *Espresso Coffee: The Science of Quality*. Each section b
 - [7.2 — Physical and chemical characterization of percolation](chapters/07_Percolation/7.2_Physical_and_Chemical_Characterization/README.md)
 - [7.4 — The espresso machine](chapters/07_Percolation/7.4_The_Espresso_Machine/README.md)
 - [7.5 — Parameters influencing percolation](chapters/07_Percolation/7.5_Parameters_Influencing_Percolation/README.md)
+
+### [Chapter 8 — The cup](chapters/08_The_Cup/README.md)
+
+- [8.1 — Physical and chemical characterization of the espresso beverage](chapters/08_The_Cup/8.1_Physical_and_Chemical_Characterization/README.md)
+- [8.2 — Organoleptic characteristics of espresso](chapters/08_The_Cup/8.2_Organoleptic_Characteristics/README.md)
+- [8.3 — Espresso definition again](chapters/08_The_Cup/8.3_Espresso_Definition/README.md)
+- [8.4 — Espresso–milk mixes](chapters/08_The_Cup/8.4_Espresso_Milk_Mixes/README.md)

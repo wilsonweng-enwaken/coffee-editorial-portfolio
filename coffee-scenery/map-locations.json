@@ -241,5 +241,18 @@
     "stories": [
       "sweden-seven-kinds"
     ]
+  },
+  {
+    "id": "yogyakarta-tugu",
+    "place": "Tugu Station, Yogyakarta, Indonesia",
+    "label": "Yogyakarta",
+    "coordinates": [
+      110.363492,
+      -7.789233
+    ],
+    "scope": "Representative station marker. The 2021 city report locates the former stalls north of the tracks and the relocation at Slasar Malioboro to the south. Coordinate source: https://vredeburg.rezarosli.com/cards/place-station/",
+    "stories": [
+      "indonesia-kopi-joss"
+    ]
   }
 ]

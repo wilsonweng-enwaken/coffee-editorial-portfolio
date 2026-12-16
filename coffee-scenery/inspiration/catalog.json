@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "repository": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio",
   "records": [
     {
@@ -1411,6 +1411,90 @@
         "coffee-scenery/sweden-seven-kinds/panels/07_One_bun.png"
       ],
       "case_study": "coffee-scenery/inspiration/posts/sweden-seven-kinds.md"
+    },
+    {
+      "id": "indonesia-kopi-joss",
+      "repo": "indonesia-kopi-joss",
+      "title": "Kopi joss",
+      "place": "Yogyakarta, Indonesia",
+      "date": "2026-12-16",
+      "awards": [
+        "D2015A"
+      ],
+      "refs": [
+        "D2015A-01",
+        "D2015A-02",
+        "D2015A-07",
+        "D2015A-10"
+      ],
+      "daily": [
+        "arte-collective-poster-wall"
+      ],
+      "summary": "At a roadside stall by Tugu Station, the hiss of charcoal in coffee opens a story about the space people make for conversation.",
+      "provenance": "The Arte Collective poster wall and Film4’s projector transition are documented applications in the finished series.",
+      "applications": [
+        [
+          "1",
+          "Type and documentary evidence",
+          "Run the title behind a cutout of the dated glass photograph.",
+          "The reader sees the drink and remembers the sound in its name.",
+          "The photograph is from Lik Man’s stall in 2008. The layout and background are editorial design."
+        ],
+        [
+          "2",
+          "Layered illustration",
+          "Center the drawn ember over the dark cup and place the sound arcs outside the rim.",
+          "Readers can follow what makes the hiss.",
+          "This illustration interprets the cultural account. The radiating marks describe a sound qualitatively."
+        ],
+        [
+          "3",
+          "A photographic sequence",
+          "Keep the food studies distinct, then let a sliver of the Malioboro street photo continue to panel 4.",
+          "Readers move from the details at the cart to the space around it.",
+          "The photographs show separate scenes and dates."
+        ],
+        [
+          "4",
+          "Numeric hierarchy and texture",
+          "Set 50 m above a band that recalls woven sitting mats. Give the wide street image a dated caption.",
+          "One approximate number makes the reported social space legible.",
+          "The 2016 report supplies the estimate. The 2018 photo is a different street view."
+        ],
+        [
+          "5",
+          "Diagram and transition",
+          "Use the tracks as a horizontal reference and an arrow to show the 2021 move. Start the train picture at the edge.",
+          "Readers can distinguish the north and south sites and anticipate the next scene.",
+          "The diagram shows direction. The station photo and train photo come from separate moments."
+        ],
+        [
+          "6",
+          "Closure and continuity",
+          "Carry the same train photograph across the swipe and repeat the red emphasis in the closing sentence.",
+          "The station returns as a place where people can linger and talk.",
+          "The 2016 train photo predates the 2021 relocation."
+        ]
+      ],
+      "examples": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "frame_count": 6,
+      "provenance_status": "documented",
+      "media": "Source photo adaptations and the original swipe study retain their credited reuse terms.",
+      "panels": [
+        "coffee-scenery/indonesia-kopi-joss/panels/01_Kopi_Joss.png",
+        "coffee-scenery/indonesia-kopi-joss/panels/02_The_hiss.png",
+        "coffee-scenery/indonesia-kopi-joss/panels/03_At_the_stall.png",
+        "coffee-scenery/indonesia-kopi-joss/panels/04_Fifty_metres.png",
+        "coffee-scenery/indonesia-kopi-joss/panels/05_Across_the_tracks.png",
+        "coffee-scenery/indonesia-kopi-joss/panels/06_Until_your_train.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/indonesia-kopi-joss.md"
     }
   ],
   "daily_references": [
@@ -1965,6 +2049,25 @@
         {
           "label": "Additional user-provided reference, application undocumented",
           "url": "https://www.instagram.com/p/DgF2IjsI_VC/?img_index=4"
+        }
+      ]
+    },
+    {
+      "id": "arte-collective-poster-wall",
+      "title": "Arte Collective · Black Friday collection",
+      "reviewed": "2026-12-16",
+      "creator": "Arte Collective / @artecollective_",
+      "url": "https://www.instagram.com/p/DgDSKqZjqnh/?img_index=4",
+      "observed": [
+        "Two offset rows continue over the carousel edges.",
+        "A white poster in panel 4 layers a central drawing, a lavender X and oversized type."
+      ],
+      "lesson": "Carry a scene across adjoining frames when the next swipe reveals its wider context. Layer a large typographic entry point over a compact illustration.",
+      "limit": "The series is a promotional display. Its poster art stays source-linked. The episode’s joins use Yogyakarta photographs.",
+      "examples": [
+        {
+          "label": "Original carousel, panel 4",
+          "url": "https://www.instagram.com/p/DgDSKqZjqnh/?img_index=4"
         }
       ]
     }
