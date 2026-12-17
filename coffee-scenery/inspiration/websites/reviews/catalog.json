@@ -52,6 +52,33 @@
       ]
     },
     {
+      "id": "room-for-coffee-caffe-florian",
+      "series": "Room for Coffee",
+      "title": "One coffee, three ceilings.",
+      "date": "2026-12-17",
+      "reviewed": "2026-12-17",
+      "revision": 1,
+      "category_version": 1,
+      "case": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/b0d6c46c43e75b213d947f71cf5d2b5f7250e8c3/design-library/cases/caffe-florian.md",
+      "lesson": "Draw the table three times. Let the room end at the door and the cover end at the columns. The middle table explains how it feels to sit outside with a ceiling.",
+      "data": "2026-12-17-room-for-coffee-caffe-florian-v1.json",
+      "guide": "2026-12-17-room-for-coffee-caffe-florian-v1.md",
+      "web": [
+        {
+          "category": "C",
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "R",
+          "id": "W043",
+          "listing": 43,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    {
       "id": "mexico-cafe-de-olla",
       "series": "Coffee Scenery",
       "title": "Café de olla · Three plants, one pot",

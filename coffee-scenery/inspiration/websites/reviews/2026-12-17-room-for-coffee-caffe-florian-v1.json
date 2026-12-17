@@ -1,0 +1,174 @@
+{
+  "id": "room-for-coffee-caffe-florian",
+  "series": "Room for Coffee",
+  "title": "One coffee, three ceilings.",
+  "place": "Caffè Florian, Piazza San Marco, Venice, Italy",
+  "date": "2026-12-17",
+  "reviewed": "2026-12-17",
+  "revision": 1,
+  "category_version": 1,
+  "case": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/b0d6c46c43e75b213d947f71cf5d2b5f7250e8c3/design-library/cases/caffe-florian.md",
+  "gallery": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/b0d6c46c43e75b213d947f71cf5d2b5f7250e8c3/stories/caffe-florian/README.md",
+  "artwork": [
+    {
+      "panel": 1,
+      "url": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/b0d6c46c43e75b213d947f71cf5d2b5f7250e8c3/stories/caffe-florian/panels/01_One_coffee_three_ceilings.png",
+      "sha256": "4d021088272bc252af07ac33d75da2d8c49498905e38c75eb66d4b096ba1782e"
+    },
+    {
+      "panel": 2,
+      "url": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/b0d6c46c43e75b213d947f71cf5d2b5f7250e8c3/stories/caffe-florian/panels/02_The_salon.png",
+      "sha256": "a03cae7f66c66309ae7fc56eb62510177e01f8c084246ad97885054bb016c711"
+    },
+    {
+      "panel": 3,
+      "url": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/b0d6c46c43e75b213d947f71cf5d2b5f7250e8c3/stories/caffe-florian/panels/03_The_arcade.png",
+      "sha256": "46d98109c523e9d3eb93b6820fc2213e563b809b8f75bdba65f34a857d723d30"
+    },
+    {
+      "panel": 4,
+      "url": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/b0d6c46c43e75b213d947f71cf5d2b5f7250e8c3/stories/caffe-florian/panels/04_The_piazza.png",
+      "sha256": "4752cb46c58cf1308b468de29452d11638e0f62f1bfa6664339e22c7b905dff8"
+    },
+    {
+      "panel": 5,
+      "url": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/b0d6c46c43e75b213d947f71cf5d2b5f7250e8c3/stories/caffe-florian/panels/05_Where_does_outside_begin.png",
+      "sha256": "70142573acdf626df06ab01e8adb2f32943b948d7595890ba3c838141f3f504f"
+    },
+    {
+      "panel": 6,
+      "url": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/b0d6c46c43e75b213d947f71cf5d2b5f7250e8c3/stories/caffe-florian/panels/06_The_man_in_green.png",
+      "sha256": "240203afb56876952a8f6f6e98923576daf907f95c011c37d7a54f91244f09fb"
+    }
+  ],
+  "references": [
+    {
+      "name": "Iwan Baan · 2017 Serpentine Pavilion by Diébédo Francis Kéré, London · P2022-07 · architectural study",
+      "url": "https://www.pritzkerprize.com/laureates/diebedo-francis-kere"
+    },
+    {
+      "name": "Room for Coffee 001 · Café Aalto, Helsinki, panel 4 · graphic reference chosen for this edition",
+      "url": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/b0d6c46c43e75b213d947f71cf5d2b5f7250e8c3/stories/cafe-aalto/panels/04_See_it_in_section.png"
+    },
+    {
+      "name": "Caffè Florian · three settings for service",
+      "url": "https://caffeflorian.com/en/florian-people/staff/"
+    },
+    {
+      "name": "Canaletto · Venice: The Procuratie Nuove, about 1756 · The National Gallery, London, NG2516",
+      "url": "https://www.nationalgallery.org.uk/paintings/canaletto-venice-the-procuratie-nuove"
+    }
+  ],
+  "question": "At Caffè Florian, can you sit outside and still have a ceiling?",
+  "lesson": "Draw the table three times. Let the room end at the door and the cover end at the columns. The middle table explains how it feels to sit outside with a ceiling.",
+  "limit": "The pictured service areas are documented. Exact clearances, weather protection, seat positions and daily availability are unknown. The section compares overhead conditions at human scale. Canaletto widened an arch and omitted a pillar in his painting. We cannot identify the drink in his painting. The earlier Helsinki panel and Iwan Baan’s photograph informed the design. Website parallels are later comparisons. Proposed reader tests await feedback.",
+  "comparisons": [],
+  "categories": {
+    "C": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "evidence": "Documented",
+      "decision": "Red velvet and gold mirror frames set the palette. A dark red seat and a diamond beneath it move together across the three miniature sections.",
+      "benefit": "The diamond gives the selected position a second cue in grayscale.",
+      "test": "Show the three miniatures without color or titles. Ask which seat is under the arcade.",
+      "web": [
+        {
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "L": {
+      "panels": [
+        2,
+        3,
+        4
+      ],
+      "evidence": "Documented",
+      "decision": "The salon and arcade photographs sit inside equal margins. The piazza reaches the edges of the page. Three vertical leaders identify the basilica, tables and covered walk.",
+      "benefit": "The change in width makes the moment of stepping into the square visible.",
+      "test": "Hide the location labels. Ask a reader to match the arcade in panel 3 to the building edge in panel 4.",
+      "web": []
+    },
+    "T": {
+      "panels": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "evidence": "Documented",
+      "decision": "Roman numerals mark the three seating choices. They reappear beside the place names under the large section. Small Arabic figures count the pages.",
+      "benefit": "A reader can move between the photograph and the correct table without mistaking the page number for the seat.",
+      "test": "Ask which space II identifies on page 03. Check the names at a width of 360 pixels.",
+      "web": []
+    },
+    "R": {
+      "panels": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "evidence": "Documented",
+      "decision": "Each small drawing holds the door and column still while the highlighted seat moves. The fifth panel enlarges that sequence into a single oblique section.",
+      "benefit": "The repeated profile makes a change in overhead cover easy to compare.",
+      "test": "Shuffle the three photographs. Ask a reader to restore the sequence from the small drawings alone.",
+      "web": [
+        {
+          "id": "W043",
+          "listing": 43,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "P": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "evidence": "Documented",
+      "decision": "The cover keeps the entire doorway and tray. The salon keeps the ceiling and tables. The arcade keeps both walkers and diners. The painted cup gets a separate circular enlargement.",
+      "benefit": "A reader can trace the human activity without losing its setting.",
+      "test": "Compare the source files with the final crops. Check the cup, doorway, passing walkers and last row of chairs at phone size.",
+      "web": []
+    },
+    "D": {
+      "panels": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "evidence": "Documented",
+      "decision": "The section separates the line of enclosure from the end of the roof. Three seated people give each space a comparable scale. Dotted leaders name the two edges.",
+      "benefit": "A reader can locate a sheltered outdoor table without relying on quantities or a floor plan.",
+      "test": "Ask a reader to point to the first seat outside and the first seat under the sky. Confirm the diagram communicates no measured distance.",
+      "web": []
+    },
+    "S": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Documented",
+      "decision": "A waiter carries a tray out of a doorway. Three seats lead to a drawing and then to a painted man with a cup, standing under the same arcade.",
+      "benefit": "The ending gives readers an unfamiliar view in which to use the idea they have just learned.",
+      "test": "Hide the final question and ask which ceiling is above the painted cup and how the reader knows.",
+      "web": []
+    }
+  }
+}

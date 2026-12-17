@@ -14,6 +14,12 @@ Room for Coffee · 2026-12-16 · Reviewed 2026-12-17 · v1 · [Data](2026-12-17-
 
 Keep the railings and the destination in the same photograph. Put the section underneath so readers can see why the crossing stays level above the lobby.
 
+### [One coffee, three ceilings.](2026-12-17-room-for-coffee-caffe-florian-v1.md)
+
+Room for Coffee · 2026-12-17 · Reviewed 2026-12-17 · v1 · [Data](2026-12-17-room-for-coffee-caffe-florian-v1.json)
+
+Draw the table three times. Let the room end at the door and the cover end at the columns. The middle table explains how it feels to sit outside with a ceiling.
+
 ### [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md)
 
 Coffee Scenery · 2026-12-17 · Reviewed 2026-12-17 · v1 · [Data](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.json)
@@ -23,8 +29,9 @@ Keep the question in the same place on each ingredient page. Let a change in the
 ## Look up a website
 
 - [Typewolf](https://www.typewolf.com/) · W024 / 24 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md) · [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md)
-- [Happy Hues](https://www.happyhues.co/) · W034 / 34 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md)
+- [Happy Hues](https://www.happyhues.co/) · W034 / 34 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md) · [One coffee, three ceilings.](2026-12-17-room-for-coffee-caffe-florian-v1.md)
 - [UI Colors](https://uicolors.app/) · W039 / 39 · [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md)
+- [Angle.sh](https://angle.sh/) · W043 / 43 · [One coffee, three ceilings.](2026-12-17-room-for-coffee-caffe-florian-v1.md)
 - [Blush](https://docs.blush.design/) · W059 / 59 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md)
 - [Noun Project](https://thenounproject.com/browse/icons/term/coffee/) · W069 / 69 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md)
 - [Unsplash](https://unsplash.com/s/photos/coffee) · W072 / 72 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md) · [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md)

@@ -71,8 +71,13 @@ def label_boxes(locations, points):
             label = label.split(",", 1)[0]
         label_width = max(48, 16 + len(label) * 7.7)
         candidates = []
-        for distance in (13, 29, 52, 75, 108, 142):
-            for delta_y in (0, -19, 19, -39, 39, -59, 59, -79, 79, -99, 99):
+        distances = (13, 29, 52, 75, 108, 142)
+        offsets = (0, -19, 19, -39, 39, -59, 59, -79, 79, -99, 99)
+        # Keep the existing layout when possible, then try the gaps between rows.
+        options = [(distance, offsets) for distance in distances]
+        options.extend((distance, range(-100, 101)) for distance in distances)
+        for distance, vertical_offsets in options:
+            for delta_y in vertical_offsets:
                 for left in (False, True):
                     label_x = x - distance - label_width if left else x + distance
                     label_y = y + delta_y - 10
