@@ -1,0 +1,176 @@
+{
+  "id": "room-for-coffee-salon-de-the-rond",
+  "series": "Room for Coffee",
+  "title": "How do you get up there?",
+  "place": "Salon de Thé ROND, The National Art Center, Tokyo, Japan",
+  "date": "2026-12-16",
+  "reviewed": "2026-12-17",
+  "revision": 1,
+  "category_version": 1,
+  "case": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/62f0cad29eaa9276ff8023ccd632b5ed30e658d1/design-library/cases/salon-de-the-rond.md",
+  "gallery": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/62f0cad29eaa9276ff8023ccd632b5ed30e658d1/stories/salon-de-the-rond/README.md",
+  "artwork": [
+    {
+      "panel": 1,
+      "url": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/62f0cad29eaa9276ff8023ccd632b5ed30e658d1/stories/salon-de-the-rond/panels/01_How_do_you_get_up_there.png",
+      "sha256": "7afa9a592566cfd28086482dcb8761c219c4ad2164cec0b506c4600f3553e8ce"
+    },
+    {
+      "panel": 2,
+      "url": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/62f0cad29eaa9276ff8023ccd632b5ed30e658d1/stories/salon-de-the-rond/panels/02_Pick_the_lower_cone.png",
+      "sha256": "965ebc11415b8b91296aaf60461dbb0455061a6efbf2765dd815215348f40a5a"
+    },
+    {
+      "panel": 3,
+      "url": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/62f0cad29eaa9276ff8023ccd632b5ed30e658d1/stories/salon-de-the-rond/panels/03_Across_from_Gallery_2E.png",
+      "sha256": "66466765698d07dca0adbdf6e321db96e4f662642837580b506a91ffe7fc1cb4"
+    },
+    {
+      "panel": 4,
+      "url": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/62f0cad29eaa9276ff8023ccd632b5ed30e658d1/stories/salon-de-the-rond/panels/04_The_last_steps_are_level.png",
+      "sha256": "d46c3f0a2b9dac43de732ca08f82663ab092b0f4f4f3e23d1335d04973085d1d"
+    },
+    {
+      "panel": 5,
+      "url": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/62f0cad29eaa9276ff8023ccd632b5ed30e658d1/stories/salon-de-the-rond/panels/05_Coffee_after_the_show.png",
+      "sha256": "bca41f182fb2672fdd65f79e6c2ce1e82faec4b385b6888ef522648825b66aed"
+    },
+    {
+      "panel": 6,
+      "url": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/62f0cad29eaa9276ff8023ccd632b5ed30e658d1/stories/salon-de-the-rond/panels/06_Try_the_meeting_test.png",
+      "sha256": "37263ab8808865aed00a8c101699812e77cc818e230fd72aa9089d9bee2fe7a7"
+    }
+  ],
+  "references": [
+    {
+      "name": "Nelson Kon · Pinacoteca bridge, São Paulo · Paulo Mendes da Rocha, Eduardo Colonelli and Weliton Ricoy Torres · P2006-07",
+      "url": "https://www.archdaily.com/894758/pinacoteca-do-estado-de-sao-paulo-paulo-mendes-da-rocha-plus-eduardo-colonelli-plus-weliton-ricoy-torres"
+    }
+  ],
+  "question": "From the lobby, how do you reach the café on top of the lower cone?",
+  "lesson": "Keep the railings and the destination in the same photograph. Put the section underneath so readers can see why the crossing stays level above the lobby.",
+  "limit": "Retrospective review. No separate daily link was recorded. Creative Concept Institute’s Leading Lines, panel 3, offers a later comparison for the view down the bridge. The drawings explain a spatial relationship. They do not establish distances, furniture positions or dedicated entry and exit routes.",
+  "comparisons": [
+    {
+      "id": "ig-DgSd1FDlzrH",
+      "url": "https://www.instagram.com/p/DgSd1FDlzrH/?img_index=3",
+      "category": "L",
+      "panel": 4,
+      "relationship": "Comparison"
+    }
+  ],
+  "categories": {
+    "C": {
+      "panels": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "Vermilion singles out 2F, the connections in plan and the crossing in section.",
+      "benefit": "Readers can follow the route across changes in viewpoint.",
+      "test": "Remove the color and check whether the labels still distinguish the two levels.",
+      "web": [
+        {
+          "id": "W039",
+          "listing": 39,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "L": {
+      "panels": [
+        4
+      ],
+      "evidence": "Visual reading",
+      "decision": "A photograph looking down the bridge sits above a horizontal section.",
+      "benefit": "The same crossing can be recognized from eye level and from the side.",
+      "test": "Ask a reader to identify the starting and ending points in both views.",
+      "web": [
+        {
+          "id": "W091",
+          "listing": 92,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "T": {
+      "panels": [
+        2,
+        3,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "Bold level numbers distinguish 2F from 3F. Gallery 2E reappears in the directions.",
+      "benefit": "A reader has two landmarks to recall when meeting a friend.",
+      "test": "At phone size, ask which text gives a floor and which identifies a gallery.",
+      "web": [
+        {
+          "id": "W024",
+          "listing": 24,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "R": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "The masthead and page number persist as the ground turns dark on the fifth panel.",
+      "benefit": "A break in the repeating layout marks the moment the reader reaches the destination.",
+      "test": "Lay all six panels side by side. Is the arrival easy to find?",
+      "web": []
+    },
+    "P": {
+      "panels": [
+        1,
+        4,
+        5
+      ],
+      "evidence": "Visual reading",
+      "decision": "The atrium overview gives way to the view down the railings and then a look back toward the lobby.",
+      "benefit": "The three camera positions allow the reader to imagine moving through the space.",
+      "test": "Check whether each crop preserves the edges needed to orient the viewer.",
+      "web": [
+        {
+          "id": "W072",
+          "listing": 72,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "D": {
+      "panels": [
+        3,
+        4
+      ],
+      "evidence": "Visual reading",
+      "decision": "The plan shows two links. The section isolates one crossing and shows people at different heights.",
+      "benefit": "A reader can distinguish the connections in plan from the height relationship in section.",
+      "test": "Show only the drawings. Ask how many links appear and whether crossing the bridge involves a step.",
+      "web": []
+    },
+    "S": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "The opening question leads to a choice of cone, a gallery landmark, a crossing, a look back and a message to a friend.",
+      "benefit": "The final instruction lets the reader use the answer.",
+      "test": "Hide panel 6 and ask for the level and landmark before revealing the message.",
+      "web": []
+    }
+  }
+}

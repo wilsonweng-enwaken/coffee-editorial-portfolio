@@ -1,6 +1,6 @@
 # Design questions across 100 website listings
 
-[Archive](../README.md) · [Structured reference data](catalog.json) · [Daily reviews](reviews/README.md) · [Review data](reviews/catalog.json) · [Grouped index](#website-index) · [Adding a reference](#how-to-classify-an-older-or-new-reference)
+[Archive](../README.md) · [Structured reference data](catalog.json) · [Inspiration links](examples/README.md) · [Daily reviews](reviews/README.md) · [Review data](reviews/catalog.json) · [Grouped index](#website-index) · [Adding a reference](#how-to-classify-an-older-or-new-reference)
 
 [Top 100 Websites Every Designer Must Know](https://www.instagram.com/p/DgNTAGXiLew/?img_index=11) · Shared by @uxintace on 26 November 2026 · Credited to @uiux.build · Reviewed 17 December 2026
 

@@ -8,6 +8,12 @@ C Color and contrast · L Layout and space · T Typography · R Pattern and rhyt
 
 ## Finished work
 
+### [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md)
+
+Room for Coffee · 2026-12-16 · Reviewed 2026-12-17 · v1 · [Data](2026-12-17-room-for-coffee-salon-de-the-rond-v1.json)
+
+Keep the railings and the destination in the same photograph. Put the section underneath so readers can see why the crossing stays level above the lobby.
+
 ### [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md)
 
 Coffee Scenery · 2026-12-17 · Reviewed 2026-12-17 · v1 · [Data](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.json)
@@ -16,8 +22,10 @@ Keep the question in the same place on each ingredient page. Let a change in the
 
 ## Look up a website
 
-- [Typewolf](https://www.typewolf.com/) · W024 / 24 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md)
+- [Typewolf](https://www.typewolf.com/) · W024 / 24 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md) · [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md)
 - [Happy Hues](https://www.happyhues.co/) · W034 / 34 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md)
+- [UI Colors](https://uicolors.app/) · W039 / 39 · [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md)
 - [Blush](https://docs.blush.design/) · W059 / 59 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md)
 - [Noun Project](https://thenounproject.com/browse/icons/term/coffee/) · W069 / 69 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md)
-- [Unsplash](https://unsplash.com/s/photos/coffee) · W072 / 72 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md)
+- [Unsplash](https://unsplash.com/s/photos/coffee) · W072 / 72 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md) · [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md)
+- [Blender](https://docs.blender.org/manual/en/2.80/editors/3dview/navigate/projections.html) · W091 / 92 · [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md)

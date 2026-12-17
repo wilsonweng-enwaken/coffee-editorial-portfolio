@@ -51,6 +51,10 @@ python3 coffee-scenery/inspiration/tools/fetch_asset.py \
 
 Use the [seven design categories](websites/README.md#seven-ways-into-the-archive) for older and new examples. Keep each source’s own group, date, exact location and credit. Classify the decision being made. Separate a proposed test or comparison from a documented influence. The [website index](websites/catalog.json) uses the same categories as the episode studies. Retain the website library pointer when extending the main catalog.
 
+### Start from a shared example
+
+Search the [inspiration links](websites/examples/README.md) or [structured examples](websites/examples/catalog.json) by creator, locator and category. An independent study can be relevant before it ever appears in a finished design. Keep it separate from an applied source. For a story about space, use the [Room for Coffee design brief](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/design-library/visual-brief.md) while developing the storyboard.
+
 ### Learn from each day’s published work
 
 Use the [daily design reviews](websites/reviews/README.md) or [review index](websites/reviews/catalog.json) to see how a principle works in Coffee Scenery, Espresso Coffee and Room for Coffee. Pick one relevant case and open the cited panels. Read the decision, expected benefit, limits and next test. Use the website ID and listing number together to retrieve a related resource. Only the documented sources establish an influence.

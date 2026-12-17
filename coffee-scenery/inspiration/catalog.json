@@ -5,6 +5,9 @@
   "website_library": {
     "guide": "websites/README.md",
     "catalog": "websites/catalog.json",
+    "inspiration_links": "websites/examples/README.md",
+    "inspiration_data": "websites/examples/catalog.json",
+    "room_design_brief": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/design-library/visual-brief.md",
     "daily_review_guide": "websites/reviews/README.md",
     "daily_review_index": "websites/reviews/catalog.json",
     "listings": 100,

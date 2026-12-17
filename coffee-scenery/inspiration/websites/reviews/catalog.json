@@ -13,6 +13,45 @@
   "meaning": "Each file covers one published design revision. A comparison identifies a way to study the work. An influence requires an explicit source. Tests are proposals.",
   "records": [
     {
+      "id": "room-for-coffee-salon-de-the-rond",
+      "series": "Room for Coffee",
+      "title": "How do you get up there?",
+      "date": "2026-12-16",
+      "reviewed": "2026-12-17",
+      "revision": 1,
+      "category_version": 1,
+      "case": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/62f0cad29eaa9276ff8023ccd632b5ed30e658d1/design-library/cases/salon-de-the-rond.md",
+      "lesson": "Keep the railings and the destination in the same photograph. Put the section underneath so readers can see why the crossing stays level above the lobby.",
+      "data": "2026-12-17-room-for-coffee-salon-de-the-rond-v1.json",
+      "guide": "2026-12-17-room-for-coffee-salon-de-the-rond-v1.md",
+      "web": [
+        {
+          "category": "C",
+          "id": "W039",
+          "listing": 39,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "L",
+          "id": "W091",
+          "listing": 92,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "T",
+          "id": "W024",
+          "listing": 24,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "P",
+          "id": "W072",
+          "listing": 72,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    {
       "id": "mexico-cafe-de-olla",
       "series": "Coffee Scenery",
       "title": "Café de olla · Three plants, one pot",
