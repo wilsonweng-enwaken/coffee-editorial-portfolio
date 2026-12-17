@@ -1,0 +1,179 @@
+{
+  "id": "mexico-cafe-de-olla",
+  "series": "Coffee Scenery",
+  "title": "Café de olla · Three plants, one pot",
+  "place": "Xochimilco, Mexico City, Mexico",
+  "date": "2026-12-17",
+  "reviewed": "2026-12-17",
+  "revision": 1,
+  "category_version": 1,
+  "case": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/737e262e8d5b4ec231512ef04424ee6f6acf5d3a/coffee-scenery/inspiration/posts/mexico-cafe-de-olla.md",
+  "gallery": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/737e262e8d5b4ec231512ef04424ee6f6acf5d3a/coffee-scenery/mexico-cafe-de-olla/README.md",
+  "artwork": [
+    {
+      "panel": 1,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/737e262e8d5b4ec231512ef04424ee6f6acf5d3a/coffee-scenery/mexico-cafe-de-olla/panels/01_Cafe_de_olla.png",
+      "sha256": "e319d50daa5bf11fea51e0bcbc223f0232e0cab9c79779e746afc30fcfb7c933"
+    },
+    {
+      "panel": 2,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/737e262e8d5b4ec231512ef04424ee6f6acf5d3a/coffee-scenery/mexico-cafe-de-olla/panels/02_Xochimilco.png",
+      "sha256": "530ec73c53a9e6dcb25d4db515a45076109191b27713fef93e7e4a1179f09f11"
+    },
+    {
+      "panel": 3,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/737e262e8d5b4ec231512ef04424ee6f6acf5d3a/coffee-scenery/mexico-cafe-de-olla/panels/03_Cafe.png",
+      "sha256": "429b21d236159daa839f722a492480cbe2469b9564b1d75963252ef0f1c83899"
+    },
+    {
+      "panel": 4,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/737e262e8d5b4ec231512ef04424ee6f6acf5d3a/coffee-scenery/mexico-cafe-de-olla/panels/04_Canela.png",
+      "sha256": "f80024a3b69eb5fedf6fdeb5bc1fdfdb21d538b641f2d6fa8cc014eea3c8f1a5"
+    },
+    {
+      "panel": 5,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/737e262e8d5b4ec231512ef04424ee6f6acf5d3a/coffee-scenery/mexico-cafe-de-olla/panels/05_Cana.png",
+      "sha256": "224e714bd2bfd7e470432465f7dd29085c694c154bca647e58cd8f85ec105673"
+    },
+    {
+      "panel": 6,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/737e262e8d5b4ec231512ef04424ee6f6acf5d3a/coffee-scenery/mexico-cafe-de-olla/panels/06_La_olla.png",
+      "sha256": "01073a2962e44baa94ee1f84b89c098d6041deb17c33d11d624bc49454536039"
+    }
+  ],
+  "references": [
+    {
+      "name": "George Kempster · Lotus poster, panel 3",
+      "url": "https://www.instagram.com/p/DgpyGVOCJzX/?img_index=3"
+    },
+    {
+      "name": "Johnson Banks · Fruit and Veg Stamps · D&AD 2004 · D2004-01 and D2004-02",
+      "url": "https://www.dandad.org/work/d-ad-awards-archive/fruit-and-veg-stamps"
+    }
+  ],
+  "question": "How can a coffee drinker tell which part of each plant ends up in the pot?",
+  "lesson": "Keep the question in the same place on each ingredient page. Let a change in the page itself signal that the answer is complete.",
+  "limit": "The cup on the cover comes from Colonia Roma. The canal and serving photographs show Xochimilco on separate occasions. This sequence tells an editorial story about one breakfast route.",
+  "categories": {
+    "C": {
+      "panels": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "Green, red and cobalt connect each plant heading to its stamp. Cobalt returns in the mug and footer.",
+      "benefit": "The repeated ink pairs a plant with an ingredient even when a reader skips a page.",
+      "test": "Hide the color. Can the labels and postmark shapes still carry the pairing?",
+      "web": [
+        {
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "L": {
+      "panels": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "evidence": "Visual reading",
+      "decision": "The botanical silhouette crosses the large title. A fine rule separates the illustration from the explanation below.",
+      "benefit": "Keeping the overlap above the rule leaves a predictable starting point for the explanation.",
+      "test": "Reduce the images to phone size and see whether the plant hides a letter needed to identify it.",
+      "web": []
+    },
+    "T": {
+      "panels": [
+        3,
+        4,
+        5
+      ],
+      "evidence": "Visual reading",
+      "decision": "Café, Canela and Caña lead in Spanish. An English subheading names the plant part. Italics distinguish the species.",
+      "benefit": "The reader can find the seed, bark or stalk without having to decode the botanical name.",
+      "test": "Cover the illustrations. Can the reader tell which words name the plant and which name its part?",
+      "web": [
+        {
+          "id": "W024",
+          "listing": 24,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "R": {
+      "panels": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "Three tilted ingredient stamps occupy the same corner. On the final page a photograph of the pour takes over.",
+      "benefit": "The repetition invites comparison. Its disappearance marks the return to breakfast.",
+      "test": "Lay the four pages together. Can someone point to the end of the ingredient sequence without reading?",
+      "web": [
+        {
+          "id": "W059",
+          "listing": 59,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "P": {
+      "panels": [
+        1,
+        2,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "A cutout of a clay cup opens the story. A canal reflection sets the scene. Steam catches the light above the pot at the end.",
+      "benefit": "Changing the scale lets a reader move from the object to the setting and back to the person serving coffee.",
+      "test": "Check crops against credited originals. Keep place and occasion distinct in the caption.",
+      "web": [
+        {
+          "id": "W072",
+          "listing": 72,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "D": {
+      "panels": [
+        3,
+        4,
+        5
+      ],
+      "evidence": "Visual reading",
+      "decision": "Three drawn postmarks show a section through a cherry, the curl of rolled bark and a drop above a sugar mold.",
+      "benefit": "Each mark suggests a transformation the finished ingredient photograph cannot show on its own.",
+      "test": "Ask a reader what the drop means before revealing the cane text. If the mold is unclear, add a short label.",
+      "web": [
+        {
+          "id": "W069",
+          "listing": 69,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "S": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "The cup poses a question. The boat ride gives it a setting. Three close views answer it before the ladle fills a mug.",
+      "benefit": "The last image brings the botanical explanation back to a particular breakfast.",
+      "test": "Read only the first and last pages. Then add the middle four and check which question they answer.",
+      "web": []
+    }
+  }
+}

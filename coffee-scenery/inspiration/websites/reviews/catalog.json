@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "categories": {
+    "C": "Color and contrast",
+    "L": "Layout and space",
+    "T": "Typography",
+    "R": "Pattern and rhythm",
+    "P": "Photography and image treatment",
+    "D": "Diagrams and notation",
+    "S": "Sequence and pacing"
+  },
+  "website_catalog": "../catalog.json",
+  "meaning": "Each file covers one published design revision. A comparison identifies a way to study the work. An influence requires an explicit source. Tests are proposals.",
+  "records": [
+    {
+      "id": "mexico-cafe-de-olla",
+      "series": "Coffee Scenery",
+      "title": "Café de olla · Three plants, one pot",
+      "date": "2026-12-17",
+      "reviewed": "2026-12-17",
+      "revision": 1,
+      "category_version": 1,
+      "case": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/737e262e8d5b4ec231512ef04424ee6f6acf5d3a/coffee-scenery/inspiration/posts/mexico-cafe-de-olla.md",
+      "lesson": "Keep the question in the same place on each ingredient page. Let a change in the page itself signal that the answer is complete.",
+      "data": "2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.json",
+      "guide": "2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md",
+      "web": [
+        {
+          "category": "C",
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "T",
+          "id": "W024",
+          "listing": 24,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "R",
+          "id": "W059",
+          "listing": 59,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "P",
+          "id": "W072",
+          "listing": 72,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "D",
+          "id": "W069",
+          "listing": 69,
+          "relationship": "Comparison"
+        }
+      ]
+    }
+  ],
+  "through": "2026-12-17"
+}

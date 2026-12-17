@@ -5,6 +5,8 @@
   "website_library": {
     "guide": "websites/README.md",
     "catalog": "websites/catalog.json",
+    "daily_review_guide": "websites/reviews/README.md",
+    "daily_review_index": "websites/reviews/catalog.json",
     "listings": 100,
     "distinct_names": 99,
     "category_version": 1,

@@ -1,0 +1,23 @@
+# Daily design reviews
+
+[Website library](../README.md) · [Agent data](catalog.json) · [Archive guide](../../START_HERE.md)
+
+Start with a design question and look up the corresponding category. Follow a review to the finished panels and its proposed test. A comparison is a later association. An influence has contemporary evidence. The reviews begin on 17 December 2026. Previous case studies remain in the [episode archive](../../README.md).
+
+C Color and contrast · L Layout and space · T Typography · R Pattern and rhythm · P Photography and image treatment · D Diagrams and notation · S Sequence and pacing
+
+## Finished work
+
+### [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md)
+
+Coffee Scenery · 2026-12-17 · Reviewed 2026-12-17 · v1 · [Data](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.json)
+
+Keep the question in the same place on each ingredient page. Let a change in the page itself signal that the answer is complete.
+
+## Look up a website
+
+- [Typewolf](https://www.typewolf.com/) · W024 / 24 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md)
+- [Happy Hues](https://www.happyhues.co/) · W034 / 34 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md)
+- [Blush](https://docs.blush.design/) · W059 / 59 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md)
+- [Noun Project](https://thenounproject.com/browse/icons/term/coffee/) · W069 / 69 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md)
+- [Unsplash](https://unsplash.com/s/photos/coffee) · W072 / 72 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md)

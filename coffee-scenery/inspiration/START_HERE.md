@@ -51,6 +51,12 @@ python3 coffee-scenery/inspiration/tools/fetch_asset.py \
 
 Use the [seven design categories](websites/README.md#seven-ways-into-the-archive) for older and new examples. Keep each source’s own group, date, exact location and credit. Classify the decision being made. Separate a proposed test or comparison from a documented influence. The [website index](websites/catalog.json) uses the same categories as the episode studies. Retain the website library pointer when extending the main catalog.
 
+### Learn from each day’s published work
+
+Use the [daily design reviews](websites/reviews/README.md) or [review index](websites/reviews/catalog.json) to see how a principle works in Coffee Scenery, Espresso Coffee and Room for Coffee. Pick one relevant case and open the cited panels. Read the decision, expected benefit, limits and next test. Use the website ID and listing number together to retrieve a related resource. Only the documented sources establish an influence.
+
+Add a dated review for each completed design or substantive revision. Keep the previous review accessible. Where evidence is missing, mark the gap. Keep the three series’ own methods and visual identities. A new way of applying an existing principle can enrich the examples without changing the categories.
+
 ## Keep learning traceable
 
 For each new post, add its case study, daily-source study and catalog record. Link the actual winner/year/project and the source example; distinguish a winning work from a broader studio portfolio. Document the affected panel, what changed, why it helps, and what must not be inferred. Add an evaluation after feedback rather than silently rewriting history.
