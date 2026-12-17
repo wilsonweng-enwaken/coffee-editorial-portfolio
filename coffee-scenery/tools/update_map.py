@@ -19,6 +19,10 @@ MAP_URL = (
     "https://cdn.jsdelivr.net/gh/wilsonweng-enwaken/coffee-editorial-portfolio@main"
     "/coffee-scenery/story-map.svg"
 )
+DIRECT_MAP_URL = (
+    "https://raw.githubusercontent.com/wilsonweng-enwaken/coffee-editorial-portfolio/main"
+    "/coffee-scenery/story-map.svg"
+)
 BEGIN = "<!-- coffee-scenery-map:start -->"
 END = "<!-- coffee-scenery-map:end -->"
 
@@ -195,7 +199,7 @@ def main():
 
 [![World map showing the places covered by Coffee Scenery. Select to open the interactive map.](story-map.svg)]({MAP_URL})
 
-[Open the interactive map]({MAP_URL}) and select a pin to read its story. You can also [browse stories by title](#stories).
+[Open the interactive map]({DIRECT_MAP_URL}) and select a pin to read its story. [CDN copy]({MAP_URL}) · [Browse stories by title](#stories).
 {END}"""
     if readme.count(BEGIN) != 1 or readme.count(END) != 1:
         raise ValueError("Expected one map section in the Coffee Scenery README")

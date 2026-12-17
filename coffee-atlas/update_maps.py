@@ -15,6 +15,7 @@ OWNER = "wilsonweng-enwaken"
 PORTFOLIO_URL = f"https://github.com/{OWNER}/coffee-editorial-portfolio"
 ROOM_URL = f"https://github.com/{OWNER}/room-for-coffee"
 ATLAS_MAP = f"https://cdn.jsdelivr.net/gh/{OWNER}/coffee-editorial-portfolio@main/coffee-atlas/story-map.svg"
+DIRECT_ATLAS_MAP = f"https://raw.githubusercontent.com/{OWNER}/coffee-editorial-portfolio/main/coffee-atlas/story-map.svg"
 SCENERY = "Coffee Scenery"
 ROOM = "Room for Coffee"
 MAP_X_MIN, MAP_X_MAX = 46, 1074
@@ -244,10 +245,10 @@ def main():
         PORTFOLIO / "coffee-atlas/README.md": (
             "# Coffee Atlas\n\nCoffee stories about the places, rituals and rooms people share.\n\n"
             f"[![World map of Coffee Scenery and Room for Coffee. Select to open the interactive map.](story-map.svg)]({ATLAS_MAP})\n\n"
-            f"[Open the interactive map]({ATLAS_MAP}) and select a pin or label to read its story. "
+            f"[Open the interactive map]({DIRECT_ATLAS_MAP}) and select a pin or label to read its story. "
             "Use **Both**, **Coffee Scenery**, or **Room for Coffee** to filter the map. "
             "Green circles mark Coffee Scenery and terracotta squares mark Room for Coffee. "
-            "Broad locations use representative positions.\n\n"
+            f"Broad locations use representative positions. [CDN copy]({ATLAS_MAP})\n\n"
             f"## Coffee Scenery\n\n[Series archive](../coffee-scenery/README.md)\n\n{story_index(stories, SCENERY)}\n\n"
             f"## Room for Coffee\n\n[Series archive]({ROOM_URL})\n\n{story_index(stories, ROOM)}\n"
         ),
