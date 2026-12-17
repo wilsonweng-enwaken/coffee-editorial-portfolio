@@ -1,0 +1,190 @@
+{
+  "source": "https://chatgpt.com/c/6ac7952a-6ee8-83e9-8db4-5b09c997d42b",
+  "source_turn": "abbfd3d5-f32a-4615-8277-c4df61055c6e",
+  "edition_date": "2026-12-16",
+  "printed_total": 12,
+  "indices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "panels": [
+    {
+      "path": "espresso-coffee/chapters/09_Physiology_of_Perception/Images/20261216/01_Cover.png",
+      "bytes": 2843297,
+      "sha256": "8725f7d7e0a8f3f978dfbc28ddc29828033b4fd75725e78a1df638ecedaba6f7",
+      "blob": "06aec5d7cc71c028c4243cd83dbe4a804925d08d",
+      "index": 1,
+      "printed_total": 12,
+      "section": "Cover",
+      "title": "How Do We Taste Espresso?",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "espresso-coffee/chapters/09_Physiology_of_Perception/9.1_Introduction/Images/20261216/02_Flavour.png",
+      "bytes": 3056088,
+      "sha256": "ccc52e2dc4ba7f77443a2b2e0826df66f5fc6873e6f22cf9db413b10515a02ba",
+      "blob": "f560cec7b9df55cce390d9c8569915c2a4262781",
+      "index": 2,
+      "printed_total": 12,
+      "section": "9.1",
+      "title": "From Sip to Sensation",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "espresso-coffee/chapters/09_Physiology_of_Perception/9.2_Gustation/Images/20261216/03_Five_Tastes.png",
+      "bytes": 2657794,
+      "sha256": "4b19d920d5c6ed7dc7d1edc57a11190b8730f468ea89679458f0edcd00c91600",
+      "blob": "2755e8ef777d32aec9400fb37076bc10b1e04be3",
+      "index": 3,
+      "printed_total": 12,
+      "section": "9.2",
+      "title": "Five Basic Tastes",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "espresso-coffee/chapters/09_Physiology_of_Perception/9.2_Gustation/Images/20261216/04_Taste_Buds.png",
+      "bytes": 3016092,
+      "sha256": "47a7d69fabae4cc6d5aaf8899c6b30e43d864abd8f5419d8a3d168ac1a970a2f",
+      "blob": "ed8137c39d9db1e722f20898c1797685a19444c2",
+      "index": 4,
+      "printed_total": 12,
+      "section": "9.2.1",
+      "title": "Inside a Taste Bud",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "espresso-coffee/chapters/09_Physiology_of_Perception/9.2_Gustation/Images/20261216/05_Papillae.png",
+      "bytes": 2838109,
+      "sha256": "1d0942feb44329aecca734a65800cda089526f5e4ffb9dcff877870e572c0f13",
+      "blob": "51bb71e52d615993d7b522ca5f668a48a465de08",
+      "index": 5,
+      "printed_total": 12,
+      "section": "9.2.1",
+      "title": "Tongue Papillae",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "espresso-coffee/chapters/09_Physiology_of_Perception/9.2_Gustation/Images/20261216/06_Taste_Coding.png",
+      "bytes": 2755879,
+      "sha256": "0c8a39e2f015b331c9342eb6ab084b6e4641c3c4e70ed0375bbdceafec0d3214",
+      "blob": "a77bccadfcfe0a15153427d123be590e343d233d",
+      "index": 6,
+      "printed_total": 12,
+      "section": "9.2.2",
+      "title": "Coding Taste",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "espresso-coffee/chapters/09_Physiology_of_Perception/9.2_Gustation/Images/20261216/07_Transduction.png",
+      "bytes": 2742445,
+      "sha256": "4f2aa11fcf93025c56f08cac4edb2d3bb32ba100f89d152232dbda1e7f472cee",
+      "blob": "0610c20b038d4039da17150d57b5de4a4dadd9a4",
+      "index": 7,
+      "printed_total": 12,
+      "section": "9.2.3",
+      "title": "Transduction",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "espresso-coffee/chapters/09_Physiology_of_Perception/9.2_Gustation/Images/20261216/08_Salt_and_Acid.png",
+      "bytes": 2911540,
+      "sha256": "7503702fbc775e1b5a58316d9a482f7e83dfbaa454886e7762309b4457d03cea",
+      "blob": "489b779d3fea6fcc7c2222ceb0ac85446dc33997",
+      "index": 8,
+      "printed_total": 12,
+      "section": "9.2.3.1",
+      "title": "Salt and Acid",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "espresso-coffee/chapters/09_Physiology_of_Perception/9.2_Gustation/Images/20261216/09_Sourness.png",
+      "bytes": 2664763,
+      "sha256": "de2a39beb639cfaa9e72b1db594282ab7ff2663a83936b667cf5d859f5e149be",
+      "blob": "7e2722dd0947691d46c3bf98c19890d36117607e",
+      "index": 9,
+      "printed_total": 12,
+      "section": "9.2.3.1",
+      "title": "Beyond pH",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "espresso-coffee/chapters/09_Physiology_of_Perception/9.2_Gustation/Images/20261216/10_Receptors.png",
+      "bytes": 2894497,
+      "sha256": "928a48260d97803a498e5544560276e5b4da17d02056cb073c381b4c8bdf9365",
+      "blob": "27c0ada79c95becb504eb5b8c5cf84f3f6204a83",
+      "index": 10,
+      "printed_total": 12,
+      "section": "9.2.3.2–3",
+      "title": "Bitter, Sweet and Umami",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "espresso-coffee/chapters/09_Physiology_of_Perception/9.2_Gustation/Images/20261216/11_Tongue_Map.png",
+      "bytes": 3124023,
+      "sha256": "f617d85ae0c9d90bec6fdce39b8ff8475f46b074255ca3078f596c1b1155de47",
+      "blob": "4180f5cd0dde89e71612fe7bedd9c98ff9484e60",
+      "index": 11,
+      "printed_total": 12,
+      "section": "9.2.4",
+      "title": "The Tongue Map Myth",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "espresso-coffee/chapters/09_Physiology_of_Perception/9.2_Gustation/Images/20261216/12_PROP.png",
+      "bytes": 2821632,
+      "sha256": "5c7f8eb61b8db579482b8b713c704ece16fdbaf551fd9d6312ba14350ba0df34",
+      "blob": "3f506a53b8047e151db29eecf864928e4235f5f3",
+      "index": 12,
+      "printed_total": 12,
+      "section": "9.2.5",
+      "title": "Bitter Sensitivity and Coffee Preferences",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    }
+  ]
+}

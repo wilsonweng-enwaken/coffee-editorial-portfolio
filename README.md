@@ -35,6 +35,7 @@ Visual stories about the rituals, places, and people around a cup of coffee. Eac
 | Portugal · Lisbon | [Coffee on the square](coffee-scenery/lisbon-kiosks/README.md) |
 | Sweden | [Why seven?](coffee-scenery/sweden-seven-kinds/README.md) |
 | Indonesia · Yogyakarta | [Kopi joss](coffee-scenery/indonesia-kopi-joss/README.md) |
+| Mexico · Xochimilco | [Café de olla](coffee-scenery/mexico-cafe-de-olla/README.md) |
 
 ## Room for Coffee
 
@@ -103,3 +104,8 @@ Illustrated notes from *Espresso Coffee: The Science of Quality*. Each section b
 - [8.2 — Organoleptic characteristics of espresso](espresso-coffee/chapters/08_The_Cup/8.2_Organoleptic_Characteristics/README.md)
 - [8.3 — Espresso definition again](espresso-coffee/chapters/08_The_Cup/8.3_Espresso_Definition/README.md)
 - [8.4 — Espresso–milk mixes](espresso-coffee/chapters/08_The_Cup/8.4_Espresso_Milk_Mixes/README.md)
+
+### [Chapter 9 — Physiology of perception](espresso-coffee/chapters/09_Physiology_of_Perception/README.md)
+
+- [9.1 — Introduction](espresso-coffee/chapters/09_Physiology_of_Perception/9.1_Introduction/README.md)
+- [9.2 — Gustation](espresso-coffee/chapters/09_Physiology_of_Perception/9.2_Gustation/README.md)

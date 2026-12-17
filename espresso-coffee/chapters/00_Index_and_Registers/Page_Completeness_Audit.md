@@ -76,3 +76,7 @@ Reviewed 2 December 2026. Printed indices were read with macOS Vision and compos
 | [§§8.2.3–8.4, revised](../08_The_Cup/README.md) | 10 | — | All ten originals match the source index by title. The filenames give the order and the graphics carry section numbers. |
 | §§8.1–8.1.2 draft | 0 | 10 in draft | Two local draft panels. Earlier branding and missing originals remain open. |
 | §§8.1.3–8.2.2.6 | 0 | Unverified | Eight gallery entries observed. Original PNGs remain pending. |
+
+## Chapter 9 recovery update · 17 December 2026
+
+[§§9.1–9.2.5](../09_Physiology_of_Perception/README.md) · 12 of 12. Twelve unique original PNGs match printed 01/12–12/12 and the indexed source table.

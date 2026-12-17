@@ -357,6 +357,23 @@
           -7.789233
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "xochimilco-cuemanco",
+      "properties": {
+        "title": "Embarcadero Cuemanco, Xochimilco, Mexico City",
+        "description": "Representative landing on the Xochimilco canal network. The photographs and city itinerary do not identify this pier as their point of departure. Coordinates: https://mapcarta.com/W980770857<br><br><a href=\"https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/mexico-cafe-de-olla/README.md\" target=\"_blank\" rel=\"noopener\">Café de olla · Three plants, one pot</a>",
+        "marker-color": "#9e472d",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.10194,
+          19.28855
+        ]
+      }
     }
   ]
 }

@@ -1,0 +1,44 @@
+[
+  {
+    "key": "coffee",
+    "id": 255531,
+    "file": "botanical/coffee.jpg",
+    "title": "Coffea arabica - Köhler–s Medizinal-Pflanzen-189.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffea_arabica_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-189.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Coffea_arabica_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-189.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Franz Eugen Köhler",
+    "date": "1883–1914",
+    "license": "Public domain",
+    "frames": "1, 3",
+    "treatment": "The main plant was selected from the plate, the paper removed and the print contrast adjusted. The cover juxtaposes the three plants at different scales.",
+    "sha256": "613411230501e6cf61d53ea2f262442e1dc1a4bed98555febf59a70e07f0df90"
+  },
+  {
+    "key": "bark",
+    "id": 255523,
+    "file": "botanical/bark.jpg",
+    "title": "Cinnamomum verum - Köhler–s Medizinal-Pflanzen-182.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cinnamomum_verum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-182.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Cinnamomum_verum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-182.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Franz Eugen Köhler",
+    "date": "1897",
+    "license": "Public domain",
+    "frames": "1, 4",
+    "treatment": "The main plant was selected from the plate, the paper removed and the print contrast adjusted. The cover juxtaposes the three plants at different scales.",
+    "sha256": "f53176fd0f8fe52fd0feb9aed82bea0d78980e2d97929407d3b17ef29154f03f"
+  },
+  {
+    "key": "cane",
+    "id": 734209,
+    "file": "botanical/cane.jpg",
+    "title": "Saccharum officinarum Blanco1.18.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Saccharum_officinarum_Blanco1.18.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Saccharum_officinarum_Blanco1.18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "creator": "Francisco Manuel Blanco",
+    "date": "c. 1880–1883, uncertain",
+    "license": "Public domain",
+    "frames": "1, 5",
+    "treatment": "The main plant was selected from the plate, the paper removed and the print contrast adjusted. The cover juxtaposes the three plants at different scales.",
+    "sha256": "ea26406e2057507ce4980cd33c661dc80b275f7ed65820574a3b6e079119897c"
+  }
+]

@@ -31,6 +31,7 @@ Coffee stories about the places, rituals and rooms people share.
 - **Lisbon, Portugal** · [Coffee on the square](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/lisbon-kiosks/README.md)
 - **Sweden** · [Why seven?](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/sweden-seven-kinds/README.md)
 - **Yogyakarta, Indonesia** · [Kopi joss](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/indonesia-kopi-joss/README.md)
+- **Xochimilco, Mexico City, Mexico** · [Café de olla · Three plants, one pot](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/mexico-cafe-de-olla/README.md)
 
 ## Room for Coffee
 
@@ -41,3 +42,4 @@ Coffee stories about the places, rituals and rooms people share.
 - **Indian Coffee House, Thampanoor, Thiruvananthapuram, Kerala, India** · [003 · The next table is uphill](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/indian-coffee-house/README.md)
 - **A Brasileira do Chiado, Lisbon, Portugal** · [004 · A poet saves you a seat](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/a-brasileira/README.md)
 - **Confeitaria Colombo, Rua Gonçalves Dias 32, Centro, Rio de Janeiro, Brazil** · [005 · Where does the café end?](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/confeitaria-colombo/README.md)
+- **Salon de Thé ROND, The National Art Center, Tokyo, Japan** · [006 · How do you get up there?](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/salon-de-the-rond/README.md)

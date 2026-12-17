@@ -59,3 +59,8 @@ Illustrated notes from *Espresso Coffee: The Science of Quality*. Each section b
 - [8.2 — Organoleptic characteristics of espresso](chapters/08_The_Cup/8.2_Organoleptic_Characteristics/README.md)
 - [8.3 — Espresso definition again](chapters/08_The_Cup/8.3_Espresso_Definition/README.md)
 - [8.4 — Espresso–milk mixes](chapters/08_The_Cup/8.4_Espresso_Milk_Mixes/README.md)
+
+### [Chapter 9 — Physiology of perception](chapters/09_Physiology_of_Perception/README.md)
+
+- [9.1 — Introduction](chapters/09_Physiology_of_Perception/9.1_Introduction/README.md)
+- [9.2 — Gustation](chapters/09_Physiology_of_Perception/9.2_Gustation/README.md)

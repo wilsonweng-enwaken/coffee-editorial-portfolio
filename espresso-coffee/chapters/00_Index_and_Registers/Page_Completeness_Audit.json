@@ -1249,5 +1249,43 @@
       "08_The_Cup/8.4_Espresso_Milk_Mixes/Images/20261215_Revised/09_Science_of_Foam.png",
       "08_The_Cup/8.4_Espresso_Milk_Mixes/Images/20261215_Revised/10_Making_Cappuccino.png"
     ]
+  },
+  {
+    "section": "9.1–9.2.5",
+    "version": "20261216",
+    "file_count": 12,
+    "printed_total": 12,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_NUMBERED",
+    "note": "Twelve unique original PNGs match printed 01/12–12/12 and the indexed source table.",
+    "files": [
+      "09_Physiology_of_Perception/Images/20261216/01_Cover.png",
+      "09_Physiology_of_Perception/9.1_Introduction/Images/20261216/02_Flavour.png",
+      "09_Physiology_of_Perception/9.2_Gustation/Images/20261216/03_Five_Tastes.png",
+      "09_Physiology_of_Perception/9.2_Gustation/Images/20261216/04_Taste_Buds.png",
+      "09_Physiology_of_Perception/9.2_Gustation/Images/20261216/05_Papillae.png",
+      "09_Physiology_of_Perception/9.2_Gustation/Images/20261216/06_Taste_Coding.png",
+      "09_Physiology_of_Perception/9.2_Gustation/Images/20261216/07_Transduction.png",
+      "09_Physiology_of_Perception/9.2_Gustation/Images/20261216/08_Salt_and_Acid.png",
+      "09_Physiology_of_Perception/9.2_Gustation/Images/20261216/09_Sourness.png",
+      "09_Physiology_of_Perception/9.2_Gustation/Images/20261216/10_Receptors.png",
+      "09_Physiology_of_Perception/9.2_Gustation/Images/20261216/11_Tongue_Map.png",
+      "09_Physiology_of_Perception/9.2_Gustation/Images/20261216/12_PROP.png"
+    ]
   }
 ]

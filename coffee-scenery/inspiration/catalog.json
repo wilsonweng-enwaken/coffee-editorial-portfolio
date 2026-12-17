@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "repository": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio",
   "records": [
     {
@@ -1495,6 +1495,89 @@
         "coffee-scenery/indonesia-kopi-joss/panels/06_Until_your_train.png"
       ],
       "case_study": "coffee-scenery/inspiration/posts/indonesia-kopi-joss.md"
+    },
+    {
+      "id": "mexico-cafe-de-olla",
+      "repo": "mexico-cafe-de-olla",
+      "title": "Café de olla · Three plants, one pot",
+      "place": "Xochimilco, Mexico City, Mexico",
+      "date": "2026-12-17",
+      "awards": [
+        "D2004"
+      ],
+      "refs": [
+        "D2004-01",
+        "D2004-02"
+      ],
+      "daily": [
+        "george-kempster-botanical-posters"
+      ],
+      "summary": "A boat ride through Xochimilco begins a story about how coffee seeds, cinnamon bark and sugarcane come together in a clay pot.",
+      "provenance": "George Kempster’s botanical poster and Johnson Banks’ Royal Mail stamp sheet are applied design references.",
+      "applications": [
+        [
+          "1",
+          "Type and silhouette",
+          "Layer three plants behind a cutout of a painted jarrito and over the headline.",
+          "The ingredients become the opening question.",
+          "A Colonia Roma photograph and separate historical plates make up the composite."
+        ],
+        [
+          "2",
+          "Scale and pace",
+          "Let a full-bleed sunrise set the scene. Use the worker photograph as a small inset.",
+          "Readers can locate the canal setting and see a chinampa worker.",
+          "The two photographs were taken on separate visits. The breakfast itinerary comes from the city guide."
+        ],
+        [
+          "3",
+          "Repeated comparison",
+          "Align the coffee plate, the bean stamp and the cherry postmark.",
+          "A reader can connect the seed inside the cherry to the roasted bean.",
+          "The botanical plate identifies Arabica. The photographed beans have no stated origin."
+        ],
+        [
+          "4",
+          "Close observation",
+          "Use the original curl postmark to lead into the cinnamon photo.",
+          "The stick’s concentric layers show how bark rolls.",
+          "The cinnamon photograph has no confirmed species."
+        ],
+        [
+          "5",
+          "Process through objects",
+          "Place the stalk next to a condensed-juice postmark and a piloncillo photo.",
+          "Readers can follow the change from cane juice to molded sugar.",
+          "The crop shows the traditional shape. Production details come from the culinary reference."
+        ],
+        [
+          "6",
+          "Return to place",
+          "Place the largest type below the documentary photograph of a pour.",
+          "The story closes on the clay pot and the act of serving.",
+          "The documentary photo shows a separate occasion in Xochimilco."
+        ]
+      ],
+      "examples": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "frame_count": 6,
+      "provenance_status": "documented",
+      "media": "Photo adaptations and historical plates are credited individually.",
+      "panels": [
+        "coffee-scenery/mexico-cafe-de-olla/panels/01_Cafe_de_olla.png",
+        "coffee-scenery/mexico-cafe-de-olla/panels/02_Xochimilco.png",
+        "coffee-scenery/mexico-cafe-de-olla/panels/03_Cafe.png",
+        "coffee-scenery/mexico-cafe-de-olla/panels/04_Canela.png",
+        "coffee-scenery/mexico-cafe-de-olla/panels/05_Cana.png",
+        "coffee-scenery/mexico-cafe-de-olla/panels/06_La_olla.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/mexico-cafe-de-olla.md"
     }
   ],
   "daily_references": [
@@ -2068,6 +2151,25 @@
         {
           "label": "Original carousel, panel 4",
           "url": "https://www.instagram.com/p/DgDSKqZjqnh/?img_index=4"
+        }
+      ]
+    },
+    {
+      "id": "george-kempster-botanical-posters",
+      "title": "George Kempster · Selection of Japanese Inspired Posters",
+      "reviewed": "2026-12-17",
+      "creator": "George Kempster · @gk.dsn",
+      "url": "https://www.instagram.com/p/DgpyGVOCJzX/?img_index=3",
+      "observed": [
+        "The lotus interrupts oversized blue lettering.",
+        "The detailed information sits below a rule in a compact strip."
+      ],
+      "lesson": "Use a strong silhouette to interrupt the type and give fine details a consistent reading position.",
+      "limit": "The cover and plant illustrations apply the hierarchy. The studied poster artwork stays in its original location.",
+      "examples": [
+        {
+          "label": "Original poster carousel, panel 3",
+          "url": "https://www.instagram.com/p/DgpyGVOCJzX/?img_index=3"
         }
       ]
     }

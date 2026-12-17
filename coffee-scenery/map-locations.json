@@ -254,5 +254,18 @@
     "stories": [
       "indonesia-kopi-joss"
     ]
+  },
+  {
+    "id": "xochimilco-cuemanco",
+    "place": "Embarcadero Cuemanco, Xochimilco, Mexico City",
+    "label": "Xochimilco, Mexico City",
+    "coordinates": [
+      -99.10194,
+      19.28855
+    ],
+    "scope": "Representative landing on the Xochimilco canal network. The photographs and city itinerary do not identify this pier as their point of departure. Coordinates: https://mapcarta.com/W980770857",
+    "stories": [
+      "mexico-cafe-de-olla"
+    ]
   }
 ]

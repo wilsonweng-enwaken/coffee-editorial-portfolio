@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Café de olla · Three plants, one pot",
+    "detail": "A real painted jarrito from Colonia Roma sits in front of all three plants. Their silhouettes introduce the question.",
+    "file": "panels/01_Cafe_de_olla.png"
+  },
+  {
+    "title": "Xochimilco · Breakfast by boat",
+    "detail": "The misty sunrise and inset boat come from separate canal photographs. A chinampa is a cultivated plot between canals. What plants are in the coffee?",
+    "file": "panels/02_Xochimilco.png"
+  },
+  {
+    "title": "Café · The seed",
+    "detail": "White flowers and green cherries show the plant. A cutaway shows the usual pair of seeds. The photograph shows them after roasting.",
+    "file": "panels/03_Cafe.png"
+  },
+  {
+    "title": "Canela · The bark",
+    "detail": "The reader can compare the spiral postmark with the rolled end in the cinnamon photograph.",
+    "file": "panels/04_Canela.png"
+  },
+  {
+    "title": "Caña · The stalk",
+    "detail": "The drop above a sugar cone explains a step hidden in the photograph. Producers boil down pressed sugarcane juice and mold the syrup.",
+    "file": "panels/05_Cana.png"
+  },
+  {
+    "title": "La olla · The clay pot",
+    "detail": "A ladle fills a blue mug in Xochimilco. We learn what the name means and return to the breakfast that follows coffee on this particular trip.",
+    "file": "panels/06_La_olla.png"
+  }
+]

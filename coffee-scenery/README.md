@@ -36,3 +36,5 @@ Visual stories about coffee, people and place.
 - [Sweden · Why seven?](sweden-seven-kinds/README.md) — 7 frames · [design study](inspiration/posts/sweden-seven-kinds.md)
 
 - [Yogyakarta · Kopi joss](indonesia-kopi-joss/README.md) — 6 frames · [design study](inspiration/posts/indonesia-kopi-joss.md)
+
+- [Mexico City · Café de olla](mexico-cafe-de-olla/README.md) — 6 frames · [design study](inspiration/posts/mexico-cafe-de-olla.md)

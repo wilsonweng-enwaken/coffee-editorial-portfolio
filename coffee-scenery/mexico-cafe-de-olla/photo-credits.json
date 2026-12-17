@@ -1,0 +1,191 @@
+[
+  {
+    "id": "35047385",
+    "file": "photographs/mug.jpg",
+    "creator": "AlejandroLinaresGarcia",
+    "date": "2014-08-31 18:43:42",
+    "location": "Colonia Roma, Mexico City, Mexico",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:6oGastronomica19.JPG",
+    "title": "6oGastronomica19.JPG",
+    "notes": "Painted jarrito of café de olla at a food and craft festival. Two views of the same subject.",
+    "archived_dimensions": [
+      1280,
+      851
+    ],
+    "source_dimensions": [
+      6016,
+      4000
+    ],
+    "sha256": "14e9d84ee5fe162f4a0816aa5ba05be54c8b40b739732ba9ae619ec0e22ae53e",
+    "derivative_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/6oGastronomica19.JPG/1280px-6oGastronomica19.JPG",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/6oGastronomica19.JPG",
+    "key": "mug",
+    "frames": "1",
+    "treatment": "A painted cup isolated by hand from a festival photograph in Colonia Roma. Warmed clay and lifted the shadow. Composited with historical botanical plates.",
+    "graded": "graded/mug.jpg"
+  },
+  {
+    "id": "144932535",
+    "file": "photographs/dawn.jpg",
+    "creator": "Hiper zober",
+    "date": "2023-01-27 07:54:28",
+    "location": "Xochimilco, Mexico City, Mexico",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:XOCHIMILCO_AL_AMANECER.jpg",
+    "title": "XOCHIMILCO AL AMANECER.jpg",
+    "notes": "Sunrise on the canals. Independent landscape, no documented connection to a particular coffee service or boat trip.",
+    "archived_dimensions": [
+      1280,
+      960
+    ],
+    "source_dimensions": [
+      4032,
+      3024
+    ],
+    "sha256": "3de1247aaf21884e34169171cf07513efb3cf756417e02dd24db9281ba8b98bb",
+    "derivative_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/XOCHIMILCO_AL_AMANECER.jpg/1280px-XOCHIMILCO_AL_AMANECER.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/XOCHIMILCO_AL_AMANECER.jpg",
+    "key": "dawn",
+    "frames": "2",
+    "treatment": "A vertical crop of the Xochimilco sunrise. Opened the shadows and kept the copper light on the water.",
+    "graded": "graded/dawn.jpg"
+  },
+  {
+    "id": "43621906",
+    "file": "photographs/boat.jpg",
+    "creator": "Emmanuel Eslava",
+    "date": "2015-09-23",
+    "location": "Xochimilco, Mexico City, Mexico",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Trabajador_de_chinampa.JPG",
+    "title": "Trabajador de chinampa.JPG",
+    "notes": "Worker paddling a boat.",
+    "archived_dimensions": [
+      1280,
+      853
+    ],
+    "source_dimensions": [
+      1920,
+      1280
+    ],
+    "sha256": "9f79040cc3887ab110aebbc52f533c59a57b34774038d8be761c99a1236a6180",
+    "derivative_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Trabajador_de_chinampa.JPG/1280px-Trabajador_de_chinampa.JPG",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Trabajador_de_chinampa.JPG",
+    "key": "boat",
+    "frames": "2",
+    "treatment": "Cropped around a worker on the canal. A separate Xochimilco photograph, used as a postage stamp.",
+    "graded": "graded/boat.jpg"
+  },
+  {
+    "id": "41936",
+    "file": "photographs/seed.jpg",
+    "creator": "MarkSweep",
+    "date": "Unknown date",
+    "location": "Location not stated",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans.jpg",
+    "title": "Roasted coffee beans.jpg",
+    "notes": "Close view of roasted coffee beans. Ingredient study, provenance of beans unknown.",
+    "archived_dimensions": [
+      1280,
+      960
+    ],
+    "source_dimensions": [
+      1600,
+      1200
+    ],
+    "sha256": "b2405f9f12fddf06869bfcb36575b12e1303a0eb75f30eac37d80d86c4c308ca",
+    "derivative_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Roasted_coffee_beans.jpg/1280px-Roasted_coffee_beans.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Roasted_coffee_beans.jpg",
+    "key": "seed",
+    "frames": "3",
+    "treatment": "A close crop of the bean seams. Photographic stamp for the coffee illustration.",
+    "graded": "graded/seed.jpg"
+  },
+  {
+    "id": "152000324",
+    "file": "photographs/stick.jpg",
+    "creator": "Gnu-Bricoleur",
+    "date": "2024-08-29 00:05:33",
+    "location": "Location not stated",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pile_of_cinnamon_sticks.jpg",
+    "title": "Pile of cinnamon sticks.jpg",
+    "notes": "Rolled cinnamon sticks. Ingredient study only, no claim of species or origin.",
+    "archived_dimensions": [
+      1280,
+      843
+    ],
+    "source_dimensions": [
+      5648,
+      3720
+    ],
+    "sha256": "a8cf2fd8b1bb5162dad47dcda79a5bf8bf6608799e4b6729574bd72a70adaf09",
+    "derivative_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Pile_of_cinnamon_sticks.jpg/1280px-Pile_of_cinnamon_sticks.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Pile_of_cinnamon_sticks.jpg",
+    "key": "stick",
+    "frames": "4",
+    "treatment": "Isolated the rolled end in a photographic stamp. Lifted the midtones on the bark.",
+    "graded": "graded/stick.jpg"
+  },
+  {
+    "id": "26483890",
+    "file": "photographs/cone.jpg",
+    "creator": "Diógenes el Filósofo",
+    "date": "2013-06-03 22:34:39",
+    "location": "Location not stated",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Piloncillo.JPG",
+    "title": "Piloncillo.JPG",
+    "notes": "Pile of piloncillo cones. Production site unspecified.",
+    "archived_dimensions": [
+      1280,
+      1707
+    ],
+    "source_dimensions": [
+      3456,
+      4608
+    ],
+    "sha256": "fa07d4281a94fa7209fcd8303d375fcda1c9078fbf95c55bbac35ba21573aa41",
+    "derivative_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Piloncillo.JPG/1280px-Piloncillo.JPG",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Piloncillo.JPG",
+    "key": "cone",
+    "frames": "5",
+    "treatment": "The cut ends of the sugar cones fill the stamp. Warmer midtones.",
+    "graded": "graded/cone.jpg"
+  },
+  {
+    "id": "106003683",
+    "file": "photographs/pour.png",
+    "creator": "Marlocanez",
+    "date": "2020-02-09",
+    "location": "Xochimilco, Mexico City, Mexico",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:CAFE_DE_OLLA.png",
+    "title": "CAFE DE OLLA.png",
+    "notes": "Café de olla with cinnamon. A man ladles coffee from a large pot into a blue mug. No particular tour, vendor or time of day is identified.",
+    "archived_dimensions": [
+      1280,
+      853
+    ],
+    "source_dimensions": [
+      1920,
+      1280
+    ],
+    "sha256": "801d2485b6c0711d780a1ea9748732729b68ade4f6129ab27eb722274072eeed",
+    "derivative_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/CAFE_DE_OLLA.png/1280px-CAFE_DE_OLLA.png",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/CAFE_DE_OLLA.png",
+    "key": "pour",
+    "frames": "6",
+    "treatment": "Cropped around the ladle, blue mug and rising steam in Xochimilco. Opened shadows and kept the blue decoration.",
+    "graded": "graded/pour.jpg"
+  }
+]

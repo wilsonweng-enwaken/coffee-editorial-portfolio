@@ -1,0 +1,86 @@
+{
+  "id": "mexico-cafe-de-olla",
+  "date": "2026-12-17",
+  "title": "Café de olla · Three plants, one pot",
+  "dimensions": [
+    1080,
+    1350
+  ],
+  "printed_total": 6,
+  "panels": [
+    {
+      "path": "coffee-scenery/mexico-cafe-de-olla/panels/01_Cafe_de_olla.png",
+      "bytes": 1438858,
+      "sha256": "e319d50daa5bf11fea51e0bcbc223f0232e0cab9c79779e746afc30fcfb7c933",
+      "blob": "3e92a786dbb24df2b86d7048b0d2e635e7c32cff",
+      "printed_index": 1,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "coffee-scenery/mexico-cafe-de-olla/panels/02_Xochimilco.png",
+      "bytes": 1966252,
+      "sha256": "530ec73c53a9e6dcb25d4db515a45076109191b27713fef93e7e4a1179f09f11",
+      "blob": "018410b48076bfcd5a5bc42ca290487805b66773",
+      "printed_index": 2,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "coffee-scenery/mexico-cafe-de-olla/panels/03_Cafe.png",
+      "bytes": 997008,
+      "sha256": "429b21d236159daa839f722a492480cbe2469b9564b1d75963252ef0f1c83899",
+      "blob": "50dd0faf3dd609df387ad88623f975d88798d724",
+      "printed_index": 3,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "coffee-scenery/mexico-cafe-de-olla/panels/04_Canela.png",
+      "bytes": 749833,
+      "sha256": "f80024a3b69eb5fedf6fdeb5bc1fdfdb21d538b641f2d6fa8cc014eea3c8f1a5",
+      "blob": "7050c8e6a8aedae117c80d8a7d5bf346b546c54a",
+      "printed_index": 4,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "coffee-scenery/mexico-cafe-de-olla/panels/05_Cana.png",
+      "bytes": 575093,
+      "sha256": "224e714bd2bfd7e470432465f7dd29085c694c154bca647e58cd8f85ec105673",
+      "blob": "58279efd37e741a6d494383fe7c2abe1bb5495c8",
+      "printed_index": 5,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "coffee-scenery/mexico-cafe-de-olla/panels/06_La_olla.png",
+      "bytes": 1551805,
+      "sha256": "01073a2962e44baa94ee1f84b89c098d6041deb17c33d11d624bc49454536039",
+      "blob": "edd76bc08d72e94dfb544e9317e1c3f8a87d8b61",
+      "printed_index": 6,
+      "printed_total": 6,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    }
+  ],
+  "zip_sha256": "f9eaae309dae05cf494f0eb7fd784cc4f00686ac3583f831a6b67e0d9629ed6d",
+  "credits": "rights-and-credits.md"
+}
