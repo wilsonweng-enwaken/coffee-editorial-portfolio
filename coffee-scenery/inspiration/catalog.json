@@ -2,6 +2,14 @@
   "schema_version": 1,
   "updated": "2026-12-17",
   "repository": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio",
+  "website_library": {
+    "guide": "websites/README.md",
+    "catalog": "websites/catalog.json",
+    "listings": 100,
+    "distinct_names": 99,
+    "category_version": 1,
+    "reviewed": "2026-12-17"
+  },
   "records": [
     {
       "id": "uae-gahwa",

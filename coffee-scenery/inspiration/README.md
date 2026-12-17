@@ -4,6 +4,8 @@ A traceable record of how cultural stories become visual stories: **award preced
 
 [Start here / agent guide](START_HERE.md) · [Current principles](principles.md) · [49 award studies / 980 visual references](awards/README.md) · [Machine-readable catalog](catalog.json) · [Rights and future access](access-and-rights.md)
 
+[Website library · 100 listings](websites/README.md) · [Seven design questions](websites/README.md#seven-ways-into-the-archive) · [Website data](websites/catalog.json)
+
 ## Every published episode
 
 The table includes all 22 episodes currently archived. Follow a case study for source examples, visual summaries, exact panel decisions and finished images. Early attribution gaps remain explicit. Publication here means archived on GitHub; it does not assert that an Instagram post is live.

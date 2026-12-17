@@ -47,6 +47,10 @@ python3 coffee-scenery/inspiration/tools/fetch_asset.py \
   --output ./selected-cover.png
 ```
 
+## Classify references across media
+
+Use the [seven design categories](websites/README.md#seven-ways-into-the-archive) for older and new examples. Keep each source’s own group, date, exact location and credit. Classify the decision being made. Separate a proposed test or comparison from a documented influence. The [website index](websites/catalog.json) uses the same categories as the episode studies. Retain the website library pointer when extending the main catalog.
+
 ## Keep learning traceable
 
 For each new post, add its case study, daily-source study and catalog record. Link the actual winner/year/project and the source example; distinguish a winning work from a broader studio portfolio. Document the affected panel, what changed, why it helps, and what must not be inferred. Add an evaluation after feedback rather than silently rewriting history.
