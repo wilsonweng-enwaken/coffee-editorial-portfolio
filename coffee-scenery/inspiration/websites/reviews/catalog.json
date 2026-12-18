@@ -13,6 +13,34 @@
   "meaning": "Each file covers one published design revision. A comparison identifies a way to study the work. An influence requires an explicit source. Tests are proposals.",
   "records": [
     {
+      "id": "new-orleans-chicory",
+      "series": "Coffee Scenery",
+      "title": "New Orleans · What does a flower have to do with coffee?",
+      "date": "2026-12-18",
+      "reviewed": "2026-12-18",
+      "revision": 1,
+      "category_version": 1,
+      "case": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/f715d73a5e25dc082acf86ba7dd73716f0eec4b7/coffee-scenery/inspiration/posts/new-orleans-chicory.md",
+      "lesson": "The two halves of a saucer connect a blue flower and roasted chicory. A whole cup returns on panel 05 to show equal pours of brewed coffee with chicory and hot milk. The swipe joins two views of a plant. Only the cup encodes a ratio.",
+      "data": "2026-12-18-coffee-scenery-new-orleans-chicory-v1.json",
+      "guide": "2026-12-18-coffee-scenery-new-orleans-chicory-v1.md",
+      "web": [
+        {
+          "category": "C",
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Influence",
+          "evidence_url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/f715d73a5e25dc082acf86ba7dd73716f0eec4b7/coffee-scenery/inspiration/posts/new-orleans-chicory.md"
+        },
+        {
+          "category": "S",
+          "id": "W007",
+          "listing": 7,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    {
       "id": "room-for-coffee-salon-de-the-rond",
       "series": "Room for Coffee",
       "title": "How do you get up there?",
@@ -124,5 +152,5 @@
       ]
     }
   ],
-  "through": "2026-12-17"
+  "through": "2026-12-18"
 }

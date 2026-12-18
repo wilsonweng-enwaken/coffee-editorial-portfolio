@@ -6,11 +6,11 @@ Find a decision to study, then follow the original link to its selected frame. R
 
 C Color and contrast · L Layout and space · T Typography · R Pattern and rhythm · P Photography and image treatment · D Diagrams and notation · S Sequence and pacing
 
-26 examples · Updated 2026-12-17
+26 examples · Updated 2026-12-18
 
 ## [George Kempster · Selection of Japanese Inspired Posters](https://www.instagram.com/p/DgpyGVOCJzX/?img_index=3)
 
-George Kempster · @gk.dsn · Panel 3 · lotus poster, opening seven panels reviewed · Reviewed 2026-12-17
+George Kempster · @gk.dsn · Panel 3 · lotus poster, opening seven panels reviewed · Reviewed 2026-12-18
 
 **Typography · Photography and image treatment**
 
@@ -19,6 +19,8 @@ The lotus crosses the blue title. A narrow bilingual line and paired dots stay n
 **Try it**  At thumbnail size, can readers name both the flower and the title?
 
 The exact typeface and original botanical image source are unverified. [Documented case · Café de olla · Three plants, one pot](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/posts/mexico-cafe-de-olla.md)
+
+[Also applied · New Orleans · Chicory](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/posts/new-orleans-chicory.md) · 2026-12-18 · A cap and a bud each overlap a title. Check that readers can still read the city and plant names at phone width.
 
 ## [A photograph that breaks the frame](https://www.instagram.com/p/DgF2IjsI_VC/?img_index=4)
 

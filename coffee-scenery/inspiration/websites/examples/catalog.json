@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "categories": {
     "C": "Color and contrast",
     "L": "Layout and space",
@@ -395,7 +395,7 @@
       "creator": "George Kempster · @gk.dsn",
       "url": "https://www.instagram.com/p/DgpyGVOCJzX/?img_index=3",
       "published": "2026-12-07",
-      "reviewed": "2026-12-17",
+      "reviewed": "2026-12-18",
       "locator": "Panel 3 · lotus poster, opening seven panels reviewed",
       "primary": "T",
       "secondary": "P",
@@ -409,7 +409,24 @@
       "format": "Post",
       "relationship": "Documented case",
       "study": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/posts/mexico-cafe-de-olla.md",
-      "study_name": "Café de olla · Three plants, one pot"
+      "study_name": "Café de olla · Three plants, one pot",
+      "additional_studies": [
+        {
+          "application": "new-orleans-chicory",
+          "study": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/posts/new-orleans-chicory.md",
+          "study_name": "New Orleans · Chicory",
+          "used": "2026-12-18",
+          "panels": [
+            1,
+            2
+          ],
+          "decision": "A cap and a bud each overlap a title. Check that readers can still read the city and plant names at phone width."
+        }
+      ],
+      "review_dates": [
+        "2026-12-17",
+        "2026-12-18"
+      ]
     },
     {
       "name": "A wall of prints",

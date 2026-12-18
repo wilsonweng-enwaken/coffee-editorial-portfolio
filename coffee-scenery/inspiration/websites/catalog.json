@@ -2261,5 +2261,28 @@
       "date": "2026-12-17",
       "compare": "santos"
     }
+  ],
+  "review_index": "reviews/catalog.json",
+  "examples_index": "examples/catalog.json",
+  "application_updates": [
+    {
+      "date": "2026-12-18",
+      "id": "new-orleans-chicory",
+      "study": "reviews/2026-12-18-coffee-scenery-new-orleans-chicory-v1.json",
+      "references": [
+        {
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Influence",
+          "scope": "Color in context, not a copied palette."
+        },
+        {
+          "id": "W007",
+          "listing": 7,
+          "relationship": "Comparison",
+          "scope": "What still communicates when the transition stops?"
+        }
+      ]
+    }
   ]
 }

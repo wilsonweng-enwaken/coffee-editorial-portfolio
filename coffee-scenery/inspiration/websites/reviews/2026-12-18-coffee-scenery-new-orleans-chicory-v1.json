@@ -1,0 +1,177 @@
+{
+  "id": "new-orleans-chicory",
+  "series": "Coffee Scenery",
+  "title": "New Orleans · What does a flower have to do with coffee?",
+  "place": "New Orleans, Louisiana, USA",
+  "date": "2026-12-18",
+  "reviewed": "2026-12-18",
+  "revision": 1,
+  "category_version": 1,
+  "case": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/f715d73a5e25dc082acf86ba7dd73716f0eec4b7/coffee-scenery/inspiration/posts/new-orleans-chicory.md",
+  "gallery": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/f715d73a5e25dc082acf86ba7dd73716f0eec4b7/coffee-scenery/new-orleans-chicory/README.md",
+  "artwork": [
+    {
+      "panel": 1,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/f715d73a5e25dc082acf86ba7dd73716f0eec4b7/coffee-scenery/new-orleans-chicory/panels/01_New_Orleans.png",
+      "sha256": "95908e48141e8d4e2bafc7fc2bb864d9c922594a098479910adfa886a660f85c"
+    },
+    {
+      "panel": 2,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/f715d73a5e25dc082acf86ba7dd73716f0eec4b7/coffee-scenery/new-orleans-chicory/panels/02_The_flower.png",
+      "sha256": "48c2e18f17bacd3e8025d63a34811153728237cd23c5e62a27e0a82825cd1735"
+    },
+    {
+      "panel": 3,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/f715d73a5e25dc082acf86ba7dd73716f0eec4b7/coffee-scenery/new-orleans-chicory/panels/03_The_root.png",
+      "sha256": "7be4840b3e4cdbae38dcb77e55697628bb219c737e60dd1bec76c784840862a9"
+    },
+    {
+      "panel": 4,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/f715d73a5e25dc082acf86ba7dd73716f0eec4b7/coffee-scenery/new-orleans-chicory/panels/04_The_blockade.png",
+      "sha256": "e5bb89ac79e705bc02e3a2b09267134568c98f04abdd4ddb89c134b5934a570b"
+    },
+    {
+      "panel": 5,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/f715d73a5e25dc082acf86ba7dd73716f0eec4b7/coffee-scenery/new-orleans-chicory/panels/05_Cafe_au_lait.png",
+      "sha256": "0d6e7a3b54de1346b45aa022f6f259e9a7c908a0f9b140a3f631445e26556bd2"
+    },
+    {
+      "panel": 6,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/f715d73a5e25dc082acf86ba7dd73716f0eec4b7/coffee-scenery/new-orleans-chicory/panels/06_The_beignet.png",
+      "sha256": "2cbf4ded4a2e89f1fd284c139640f6ce94ff8483eeba665ced404c061e8ffe77"
+    }
+  ],
+  "references": [
+    {
+      "name": "George Kempster · @gk.dsn · Selection of Japanese Inspired Posters · panel 3",
+      "url": "https://www.instagram.com/p/DgpyGVOCJzX/?img_index=3"
+    },
+    {
+      "name": "Matt Dent · D&AD · UK Definitive Circulating Coinage – New Reverse Designs",
+      "url": "https://www.dandad.org/work/d-ad-awards-archive/uk-definitive-circulating-coinage-new-reverse-designs"
+    },
+    {
+      "name": "Happy Hues · W034 · palette in context",
+      "url": "https://www.happyhues.co/"
+    }
+  ],
+  "question": "How can a reader see what a blue flower has to do with a cup at the French Market?",
+  "lesson": "The two halves of a saucer connect a blue flower and roasted chicory. A whole cup returns on panel 05 to show equal pours of brewed coffee with chicory and hot milk. The swipe joins two views of a plant. Only the cup encodes a ratio.",
+  "limit": "The four New Orleans photographs depict separate occasions. The plant images are identification studies. The volume ratio is specific to the named stand. The typesetting, overlap and printed order were inspected on the six finished panels. The proposed reader tests have no recorded results.",
+  "categories": {
+    "C": {
+      "panels": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "Green comes from the striped awning. The little blue flower on the cover becomes a photograph and then the field behind the milk diagram.",
+      "benefit": "The reader recognizes the plant even when the scene changes to a coffee counter.",
+      "test": "Check the question against the waiter’s apron at 360 pixels wide. The last words should stay legible.",
+      "web": [
+        {
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Influence",
+          "evidence_url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/f715d73a5e25dc082acf86ba7dd73716f0eec4b7/coffee-scenery/inspiration/posts/new-orleans-chicory.md"
+        }
+      ]
+    },
+    "L": {
+      "panels": [
+        1,
+        2
+      ],
+      "evidence": "Visual reading",
+      "decision": "Linus Noel’s cap rises in front of the city name. On the next page a bud cuts into the foot of the title. Both identify the subject before the caption.",
+      "benefit": "The viewer sees the place and the person immediately and carries that recognition over to the plant.",
+      "test": "Mask the edges of the title. Can a reader still name the city immediately?",
+      "web": []
+    },
+    "T": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "SignPainter sets the city and breakfast headings, Bodoni 72 names the plant and drink, Helvetica Neue carries the story and Menlo dates the plates.",
+      "benefit": "Readers can distinguish a new subject, a line of explanation and an illustration credit at a glance.",
+      "test": "Test the descending g in both script headings. It needs to clear the sentence below.",
+      "web": []
+    },
+    "R": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "The waiter’s striped background returns on the building, then as the green and cream edge above the last caption. The saucer returns as a cup.",
+      "benefit": "Repeat viewing connects the awning outside the building to the table at the end.",
+      "test": "Hide the border on the last frame. Does the return to the street feel weaker?",
+      "web": []
+    },
+    "P": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "The cap, cups, sugar and working hands stay visible. A light grade connects four New Orleans pictures. The plant studies are separated from the local scenes.",
+      "benefit": "Readers can see how the stand works and distinguish the outside ingredient studies from a visit to New Orleans.",
+      "test": "Hide the credits and ask which two frames show ingredient studies. If readers place the flower or granules at the stand, clarify their origin beside the images.",
+      "web": []
+    },
+    "D": {
+      "panels": [
+        5
+      ],
+      "evidence": "Documented",
+      "decision": "The cup has two equal areas, two fraction labels and a keyed legend. Café du Monde specifies equal volumes of brewed coffee with chicory and hot milk.",
+      "benefit": "The fractions and words together clarify which two liquids account for the halves.",
+      "test": "Ask a first-time reader what gets poured in equal volumes. An answer about dry ingredients would signal a failed diagram.",
+      "web": []
+    },
+    "S": {
+      "panels": [
+        2,
+        3,
+        4
+      ],
+      "evidence": "Documented",
+      "decision": "The two sides of a saucer join on the swipe from flower to roasted root. A historical question sends the reader back to the market, then to the table. Compare the three separate plant frames in Mexico City with the single plant seen twice here.",
+      "benefit": "The edge of one picture points to the next. Either page can still be read alone.",
+      "test": "View 02 and 03 individually and together. The swipe should reward attention even if the platform inserts a gap.",
+      "web": [
+        {
+          "id": "W007",
+          "listing": 7,
+          "relationship": "Comparison"
+        }
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "id": "ig-DgOAD5eGluH",
+      "url": "https://www.instagram.com/p/DgOAD5eGluH/?img_index=5",
+      "category": "D",
+      "panel": 5,
+      "relationship": "Comparison"
+    }
+  ]
+}

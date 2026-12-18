@@ -66,3 +66,7 @@ Add a dated review for each completed design or substantive revision. Keep the p
 For each new post, add its case study, daily-source study and catalog record. Link the actual winner/year/project and the source example; distinguish a winning work from a broader studio portfolio. Document the affected panel, what changed, why it helps, and what must not be inferred. Add an evaluation after feedback rather than silently rewriting history.
 
 Update the current principles only when supported by a user decision or a documented lesson. Keep a date and reason. Missing attribution remains an explicit gap. The archive is the shared reference; each new agent remains responsible for evaluating its own result.
+
+### One reference, two uses · 18 December 2026
+
+Start at [poster 3](daily/george-kempster-botanical-posters.md). Compare the three ingredient stamps in [Mexico City](posts/mexico-cafe-de-olla.md) with the joined saucer in [New Orleans](posts/new-orleans-chicory.md). The [review](websites/reviews/2026-12-18-coffee-scenery-new-orleans-chicory-v1.md) records how Happy Hues informed the color check. W007 is a later comparison. The examples index keeps one source ID and links to both cases through the original study and additional_studies.

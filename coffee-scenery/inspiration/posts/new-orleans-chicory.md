@@ -30,3 +30,5 @@ Panel 03 composition and its use above include Phil’enCorse’s [roasted chico
 | [6 · Who adds the sugar?](../../new-orleans-chicory/panels/06_The_beignet.png) | Repeat the striped border and bring the blue flower back beside the beignet. | Readers can compare two serving customs at the breakfast table. | The photograph shows Café du Monde. Morning Call is described in text. |
 
 **Try it**  Read panels 02 and 03 separately, then side by side. Can someone name the part used in coffee in either view? Test panel 05 separately by asking which liquids make up the two halves.
+
+[Seven design checks](../websites/reviews/2026-12-18-coffee-scenery-new-orleans-chicory-v1.md) · [Study the reference](../websites/examples/README.md)

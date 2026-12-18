@@ -8,6 +8,12 @@ C Color and contrast · L Layout and space · T Typography · R Pattern and rhyt
 
 ## Finished work
 
+### [New Orleans · What does a flower have to do with coffee?](2026-12-18-coffee-scenery-new-orleans-chicory-v1.md)
+
+Coffee Scenery · 2026-12-18 · Reviewed 2026-12-18 · v1 · [Data](2026-12-18-coffee-scenery-new-orleans-chicory-v1.json)
+
+The two halves of a saucer connect a blue flower and roasted chicory. A whole cup returns on panel 05 to show equal pours of brewed coffee with chicory and hot milk. The swipe joins two views of a plant. Only the cup encodes a ratio.
+
 ### [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md)
 
 Room for Coffee · 2026-12-16 · Reviewed 2026-12-17 · v1 · [Data](2026-12-17-room-for-coffee-salon-de-the-rond-v1.json)
@@ -28,8 +34,9 @@ Keep the question in the same place on each ingredient page. Let a change in the
 
 ## Look up a website
 
+- [UI Movement](https://rocketgems.com/blog/goodbye-uimovement/) · W007 / 7 · [New Orleans · What does a flower have to do with coffee?](2026-12-18-coffee-scenery-new-orleans-chicory-v1.md)
 - [Typewolf](https://www.typewolf.com/) · W024 / 24 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md) · [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md)
-- [Happy Hues](https://www.happyhues.co/) · W034 / 34 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md) · [One coffee, three ceilings.](2026-12-17-room-for-coffee-caffe-florian-v1.md)
+- [Happy Hues](https://www.happyhues.co/) · W034 / 34 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md) · [One coffee, three ceilings.](2026-12-17-room-for-coffee-caffe-florian-v1.md) · [New Orleans · What does a flower have to do with coffee?](2026-12-18-coffee-scenery-new-orleans-chicory-v1.md)
 - [UI Colors](https://uicolors.app/) · W039 / 39 · [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md)
 - [Angle.sh](https://angle.sh/) · W043 / 43 · [One coffee, three ceilings.](2026-12-17-room-for-coffee-caffe-florian-v1.md)
 - [Blush](https://docs.blush.design/) · W059 / 59 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md)

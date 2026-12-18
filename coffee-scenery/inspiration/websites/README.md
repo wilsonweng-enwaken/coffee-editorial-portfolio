@@ -246,3 +246,9 @@ Names link to resources or historical accounts. The evidence column opens the su
 **Choosing between neighbors.** Position within a screen belongs to L. Order across screens belongs to S. A repeating shape belongs to R. A shape that stands for a quantity belongs to D. A photograph’s light and crop belong to P. The contrast that makes a label readable over it belongs to C.
 
 **Source trail.** The category names follow the seven questions used in 22 Coffee Scenery editions through 17 December 2026. This guide adds portable keys, aliases and suggested tests. Preserve the collection and its pointers when extending the [episode catalog](../catalog.json). Artwork stays with its owners.
+
+## 18 December 2026 · When a circle changes meaning
+
+In [New Orleans](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/posts/new-orleans-chicory.md), **S · Sequence** joins the blue flower and the roasted root across frames 02–03. The rim is a visual connection. On 05, **D · Diagrams** uses a whole cup with two labelled halves to express equal volumes. Try hiding the fractions. Can a reader still distinguish a comparison of forms from a recipe? Reserve “continuous swipe” for S when seeing the next frame changes the meaning. A repeated border that simply keeps time belongs to R.
+
+[Review the seven decisions](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/websites/reviews/2026-12-18-coffee-scenery-new-orleans-chicory-v1.md) · Category version 1 retained.
