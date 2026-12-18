@@ -1287,5 +1287,45 @@
       "09_Physiology_of_Perception/9.2_Gustation/Images/20261216/11_Tongue_Map.png",
       "09_Physiology_of_Perception/9.2_Gustation/Images/20261216/12_PROP.png"
     ]
+  },
+  {
+    "section": "9.3",
+    "version": "20261218",
+    "file_count": 0,
+    "printed_total": 12,
+    "unique_printed_indices": [],
+    "missing_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "duplicate_indices": [],
+    "status": "SOURCE_PREVIEWS_ONLY",
+    "note": "All twelve numbered previews were inspected in the source viewer. The original PNGs are pending. No previews or book photographs are included in the image count.",
+    "files": [],
+    "source_preview_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "source_preview_duplicates": []
   }
 ]

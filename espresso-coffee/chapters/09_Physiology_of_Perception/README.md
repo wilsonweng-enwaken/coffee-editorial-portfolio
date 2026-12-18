@@ -4,6 +4,7 @@ Twelve original panels follow taste from the first sip through taste buds, ion c
 
 - [9.1 — Introduction](9.1_Introduction/README.md)
 - [9.2 — Gustation](9.2_Gustation/README.md)
+- [9.3 — Olfaction](9.3_Olfaction/README.md) · Caption and source notes available. Artwork pending.
 
 <img src="Images/20261216/01_Cover.png" width="520" alt="Cover, How do we taste espresso?">
 

@@ -2,7 +2,7 @@
 
 Coffee stories about the places, rituals and rooms people share.
 
-[![World map of Coffee Scenery and Room for Coffee. Select to open the interactive map.](story-map.svg)](https://cdn.jsdelivr.net/gh/wilsonweng-enwaken/coffee-editorial-portfolio@main/coffee-atlas/story-map.svg)
+[![World map of Coffee Scenery and Room for Coffee. Select to open the interactive map.](story-map.svg)](https://raw.githubusercontent.com/wilsonweng-enwaken/coffee-editorial-portfolio/main/coffee-atlas/story-map.svg)
 
 [Open the interactive map](https://raw.githubusercontent.com/wilsonweng-enwaken/coffee-editorial-portfolio/main/coffee-atlas/story-map.svg) and select a pin or label to read its story. Use **Both**, **Coffee Scenery**, or **Room for Coffee** to filter the map. Green circles mark Coffee Scenery and terracotta squares mark Room for Coffee. Broad locations use representative positions. [CDN copy](https://cdn.jsdelivr.net/gh/wilsonweng-enwaken/coffee-editorial-portfolio@main/coffee-atlas/story-map.svg)
 
@@ -32,6 +32,7 @@ Coffee stories about the places, rituals and rooms people share.
 - **Sweden** · [Why seven?](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/sweden-seven-kinds/README.md)
 - **Yogyakarta, Indonesia** · [Kopi joss](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/indonesia-kopi-joss/README.md)
 - **Xochimilco, Mexico City, Mexico** · [Café de olla · Three plants, one pot](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/mexico-cafe-de-olla/README.md)
+- **New Orleans, Louisiana, USA** · [What does a flower have to do with coffee?](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/new-orleans-chicory/README.md)
 
 ## Room for Coffee
 

@@ -1,0 +1,84 @@
+{
+  "id": "new-orleans-chicory",
+  "title": "New Orleans · What does a flower have to do with coffee?",
+  "date": "2026-12-18",
+  "format": "Carousel",
+  "frame_count": 6,
+  "panels": [
+    {
+      "path": "coffee-scenery/new-orleans-chicory/panels/01_New_Orleans.png",
+      "size": 1760219,
+      "sha": "077327cb8c1bd3077c9f5acd0243751ea63c9570",
+      "sha256": "95908e48141e8d4e2bafc7fc2bb864d9c922594a098479910adfa886a660f85c",
+      "printed_index": 1,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "What does a flower have to do with coffee?"
+    },
+    {
+      "path": "coffee-scenery/new-orleans-chicory/panels/02_The_flower.png",
+      "size": 1263324,
+      "sha": "baa15909fca784b21334ef00bad47f654d029128",
+      "sha256": "48c2e18f17bacd3e8025d63a34811153728237cd23c5e62a27e0a82825cd1735",
+      "printed_index": 2,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "Chicory"
+    },
+    {
+      "path": "coffee-scenery/new-orleans-chicory/panels/03_The_root.png",
+      "size": 1315939,
+      "sha": "bbeed2ace4821d0b9c3220783b0fde1903764d87",
+      "sha256": "7be4840b3e4cdbae38dcb77e55697628bb219c737e60dd1bec76c784840862a9",
+      "printed_index": 3,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "The root"
+    },
+    {
+      "path": "coffee-scenery/new-orleans-chicory/panels/04_The_blockade.png",
+      "size": 1837816,
+      "sha": "960f1a22cea7861f873b436e9c49094fb0a6189a",
+      "sha256": "e5bb89ac79e705bc02e3a2b09267134568c98f04abdd4ddb89c134b5934a570b",
+      "printed_index": 4,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "Making coffee last"
+    },
+    {
+      "path": "coffee-scenery/new-orleans-chicory/panels/05_Cafe_au_lait.png",
+      "size": 1362775,
+      "sha": "dd27e314c52758842062ce834d61c949a0bc7ac4",
+      "sha256": "0d6e7a3b54de1346b45aa022f6f259e9a7c908a0f9b140a3f631445e26556bd2",
+      "printed_index": 5,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "Café au lait"
+    },
+    {
+      "path": "coffee-scenery/new-orleans-chicory/panels/06_The_beignet.png",
+      "size": 2199274,
+      "sha": "a19835b0728fe360d826d7944fe83633eb2cf4ab",
+      "sha256": "2cbf4ded4a2e89f1fd284c139640f6ce94ff8483eeba665ced404c061e8ffe77",
+      "printed_index": 6,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "And a beignet."
+    }
+  ],
+  "credits": [
+    "rights-and-credits.md",
+    "photo-credits.json",
+    "botanical-credits.json"
+  ],
+  "caption": "caption.txt",
+  "alt_text": "alt-text.txt",
+  "sources": "design-notes.md",
+  "paired_view": "swipe-study.jpg"
+}

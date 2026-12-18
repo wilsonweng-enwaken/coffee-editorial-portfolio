@@ -80,3 +80,7 @@ Reviewed 2 December 2026. Printed indices were read with macOS Vision and compos
 ## Chapter 9 recovery update · 17 December 2026
 
 [§§9.1–9.2.5](../09_Physiology_of_Perception/README.md) · 12 of 12. Twelve unique original PNGs match printed 01/12–12/12 and the indexed source table.
+
+## 18 December 2026 · [§9.3 Olfaction](../09_Physiology_of_Perception/9.3_Olfaction/README.md)
+
+All twelve numbered previews were inspected in the source viewer. The original PNGs are pending. No previews or book photographs are included in the image count.

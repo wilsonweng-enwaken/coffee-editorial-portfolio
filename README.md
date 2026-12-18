@@ -36,6 +36,7 @@ Visual stories about the rituals, places, and people around a cup of coffee. Eac
 | Sweden | [Why seven?](coffee-scenery/sweden-seven-kinds/README.md) |
 | Indonesia · Yogyakarta | [Kopi joss](coffee-scenery/indonesia-kopi-joss/README.md) |
 | Mexico · Xochimilco | [Café de olla](coffee-scenery/mexico-cafe-de-olla/README.md) |
+| United States · New Orleans | [What does a flower have to do with coffee?](coffee-scenery/new-orleans-chicory/README.md) |
 
 ## Room for Coffee
 
@@ -109,3 +110,4 @@ Illustrated notes from *Espresso Coffee: The Science of Quality*. Each section b
 
 - [9.1 — Introduction](espresso-coffee/chapters/09_Physiology_of_Perception/9.1_Introduction/README.md)
 - [9.2 — Gustation](espresso-coffee/chapters/09_Physiology_of_Perception/9.2_Gustation/README.md)
+- [9.3 — Olfaction](espresso-coffee/chapters/09_Physiology_of_Perception/9.3_Olfaction/README.md) · Caption and source notes available. Artwork pending.

@@ -8,7 +8,7 @@ A traceable record of how cultural stories become visual stories: **award preced
 
 ## Every published episode
 
-The table includes all 22 episodes currently archived. Follow a case study for source examples, visual summaries, exact panel decisions and finished images. Early attribution gaps remain explicit. Publication here means archived on GitHub; it does not assert that an Instagram post is live.
+The table includes all 23 episodes currently archived. Follow a case study for source examples, visual summaries, exact panel decisions and finished images. Early attribution gaps remain explicit. Publication here means archived on GitHub; it does not assert that an Instagram post is live.
 
 | Episode / case study | 1 · Award winner | 2 · Daily reference | 3 · Application |
 |---|---|---|---|
@@ -34,6 +34,7 @@ The table includes all 22 episodes currently archived. Follow a case study for s
 | [Sweden · Why seven?](posts/sweden-seven-kinds.md) | [The Guardian · 2006](awards/D2006.md) | [The Design Chutney · grid systems](daily/sweden-seven-kinds-grid-study.md) | Use a five-column comparison for the count and a radial grid for the assorted cookies. |
 | [Yogyakarta · Kopi joss](posts/indonesia-kopi-joss.md) | [Film4 Idents · 2015](awards/D2015A.md) | [Arte Collective · poster wall](daily/arte-collective-poster-wall.md) | Carry the same street or train photograph across a deliberate swipe. |
 | [Mexico City · Café de olla](posts/mexico-cafe-de-olla.md) | [Johnson Banks · 2004](awards/D2004.md) | [George Kempster · botanical posters](daily/george-kempster-botanical-posters.md) | Pair a silhouette and photographic stamp so each plant can be matched to an ingredient. |
+| [New Orleans · Chicory](posts/new-orleans-chicory.md) | [Matt Dent · 2009](awards/D2009.md) | [George Kempster · poster 3](daily/george-kempster-botanical-posters.md) | Pair a flower and its roasted root across a swipe, then use a whole cup to show equal pours. |
 
 ## Three paths into the archive
 

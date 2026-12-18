@@ -374,6 +374,23 @@
           19.28855
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "new-orleans",
+      "properties": {
+        "title": "New Orleans",
+        "description": "Café du Monde, French Market, New Orleans, Louisiana. Site marker for the stand. Coordinates https://mapcarta.com/N3362351943<br><br><a href=\"https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/new-orleans-chicory/README.md\" target=\"_blank\" rel=\"noopener\">What does a flower have to do with coffee?</a>",
+        "marker-color": "#9e472d",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.06185,
+          29.95756
+        ]
+      }
     }
   ]
 }

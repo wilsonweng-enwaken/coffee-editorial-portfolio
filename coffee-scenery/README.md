@@ -7,7 +7,7 @@ Visual stories about coffee, people and place.
 <!-- coffee-scenery-map:start -->
 ## Explore the map
 
-[![World map showing the places covered by Coffee Scenery. Select to open the interactive map.](story-map.svg)](https://cdn.jsdelivr.net/gh/wilsonweng-enwaken/coffee-editorial-portfolio@main/coffee-scenery/story-map.svg)
+[![World map showing the places covered by Coffee Scenery. Select to open the interactive map.](story-map.svg)](https://raw.githubusercontent.com/wilsonweng-enwaken/coffee-editorial-portfolio/main/coffee-scenery/story-map.svg)
 
 [Open the interactive map](https://raw.githubusercontent.com/wilsonweng-enwaken/coffee-editorial-portfolio/main/coffee-scenery/story-map.svg) and select a pin to read its story. [CDN copy](https://cdn.jsdelivr.net/gh/wilsonweng-enwaken/coffee-editorial-portfolio@main/coffee-scenery/story-map.svg) · [Browse stories by title](#stories).
 <!-- coffee-scenery-map:end -->
@@ -38,3 +38,5 @@ Visual stories about coffee, people and place.
 - [Yogyakarta · Kopi joss](indonesia-kopi-joss/README.md) — 6 frames · [design study](inspiration/posts/indonesia-kopi-joss.md)
 
 - [Mexico City · Café de olla](mexico-cafe-de-olla/README.md) — 6 frames · [design study](inspiration/posts/mexico-cafe-de-olla.md)
+
+- [New Orleans · What does a flower have to do with coffee?](new-orleans-chicory/README.md) — 6 frames · [design study](inspiration/posts/new-orleans-chicory.md)

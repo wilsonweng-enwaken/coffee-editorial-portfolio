@@ -249,7 +249,7 @@ def main():
         PORTFOLIO / "coffee-atlas/story-map.svg": draw_map("Coffee Atlas", scenery_pins + room_pins, stories, base),
         PORTFOLIO / "coffee-atlas/README.md": (
             "# Coffee Atlas\n\nCoffee stories about the places, rituals and rooms people share.\n\n"
-            f"[![World map of Coffee Scenery and Room for Coffee. Select to open the interactive map.](story-map.svg)]({ATLAS_MAP})\n\n"
+            f"[![World map of Coffee Scenery and Room for Coffee. Select to open the interactive map.](story-map.svg)]({DIRECT_ATLAS_MAP})\n\n"
             f"[Open the interactive map]({DIRECT_ATLAS_MAP}) and select a pin or label to read its story. "
             "Use **Both**, **Coffee Scenery**, or **Room for Coffee** to filter the map. "
             "Green circles mark Coffee Scenery and terracotta squares mark Room for Coffee. "

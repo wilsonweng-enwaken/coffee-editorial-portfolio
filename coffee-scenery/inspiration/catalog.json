@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "repository": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio",
   "website_library": {
     "guide": "websites/README.md",
@@ -1591,6 +1591,88 @@
         "coffee-scenery/mexico-cafe-de-olla/panels/06_La_olla.png"
       ],
       "case_study": "coffee-scenery/inspiration/posts/mexico-cafe-de-olla.md"
+    },
+    {
+      "id": "new-orleans-chicory",
+      "repo": "new-orleans-chicory",
+      "title": "What does a flower have to do with coffee?",
+      "place": "New Orleans, Louisiana, USA",
+      "date": "2026-12-18",
+      "awards": [
+        "D2009"
+      ],
+      "refs": [
+        "D2009-01"
+      ],
+      "daily": [
+        "george-kempster-botanical-posters"
+      ],
+      "summary": "From the French Market to the chicory root and back for café au lait and beignets.",
+      "provenance": "The production study identifies George Kempster’s third poster, Matt Dent’s coin reverses and the Happy Hues color check.",
+      "applications": [
+        [
+          "1",
+          "The waiter’s cap",
+          "Let the paper cap cross the city name. The tiny blue flower sits beside the question.",
+          "The reader meets Linus Noel before the story turns to a plant.",
+          "The portrait has a broad archival date range."
+        ],
+        [
+          "2",
+          "Find the flower",
+          "Place Thomé’s illustrated stem against the title and a photograph inside half a saucer.",
+          "The bud points readers from a name to the blue petals.",
+          "The photograph has no confirmed connection to the café."
+        ],
+        [
+          "3",
+          "Follow the rim",
+          "Complete the saucer with roasted granules beside the historical root engraving.",
+          "A swipe shows which part of chicory goes into the coffee.",
+          "The two botanical drawings use different scales."
+        ],
+        [
+          "4",
+          "Return to the market",
+          "Repeat the awning stripes in the divider below the street scene. Label the photograph 2026.",
+          "A present-day view helps locate the story about a wartime shortage.",
+          "The picture documents the market today. Chicory blends existed earlier in Europe."
+        ],
+        [
+          "5",
+          "Measure the pour",
+          "Fill two halves of a cup and name the two liquids beside the working counter.",
+          "The diagram explains the equal volumes of brewed coffee with chicory and hot milk.",
+          "This is the house recipe for hot café au lait. The dry blend is unspecified."
+        ],
+        [
+          "6",
+          "Who adds the sugar?",
+          "Repeat the striped border and bring the blue flower back beside the beignet.",
+          "Readers can compare two serving customs at the breakfast table.",
+          "The photograph shows Café du Monde. Morning Call is described in text."
+        ]
+      ],
+      "examples": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "frame_count": 6,
+      "provenance_status": "documented",
+      "media": "Four local scenes, two ingredient photographs, historical botanical plates and original diagrams. See credits for individual terms.",
+      "panels": [
+        "coffee-scenery/new-orleans-chicory/panels/01_New_Orleans.png",
+        "coffee-scenery/new-orleans-chicory/panels/02_The_flower.png",
+        "coffee-scenery/new-orleans-chicory/panels/03_The_root.png",
+        "coffee-scenery/new-orleans-chicory/panels/04_The_blockade.png",
+        "coffee-scenery/new-orleans-chicory/panels/05_Cafe_au_lait.png",
+        "coffee-scenery/new-orleans-chicory/panels/06_The_beignet.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/new-orleans-chicory.md"
     }
   ],
   "daily_references": [
@@ -2184,6 +2266,10 @@
           "label": "Original poster carousel, panel 3",
           "url": "https://www.instagram.com/p/DgpyGVOCJzX/?img_index=3"
         }
+      ],
+      "applications": [
+        "mexico-cafe-de-olla",
+        "new-orleans-chicory"
       ]
     }
   ],

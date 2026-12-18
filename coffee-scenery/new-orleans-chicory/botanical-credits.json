@@ -1,0 +1,36 @@
+[
+  {
+    "key": "plateB",
+    "frames": "02",
+    "title": "Cichorium intybus var intybus clean no-description",
+    "creator": "Otto Wilhelm Thomé. Digital edition credited to Alice Chodura (Oceancetaceen).",
+    "date": "1905",
+    "location": "Gera, Germany (publication)",
+    "treatment": "Removed the white background and layered the flowering stem in front of the title.",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Cichorium_intybus_var_intybus_clean_no-description.jpg",
+    "notes": "Flora von Deutschland, Österreich und der Schweiz, vol. 4, pl. 603. The digitally prepared 2015 version shows flowering stems and an abbreviated lower root.",
+    "width": 960,
+    "height": 1504,
+    "sha256": "086425821383b756a4a8fe45a7860c4fac004d06abaaa1a0c1392dc9724cd94c",
+    "reviewed": "2026-12-18"
+  },
+  {
+    "key": "plateF",
+    "frames": "03",
+    "title": "Cichorium intybus var sativum",
+    "creator": "Vilmorin-Andrieux. Digital edition credited to Alice Chodura (Oceancetaceen).",
+    "date": "1920",
+    "location": "New York, USA (publication)",
+    "treatment": "Removed the original scale caption and paper background. Placed the illustration beside the roasted root.",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Cichorium_intybus_var_sativum.jpg",
+    "notes": "Brunswick Chicory, The Vegetable Garden, English 3rd ed., p. 246. Cultivated chicory root. Original 1/3 size caption applies to the book, not a resized screen. Digital version dated 2011.",
+    "width": 960,
+    "height": 1244,
+    "sha256": "4b9317fca4674b67be2e2c8dfc4766fe2061c6ac83c834854a9451a24f1e7b04",
+    "reviewed": "2026-12-18"
+  }
+]

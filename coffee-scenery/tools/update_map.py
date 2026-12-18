@@ -37,7 +37,8 @@ LABEL_OFFSETS = {
     "ethiopia": (-12, 6),
     "costa-rica": (-12, 16),
     "singapore": (12, 19),
-    "little-havana": (-12, -7),
+    "little-havana": (12, -5),
+    "new-orleans": (-14, -18),
 }
 
 
@@ -197,7 +198,7 @@ def main():
     block = f"""{BEGIN}
 ## Explore the map
 
-[![World map showing the places covered by Coffee Scenery. Select to open the interactive map.](story-map.svg)]({MAP_URL})
+[![World map showing the places covered by Coffee Scenery. Select to open the interactive map.](story-map.svg)]({DIRECT_MAP_URL})
 
 [Open the interactive map]({DIRECT_MAP_URL}) and select a pin to read its story. [CDN copy]({MAP_URL}) · [Browse stories by title](#stories).
 {END}"""
