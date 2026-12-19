@@ -39,6 +39,7 @@ LABEL_OFFSETS = {
     "singapore": (12, 19),
     "little-havana": (12, -5),
     "new-orleans": (-14, -18),
+    "hamburg": (-16, -4),
 }
 
 

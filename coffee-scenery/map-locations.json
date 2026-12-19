@@ -280,5 +280,18 @@
     "stories": [
       "new-orleans-chicory"
     ]
+  },
+  {
+    "id": "hamburg",
+    "place": "Speicherstadt, Hamburg",
+    "label": "Hamburg",
+    "coordinates": [
+      9.99194,
+      53.54333
+    ],
+    "scope": "Representative district marker for Speicherstadt, Hamburg, Germany. Coordinates https://en.wikipedia.org/wiki/Speicherstadt",
+    "stories": [
+      "hamburg-coffee-lift"
+    ]
   }
 ]

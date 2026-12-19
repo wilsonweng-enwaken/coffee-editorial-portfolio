@@ -1,0 +1,82 @@
+{
+  "id": "hamburg-coffee-lift",
+  "title": "Hamburg · How did coffee get through those doors?",
+  "date": "2026-12-19",
+  "format": "Carousel",
+  "frame_count": 6,
+  "panels": [
+    {
+      "path": "coffee-scenery/hamburg-coffee-lift/panels/01_Hamburg.png",
+      "size": 2367223,
+      "sha": "ecc953f952944f2270b7724ab67abe1b0dc33048",
+      "sha256": "b76430e5c9d89fdd133fbd73fe7a5ce1b5bd8c3fd0cbd6d1be4d0c2fb3d448ee",
+      "printed_index": 1,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "Hamburg"
+    },
+    {
+      "path": "coffee-scenery/hamburg-coffee-lift/panels/02_By_barge.png",
+      "size": 1506984,
+      "sha": "23b0bf0e3f49eff525df9afbcf310a7348eaf341",
+      "sha256": "053b6bacfe8d13f8d90975296668f4dbeeb78b33deadb6f33edf70e98cee309e",
+      "printed_index": 2,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "No mast. No motor."
+    },
+    {
+      "path": "coffee-scenery/hamburg-coffee-lift/panels/03_The_lift.png",
+      "size": 260605,
+      "sha": "38efe7a01eb7ca2abba3881af56c862fa054adba",
+      "sha256": "aae17d97af8b2bf08eebeb336c8d051d76ef322d4031f748dddc3e7eb5a8c7bd",
+      "printed_index": 3,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "Up the wall"
+    },
+    {
+      "path": "coffee-scenery/hamburg-coffee-lift/panels/04_The_sample.png",
+      "size": 1401753,
+      "sha": "9ad7bfe03e55af43172b225918d718746b13b768",
+      "sha256": "5d021ee11bc4aa06c2eac7da54d078d5026ff04654abdbe6725823807ef608ff",
+      "printed_index": 4,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "Still tied shut"
+    },
+    {
+      "path": "coffee-scenery/hamburg-coffee-lift/panels/05_Inside_the_drum.png",
+      "size": 1925050,
+      "sha": "e42b1cc6142663dc166bab75a2d1204b9acb7e7b",
+      "sha256": "f4d3fecad6f50917d747f2f673e4da6807efab2bcb244bc6db2489e22635f890",
+      "printed_index": 5,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "Drum to tray"
+    },
+    {
+      "path": "coffee-scenery/hamburg-coffee-lift/panels/06_A_seat_by_the_roaster.png",
+      "size": 2570440,
+      "sha": "287dd38be0d5f4049aacb20719b95f1364f870e1",
+      "sha256": "c3066d02048b58b31b37552fe1c39417809c6edaf96f968f9734ef0cb76ccc88",
+      "printed_index": 6,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "A front-row seat"
+    }
+  ],
+  "credits": [
+    "rights-and-credits.md",
+    "photo-credits.json"
+  ],
+  "caption": "caption.txt",
+  "alt_text": "alt-text.txt",
+  "sources": "design-notes.md"
+}

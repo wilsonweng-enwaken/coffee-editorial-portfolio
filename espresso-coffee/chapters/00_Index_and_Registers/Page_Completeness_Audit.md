@@ -81,6 +81,8 @@ Reviewed 2 December 2026. Printed indices were read with macOS Vision and compos
 
 [§§9.1–9.2.5](../09_Physiology_of_Perception/README.md) · 12 of 12. Twelve unique original PNGs match printed 01/12–12/12 and the indexed source table.
 
-## 18 December 2026 · [§9.3 Olfaction](../09_Physiology_of_Perception/9.3_Olfaction/README.md)
+## 19 December 2026 · Chapter 9
 
-All twelve numbered previews were inspected in the source viewer. The original PNGs are pending. No previews or book photographs are included in the image count.
+[§9.3 Olfaction](../09_Physiology_of_Perception/9.3_Olfaction/README.md) · 12/12 original panels. On 18 December the caption and reading guide were available. All twelve PNGs were recovered on 19 December.
+
+[§9.4 Human chemosensory psychophysics](../09_Physiology_of_Perception/9.4_Human_Chemosensory_Psychophysics/README.md) · 16/16 original panels. Each printed position occurs once. The source lists determine the selection. Extra variants and book photographs are excluded.

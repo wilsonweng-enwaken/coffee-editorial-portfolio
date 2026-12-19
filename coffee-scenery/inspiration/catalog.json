@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "repository": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio",
   "website_library": {
     "guide": "websites/README.md",
@@ -1675,6 +1675,87 @@
         "coffee-scenery/new-orleans-chicory/panels/06_The_beignet.png"
       ],
       "case_study": "coffee-scenery/inspiration/posts/new-orleans-chicory.md"
+    },
+    {
+      "id": "hamburg-coffee-lift",
+      "repo": "hamburg-coffee-lift",
+      "title": "How did coffee get through those doors?",
+      "place": "Hamburg, Germany",
+      "date": "2026-12-19",
+      "awards": [
+        "P2007"
+      ],
+      "refs": [
+        "P2007-02"
+      ],
+      "daily": [
+        "transparent9910-coffee-roaster"
+      ],
+      "summary": "Follow a sack from the canal to the warehouse and see a working roaster from a café table.",
+      "provenance": "The original production notes credit @transparent9910’s reel, the external lifts at Lloyd’s of London and Lucide’s stroke guidance.",
+      "applications": [
+        [
+          "1",
+          "Hamburg",
+          "Trace a route from the water to one of the high doors on Block E.",
+          "A reader can point to the puzzle before reading the question.",
+          "The line illustrates a route. The photograph records the building in 2016."
+        ],
+        [
+          "2",
+          "No mast. No motor.",
+          "Put the long, low barge beneath a bridge in a strip below the harbour view.",
+          "The boat’s profile explains how it could pass underneath.",
+          "The circa 1895 print cannot identify any particular cargo."
+        ],
+        [
+          "3",
+          "Up the wall",
+          "Leave space beside the section for a winch cable. Bend the path into one open storey.",
+          "Readers can follow a load from a boat to one floor.",
+          "The floor count, tackle and structure are schematic."
+        ],
+        [
+          "4",
+          "Still tied shut",
+          "Enlarge the same patch of sacking twice and show the threads closing.",
+          "The two views explain how a sample could be taken through the weave.",
+          "The thread pattern is illustrative."
+        ],
+        [
+          "5",
+          "Drum to tray",
+          "Keep the museum roaster intact and draw the turning beans next to it.",
+          "Two fine lines locate the closed drum and open cooling tray.",
+          "The arrow does not establish this machine’s rotation direction."
+        ],
+        [
+          "6",
+          "A front-row seat",
+          "Pair a view of the roaster with a view from the tables at Kehrwieder 5.",
+          "Readers can imagine which part of roasting they could watch over coffee.",
+          "These are two 2011 views. Roasting times vary."
+        ]
+      ],
+      "examples": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "frame_count": 6,
+      "provenance_status": "documented",
+      "media": "Historic print, local photographs, original sectional drawing and schematic details. See individual credits.",
+      "panels": [
+        "coffee-scenery/hamburg-coffee-lift/panels/01_Hamburg.png",
+        "coffee-scenery/hamburg-coffee-lift/panels/02_By_barge.png",
+        "coffee-scenery/hamburg-coffee-lift/panels/03_The_lift.png",
+        "coffee-scenery/hamburg-coffee-lift/panels/04_The_sample.png",
+        "coffee-scenery/hamburg-coffee-lift/panels/05_Inside_the_drum.png",
+        "coffee-scenery/hamburg-coffee-lift/panels/06_A_seat_by_the_roaster.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/hamburg-coffee-lift.md"
     }
   ],
   "daily_references": [
@@ -2272,6 +2353,27 @@
       "applications": [
         "mexico-cafe-de-olla",
         "new-orleans-chicory"
+      ]
+    },
+    {
+      "id": "transparent9910-coffee-roaster",
+      "title": "Industrial coffee bean roasting",
+      "reviewed": "2026-12-19",
+      "creator": "@transparent9910 · posting account",
+      "url": "https://www.instagram.com/reel/DghydgNhtr0/",
+      "observed": [
+        "Against black metal, the beans change color behind a transparent shell. Thin leaders and dots mark parts of the machine. Several labels conflict or extend past the edge."
+      ],
+      "lesson": "Let the material carry the story through an enclosure. Draw only the hidden step and verify every callout against a separate source.",
+      "limit": "Muted visual review in Safari. Instagram labeled the reel as AI content. The technical labels, publication date and original maker are unverified. The Hamburg study applies the cutaway to a warehouse and a shop roaster.",
+      "examples": [
+        {
+          "label": "Clear hopper, rotating drum and discharge into an open tray",
+          "url": "https://www.instagram.com/reel/DghydgNhtr0/"
+        }
+      ],
+      "applications": [
+        "hamburg-coffee-lift"
       ]
     }
   ],

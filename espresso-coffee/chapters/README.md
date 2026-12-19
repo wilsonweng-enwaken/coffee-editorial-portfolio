@@ -1,6 +1,6 @@
 # Espresso Coffee — Chapters 2–9
 
-304 original image files, organized by chapter and subsection. This is a preservation archive: individual pages, alternate versions and composite sheets retain their original artwork. Source dates run from 4 November to 18 December 2026.
+332 original image files, organized by chapter and subsection. This is a preservation archive: individual pages, alternate versions and composite sheets retain their original artwork. Source dates run from 4 November to 19 December 2026.
 
 [Page completeness audit](00_Index_and_Registers/Page_Completeness_Audit.md) · [Image inventory](00_Index_and_Registers/Image_Register.csv) · [Downloadable visual directory](Directory.html)
 
@@ -31,4 +31,6 @@ The 16 December release archives the revised [§§8.2.3–8.4 carousel](08_The_C
 
 The 17 December release adds all twelve numbered [§§9.1–9.2.5 panels](09_Physiology_of_Perception/README.md), with the original caption and source notes.
 
-18 December 2026 · [§9.3 Olfaction](09_Physiology_of_Perception/9.3_Olfaction/README.md) adds the caption and a reading guide through §9.3.6. The twelve original images are pending and excluded from the total.
+18 December 2026 · [§9.3 Olfaction](09_Physiology_of_Perception/9.3_Olfaction/README.md) adds the caption and a reading guide through §9.3.6. All twelve original panels were recovered on 19 December and appear in printed order.
+
+19 December 2026 · [§9.4 Human chemosensory psychophysics](09_Physiology_of_Perception/9.4_Human_Chemosensory_Psychophysics/README.md) adds 16 numbered panels, the original caption, and notes on the scales, sensory tests and worked examples through §9.4.5.

@@ -1291,10 +1291,9 @@
   {
     "section": "9.3",
     "version": "20261218",
-    "file_count": 0,
+    "file_count": 12,
     "printed_total": 12,
-    "unique_printed_indices": [],
-    "missing_indices": [
+    "unique_printed_indices": [
       1,
       2,
       3,
@@ -1308,11 +1307,31 @@
       11,
       12
     ],
+    "missing_indices": [],
     "duplicate_indices": [],
-    "status": "SOURCE_PREVIEWS_ONLY",
-    "note": "All twelve numbered previews were inspected in the source viewer. The original PNGs are pending. No previews or book photographs are included in the image count.",
-    "files": [],
-    "source_preview_indices": [
+    "status": "COMPLETE_NUMBERED",
+    "note": "12 unique original PNGs match printed 01/12–12/12 and the selected source list. Verified 19 December 2026.",
+    "files": [
+      "09_Physiology_of_Perception/Images/20261218/01_Cover.png",
+      "09_Physiology_of_Perception/Images/20261218/02_Naming.png",
+      "09_Physiology_of_Perception/Images/20261218/03_Proust.png",
+      "09_Physiology_of_Perception/Images/20261218/04_Odorants.png",
+      "09_Physiology_of_Perception/Images/20261218/05_Nose.png",
+      "09_Physiology_of_Perception/Images/20261218/06_Neurons.png",
+      "09_Physiology_of_Perception/Images/20261218/07_Glomeruli.png",
+      "09_Physiology_of_Perception/Images/20261218/08_Genes.png",
+      "09_Physiology_of_Perception/Images/20261218/09_Signals.png",
+      "09_Physiology_of_Perception/Images/20261218/10_Patterns.png",
+      "09_Physiology_of_Perception/Images/20261218/11_Concentration.png",
+      "09_Physiology_of_Perception/Images/20261218/12_Memory_and_Context.png"
+    ]
+  },
+  {
+    "section": "9.4",
+    "version": "20261219",
+    "file_count": 16,
+    "printed_total": 16,
+    "unique_printed_indices": [
       1,
       2,
       3,
@@ -1324,8 +1343,33 @@
       9,
       10,
       11,
-      12
+      12,
+      13,
+      14,
+      15,
+      16
     ],
-    "source_preview_duplicates": []
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_NUMBERED",
+    "note": "16 unique original PNGs match printed 01/16–16/16 and the selected source list. Verified 19 December 2026.",
+    "files": [
+      "09_Physiology_of_Perception/Images/20261219/01_Measuring_Flavour.png",
+      "09_Physiology_of_Perception/Images/20261219/02_Sensory_Science.png",
+      "09_Physiology_of_Perception/Images/20261219/03_Five_Scales.png",
+      "09_Physiology_of_Perception/Images/20261219/04_Three_Questions.png",
+      "09_Physiology_of_Perception/Images/20261219/05_Difference_Tests.png",
+      "09_Physiology_of_Perception/Images/20261219/06_Tasting_Panels.png",
+      "09_Physiology_of_Perception/Images/20261219/07_Sip_Size.png",
+      "09_Physiology_of_Perception/Images/20261219/08_Two_Aroma_Routes.png",
+      "09_Physiology_of_Perception/Images/20261219/09_Crema.png",
+      "09_Physiology_of_Perception/Images/20261219/10_Taste.png",
+      "09_Physiology_of_Perception/Images/20261219/11_After_Flavour.png",
+      "09_Physiology_of_Perception/Images/20261219/12_Mouthfeel.png",
+      "09_Physiology_of_Perception/Images/20261219/13_Repeatability.png",
+      "09_Physiology_of_Perception/Images/20261219/14_Triangle_Test.png",
+      "09_Physiology_of_Perception/Images/20261219/15_Sensory_Statistics.png",
+      "09_Physiology_of_Perception/Images/20261219/16_Two_Tasting_Notes.png"
+    ]
   }
 ]

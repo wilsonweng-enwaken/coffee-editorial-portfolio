@@ -40,3 +40,5 @@ Visual stories about coffee, people and place.
 - [Mexico City · Café de olla](mexico-cafe-de-olla/README.md) — 6 frames · [design study](inspiration/posts/mexico-cafe-de-olla.md)
 
 - [New Orleans · What does a flower have to do with coffee?](new-orleans-chicory/README.md) — 6 frames · [design study](inspiration/posts/new-orleans-chicory.md)
+
+- [Hamburg · How did coffee get through those doors?](hamburg-coffee-lift/README.md) — 6 frames · [design study](inspiration/posts/hamburg-coffee-lift.md)

@@ -33,6 +33,7 @@ Coffee stories about the places, rituals and rooms people share.
 - **Yogyakarta, Indonesia** · [Kopi joss](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/indonesia-kopi-joss/README.md)
 - **Xochimilco, Mexico City, Mexico** · [Café de olla · Three plants, one pot](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/mexico-cafe-de-olla/README.md)
 - **New Orleans, Louisiana, USA** · [What does a flower have to do with coffee?](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/new-orleans-chicory/README.md)
+- **Hamburg, Germany** · [How did coffee get through those doors?](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/hamburg-coffee-lift/README.md)
 
 ## Room for Coffee
 

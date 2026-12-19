@@ -391,6 +391,23 @@
           29.95756
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "hamburg",
+      "properties": {
+        "title": "Speicherstadt, Hamburg",
+        "description": "Representative district marker for Speicherstadt, Hamburg, Germany. Coordinates https://en.wikipedia.org/wiki/Speicherstadt<br><br><a href=\"https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/hamburg-coffee-lift/README.md\" target=\"_blank\" rel=\"noopener\">How did coffee get through those doors?</a>",
+        "marker-color": "#9e472d",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.99194,
+          53.54333
+        ]
+      }
     }
   ]
 }

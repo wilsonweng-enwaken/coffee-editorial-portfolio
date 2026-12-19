@@ -64,4 +64,5 @@ Illustrated notes from *Espresso Coffee: The Science of Quality*. Each section b
 
 - [9.1 — Introduction](chapters/09_Physiology_of_Perception/9.1_Introduction/README.md)
 - [9.2 — Gustation](chapters/09_Physiology_of_Perception/9.2_Gustation/README.md)
-- [9.3 — Olfaction](chapters/09_Physiology_of_Perception/9.3_Olfaction/README.md) · Caption and source notes available. Artwork pending.
+- [9.3 — Olfaction](chapters/09_Physiology_of_Perception/9.3_Olfaction/README.md) · 12 panels
+- [9.4 — Human chemosensory psychophysics](chapters/09_Physiology_of_Perception/9.4_Human_Chemosensory_Psychophysics/README.md) · 16 panels
