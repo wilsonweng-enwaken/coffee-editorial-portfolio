@@ -46,3 +46,4 @@ Coffee stories about the places, rituals and rooms people share.
 - **Confeitaria Colombo, Rua Gonçalves Dias 32, Centro, Rio de Janeiro, Brazil** · [005 · Where does the café end?](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/confeitaria-colombo/README.md)
 - **Salon de Thé ROND, The National Art Center, Tokyo, Japan** · [006 · How do you get up there?](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/salon-de-the-rond/README.md)
 - **Caffè Florian, Piazza San Marco, Venice, Italy** · [007 · One coffee, three ceilings.](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/caffe-florian/README.md)
+- **Les Deux Magots, Saint-Germain-des-Prés, Paris, France** · [008 · Where will she sit?](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/les-deux-magots/README.md)

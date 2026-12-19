@@ -13,6 +13,33 @@
   "meaning": "Each file covers one published design revision. A comparison identifies a way to study the work. An influence requires an explicit source. Tests are proposals.",
   "records": [
     {
+      "id": "room-for-coffee-les-deux-magots",
+      "series": "Room for Coffee",
+      "title": "Where will she sit?",
+      "date": "2026-12-19",
+      "reviewed": "2026-12-19",
+      "revision": 1,
+      "category_version": 1,
+      "case": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/b937e3e26d4defd32bb44878fb8d54427a3414e9/design-library/cases/les-deux-magots.md",
+      "lesson": "Show the people turning toward one another first. Then hold the street edge fixed and let the chairs explain how they can look out together.",
+      "data": "2026-12-19-room-for-coffee-les-deux-magots-v1.json",
+      "guide": "2026-12-19-room-for-coffee-les-deux-magots-v1.md",
+      "web": [
+        {
+          "category": "C",
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "L",
+          "id": "W043",
+          "listing": 43,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    {
       "id": "new-orleans-chicory",
       "series": "Coffee Scenery",
       "title": "New Orleans · What does a flower have to do with coffee?",
@@ -152,5 +179,5 @@
       ]
     }
   ],
-  "through": "2026-12-18"
+  "through": "2026-12-19"
 }

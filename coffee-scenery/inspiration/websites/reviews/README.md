@@ -8,6 +8,12 @@ C Color and contrast · L Layout and space · T Typography · R Pattern and rhyt
 
 ## Finished work
 
+### [Where will she sit?](2026-12-19-room-for-coffee-les-deux-magots-v1.md)
+
+Room for Coffee · 2026-12-19 · Reviewed 2026-12-19 · v1 · [Data](2026-12-19-room-for-coffee-les-deux-magots-v1.json)
+
+Show the people turning toward one another first. Then hold the street edge fixed and let the chairs explain how they can look out together.
+
 ### [New Orleans · What does a flower have to do with coffee?](2026-12-18-coffee-scenery-new-orleans-chicory-v1.md)
 
 Coffee Scenery · 2026-12-18 · Reviewed 2026-12-18 · v1 · [Data](2026-12-18-coffee-scenery-new-orleans-chicory-v1.json)
@@ -36,9 +42,9 @@ Keep the question in the same place on each ingredient page. Let a change in the
 
 - [UI Movement](https://rocketgems.com/blog/goodbye-uimovement/) · W007 / 7 · [New Orleans · What does a flower have to do with coffee?](2026-12-18-coffee-scenery-new-orleans-chicory-v1.md)
 - [Typewolf](https://www.typewolf.com/) · W024 / 24 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md) · [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md)
-- [Happy Hues](https://www.happyhues.co/) · W034 / 34 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md) · [One coffee, three ceilings.](2026-12-17-room-for-coffee-caffe-florian-v1.md) · [New Orleans · What does a flower have to do with coffee?](2026-12-18-coffee-scenery-new-orleans-chicory-v1.md)
+- [Happy Hues](https://www.happyhues.co/) · W034 / 34 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md) · [One coffee, three ceilings.](2026-12-17-room-for-coffee-caffe-florian-v1.md) · [New Orleans · What does a flower have to do with coffee?](2026-12-18-coffee-scenery-new-orleans-chicory-v1.md) · [Where will she sit?](2026-12-19-room-for-coffee-les-deux-magots-v1.md)
 - [UI Colors](https://uicolors.app/) · W039 / 39 · [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md)
-- [Angle.sh](https://angle.sh/) · W043 / 43 · [One coffee, three ceilings.](2026-12-17-room-for-coffee-caffe-florian-v1.md)
+- [Angle.sh](https://angle.sh/) · W043 / 43 · [One coffee, three ceilings.](2026-12-17-room-for-coffee-caffe-florian-v1.md) · [Where will she sit?](2026-12-19-room-for-coffee-les-deux-magots-v1.md)
 - [Blush](https://docs.blush.design/) · W059 / 59 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md)
 - [Noun Project](https://thenounproject.com/browse/icons/term/coffee/) · W069 / 69 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md)
 - [Unsplash](https://unsplash.com/s/photos/coffee) · W072 / 72 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md) · [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md)
