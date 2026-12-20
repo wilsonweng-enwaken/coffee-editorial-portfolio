@@ -6,7 +6,19 @@ Find a decision to study, then follow the original link to its selected frame. R
 
 C Color and contrast · L Layout and space · T Typography · R Pattern and rhythm · P Photography and image treatment · D Diagrams and notation · S Sequence and pacing
 
-26 examples · Updated 2026-12-18
+27 examples · Updated 2026-12-20
+
+## [Industrial coffee bean roasting](https://www.instagram.com/reel/DghydgNhtr0/)
+
+@transparent9910 · posting account · Clear hopper, rotating drum and discharge into an open tray · Reviewed 2026-12-19
+
+**Diagrams and notation · Sequence and pacing**
+
+Against black metal, the beans change color behind a transparent shell. Thin leaders and dots mark parts of the machine. Several labels conflict or extend past the edge. Let the material carry the story through an enclosure. Draw only the hidden step and verify every callout against a separate source.
+
+**Try it**  Hide the labels. Can a viewer still trace the journey from the hopper to the tray?
+
+Muted visual review in Safari. Instagram labeled the reel as AI content. The technical labels, publication date and original maker are unverified. The Hamburg study applies the cutaway to a warehouse and a shop roaster. [Documented case · Hamburg · How did coffee get through those doors?](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/posts/hamburg-coffee-lift.md)
 
 ## [George Kempster · Selection of Japanese Inspired Posters](https://www.instagram.com/p/DgpyGVOCJzX/?img_index=3)
 

@@ -43,3 +43,5 @@ Keep the museum roaster intact and draw the turning beans next to it. Two fine l
 Pair a view of the roaster with a view from the tables at Kehrwieder 5. Readers can imagine which part of roasting they could watch over coffee. These are two 2011 views. Roasting times vary.
 
 **Next test**  Hide the labels on 03 and ask a reader to point to the floor where the load arrives. Then try the same test on 05 with the cooling tray.
+
+[Seven design checks](../websites/reviews/2026-12-20-coffee-scenery-hamburg-coffee-lift-v1.md) · [Study the reel](../daily/transparent9910-coffee-roaster.md)

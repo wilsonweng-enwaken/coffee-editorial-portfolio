@@ -1,0 +1,187 @@
+{
+  "id": "hamburg-coffee-lift",
+  "series": "Coffee Scenery",
+  "title": "Hamburg · How did coffee get through those doors?",
+  "place": "Speicherstadt, Hamburg, Germany",
+  "date": "2026-12-19",
+  "reviewed": "2026-12-20",
+  "revision": 1,
+  "category_version": 1,
+  "case": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/55fcaf0209d2be79f153c062ff9b895561be207f/coffee-scenery/inspiration/posts/hamburg-coffee-lift.md",
+  "gallery": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/55fcaf0209d2be79f153c062ff9b895561be207f/coffee-scenery/hamburg-coffee-lift/README.md",
+  "artwork": [
+    {
+      "panel": 1,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/55fcaf0209d2be79f153c062ff9b895561be207f/coffee-scenery/hamburg-coffee-lift/panels/01_Hamburg.png",
+      "sha256": "b76430e5c9d89fdd133fbd73fe7a5ce1b5bd8c3fd0cbd6d1be4d0c2fb3d448ee"
+    },
+    {
+      "panel": 2,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/55fcaf0209d2be79f153c062ff9b895561be207f/coffee-scenery/hamburg-coffee-lift/panels/02_By_barge.png",
+      "sha256": "053b6bacfe8d13f8d90975296668f4dbeeb78b33deadb6f33edf70e98cee309e"
+    },
+    {
+      "panel": 3,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/55fcaf0209d2be79f153c062ff9b895561be207f/coffee-scenery/hamburg-coffee-lift/panels/03_The_lift.png",
+      "sha256": "aae17d97af8b2bf08eebeb336c8d051d76ef322d4031f748dddc3e7eb5a8c7bd"
+    },
+    {
+      "panel": 4,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/55fcaf0209d2be79f153c062ff9b895561be207f/coffee-scenery/hamburg-coffee-lift/panels/04_The_sample.png",
+      "sha256": "5d021ee11bc4aa06c2eac7da54d078d5026ff04654abdbe6725823807ef608ff"
+    },
+    {
+      "panel": 5,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/55fcaf0209d2be79f153c062ff9b895561be207f/coffee-scenery/hamburg-coffee-lift/panels/05_Inside_the_drum.png",
+      "sha256": "f4d3fecad6f50917d747f2f673e4da6807efab2bcb244bc6db2489e22635f890"
+    },
+    {
+      "panel": 6,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/55fcaf0209d2be79f153c062ff9b895561be207f/coffee-scenery/hamburg-coffee-lift/panels/06_A_seat_by_the_roaster.png",
+      "sha256": "c3066d02048b58b31b37552fe1c39417809c6edaf96f968f9734ef0cb76ccc88"
+    }
+  ],
+  "references": [
+    {
+      "name": "@transparent9910 · Instagram · Industrial coffee bean roasting · reel",
+      "url": "https://www.instagram.com/reel/DghydgNhtr0/"
+    },
+    {
+      "name": "The Pritzker Architecture Prize · 2007 laureate · Richard Rogers",
+      "url": "https://www.pritzkerprize.com/laureates/2007"
+    },
+    {
+      "name": "RSHP · Lloyd’s of London",
+      "url": "https://rshp.com/projects/office/lloyds-of-london/"
+    },
+    {
+      "name": "Lucide · Design principles · W067, listing 67",
+      "url": "https://lucide.dev/contribute/icons/design-principles"
+    }
+  ],
+  "question": "How could a visitor looking across the canal understand the doors halfway up a warehouse wall?",
+  "lesson": "Show the path of one sack. Put the cable outside the wall, then turn the line into the storage floor it serves.",
+  "limit": "The museum section is a reference for a schematic. The photographs span different years and places in the district. The source reel is AI-labeled and its mechanical labels are unverified. The reel is a visual analogy. The museum sources document the hoist and sampler. The proposed tests have no recorded reader results.",
+  "categories": {
+    "C": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "Orange tracks the rise to the hatch, marks the sling and highlights beans. Cream and navy alternate with the daylight in the photographs.",
+      "benefit": "A reader can pick out the one important opening on a busy wall.",
+      "test": "Check whether the bend in the line still points to the right arch in grayscale.",
+      "web": [
+        {
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "L": {
+      "panels": [
+        1,
+        3
+      ],
+      "evidence": "Visual reading",
+      "decision": "The drawn winch cable hangs clear of the section. Only at the open floor does the sack take a turn.",
+      "benefit": "A viewer can understand how goods reached a high floor.",
+      "test": "Cover the written explanation on 03. Can the reader trace a sack from the barge into a specific opening?",
+      "web": []
+    },
+    "T": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "DIN Condensed gives the headlines the weight of dock signage. Menlo distinguishes labels from the Helvetica Neue narrative. All captions stay within the frame.",
+      "benefit": "A reader can move from the action to the technical name without losing their place.",
+      "test": "At phone size, check that the counter, historical date and hatch label have clear edges.",
+      "web": []
+    },
+    "R": {
+      "panels": [
+        1,
+        3,
+        4
+      ],
+      "evidence": "Visual reading",
+      "decision": "One hatch interrupts the repeated wall. A single open floor breaks the stack of shelves. The two weave details share a diameter.",
+      "benefit": "One change in a pattern becomes visible without magnifying the whole photograph.",
+      "test": "Compare the two circles without their captions. Are the same threads visibly parted and restored?",
+      "web": [
+        {
+          "id": "W067",
+          "listing": 67,
+          "relationship": "Influence",
+          "evidence_url": "https://lucide.dev/contribute/icons/design-principles"
+        }
+      ]
+    },
+    "P": {
+      "panels": [
+        2,
+        5,
+        6
+      ],
+      "evidence": "Documented",
+      "decision": "The port view has a date. The roaster remains a photograph beside its drawn drum. Two real photographs put worker and guest in the same room.",
+      "benefit": "The reader can distinguish museum evidence from a working café.",
+      "test": "Ask which photograph is archival and which views show the café. No one should infer a single visit or shipment.",
+      "web": []
+    },
+    "D": {
+      "panels": [
+        3,
+        4,
+        5
+      ],
+      "evidence": "Visual reading",
+      "decision": "Orange arrows show motion. Thin leaders identify the roof winch, hatch and barge. The drum drawing explains the step inside the machine.",
+      "benefit": "The reader can separate motion arrows from part names and see what a closed drum conceals.",
+      "test": "Point to the tray and the drum in the photograph after reading the drawing. Do the two callouts end in distinct places?",
+      "web": [
+        {
+          "id": "W051",
+          "listing": 51,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "S": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "Begin with a door above water. Step back to the ship, rise to storage, inspect a sack and follow roasting into a café.",
+      "benefit": "The engineering detail earns its place by helping the reader picture an ordinary coffee break.",
+      "test": "Ask what the worker could learn before opening a sack and what a customer can see from a table.",
+      "web": []
+    }
+  },
+  "comparisons": [
+    {
+      "id": "ig-DgSd1FDlzrH",
+      "url": "https://www.instagram.com/p/DgSd1FDlzrH/?img_index=3",
+      "category": "L",
+      "panel": 1,
+      "relationship": "Comparison"
+    }
+  ]
+}

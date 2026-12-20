@@ -13,6 +13,118 @@
   "meaning": "Each file covers one published design revision. A comparison identifies a way to study the work. An influence requires an explicit source. Tests are proposals.",
   "records": [
     {
+      "id": "hamburg-coffee-lift",
+      "series": "Coffee Scenery",
+      "title": "Hamburg · How did coffee get through those doors?",
+      "date": "2026-12-19",
+      "reviewed": "2026-12-20",
+      "revision": 1,
+      "category_version": 1,
+      "case": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/55fcaf0209d2be79f153c062ff9b895561be207f/coffee-scenery/inspiration/posts/hamburg-coffee-lift.md",
+      "lesson": "Show the path of one sack. Put the cable outside the wall, then turn the line into the storage floor it serves.",
+      "data": "2026-12-20-coffee-scenery-hamburg-coffee-lift-v1.json",
+      "guide": "2026-12-20-coffee-scenery-hamburg-coffee-lift-v1.md",
+      "web": [
+        {
+          "category": "C",
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "R",
+          "id": "W067",
+          "listing": 67,
+          "relationship": "Influence",
+          "evidence_url": "https://lucide.dev/contribute/icons/design-principles"
+        },
+        {
+          "category": "D",
+          "id": "W051",
+          "listing": 51,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    {
+      "id": "espresso-coffee-9-4",
+      "series": "Espresso Coffee",
+      "title": "§9.4 · Can We Measure What We Taste?",
+      "date": "2026-12-19",
+      "reviewed": "2026-12-20",
+      "revision": 1,
+      "category_version": 1,
+      "case": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/55fcaf0209d2be79f153c062ff9b895561be207f/espresso-coffee/chapters/09_Physiology_of_Perception/9.4_Human_Chemosensory_Psychophysics/source-notes.md",
+      "lesson": "Keep the cup and the intensity score constant. Change only the liking score. Readers can then ask what a sensory test actually measures before choosing a scale.",
+      "data": "2026-12-20-espresso-coffee-9-4-v1.json",
+      "guide": "2026-12-20-espresso-coffee-9-4-v1.md",
+      "web": [
+        {
+          "category": "C",
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "T",
+          "id": "W024",
+          "listing": 24,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "P",
+          "id": "W051",
+          "listing": 51,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "S",
+          "id": "W045",
+          "listing": 45,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    {
+      "id": "espresso-coffee-9-3",
+      "series": "Espresso Coffee",
+      "title": "§9.3 · How Do We Recognise Coffee by Smell?",
+      "date": "2026-12-18",
+      "reviewed": "2026-12-20",
+      "revision": 1,
+      "category_version": 1,
+      "case": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/55fcaf0209d2be79f153c062ff9b895561be207f/espresso-coffee/chapters/09_Physiology_of_Perception/9.3_Olfaction/source-notes.md",
+      "lesson": "Use the repeated botanical frame to keep the chapter in view as the illustrations change scale. The coffee in the opening scene becomes a molecule, a neural signal and a word that two people may choose differently.",
+      "data": "2026-12-20-espresso-coffee-9-3-v1.json",
+      "guide": "2026-12-20-espresso-coffee-9-3-v1.md",
+      "web": [
+        {
+          "category": "C",
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "T",
+          "id": "W024",
+          "listing": 24,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "D",
+          "id": "W051",
+          "listing": 51,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "S",
+          "id": "W045",
+          "listing": 45,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    {
       "id": "room-for-coffee-les-deux-magots",
       "series": "Room for Coffee",
       "title": "Where will she sit?",
@@ -179,5 +291,5 @@
       ]
     }
   ],
-  "through": "2026-12-19"
+  "through": "2026-12-20"
 }

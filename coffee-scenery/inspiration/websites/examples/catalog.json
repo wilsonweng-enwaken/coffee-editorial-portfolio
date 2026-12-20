@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "categories": {
     "C": "Color and contrast",
     "L": "Layout and space",
@@ -574,6 +574,27 @@
       "relationship": "Documented case",
       "study": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/design-library/cases/cafe-aalto.md",
       "study_name": "Café Aalto · Helsinki"
+    },
+    {
+      "name": "Industrial coffee bean roasting",
+      "creator": "@transparent9910 · posting account",
+      "url": "https://www.instagram.com/reel/DghydgNhtr0/",
+      "published": null,
+      "reviewed": "2026-12-19",
+      "locator": "Clear hopper, rotating drum and discharge into an open tray",
+      "primary": "D",
+      "secondary": "S",
+      "observation": "Against black metal, the beans change color behind a transparent shell. Thin leaders and dots mark parts of the machine. Several labels conflict or extend past the edge.",
+      "lesson": "Let the material carry the story through an enclosure. Draw only the hidden step and verify every callout against a separate source.",
+      "test": "Hide the labels. Can a viewer still trace the journey from the hopper to the tray?",
+      "scope": "Muted visual review in Safari. Instagram labeled the reel as AI content. The technical labels, publication date and original maker are unverified. The Hamburg study applies the cutaway to a warehouse and a shop roaster.",
+      "application": "hamburg-coffee-lift",
+      "source_study": "transparent9910-coffee-roaster",
+      "id": "ig-DghydgNhtr0",
+      "format": "Reel",
+      "relationship": "Documented case",
+      "study": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/posts/hamburg-coffee-lift.md",
+      "study_name": "Hamburg · How did coffee get through those doors?"
     }
   ]
 }

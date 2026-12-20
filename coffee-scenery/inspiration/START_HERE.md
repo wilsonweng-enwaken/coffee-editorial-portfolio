@@ -70,3 +70,7 @@ Update the current principles only when supported by a user decision or a docume
 ### One reference, two uses · 18 December 2026
 
 Start at [poster 3](daily/george-kempster-botanical-posters.md). Compare the three ingredient stamps in [Mexico City](posts/mexico-cafe-de-olla.md) with the joined saucer in [New Orleans](posts/new-orleans-chicory.md). The [review](websites/reviews/2026-12-18-coffee-scenery-new-orleans-chicory-v1.md) records how Happy Hues informed the color check. W007 is a later comparison. The examples index keeps one source ID and links to both cases through the original study and additional_studies.
+
+### What stays fixed when something changes? · 20 December 2026
+
+Compare the [Hamburg route](websites/reviews/2026-12-20-coffee-scenery-hamburg-coffee-lift-v1.md), [olfaction](websites/reviews/2026-12-20-espresso-coffee-9-3-v1.md) and [tasting scores](websites/reviews/2026-12-20-espresso-coffee-9-4-v1.md). The first follows a load through a building. The second follows a signal through a change of scale. The third keeps the bitterness score fixed while the liking score changes. The [Paris seating study](websites/reviews/2026-12-19-room-for-coffee-les-deux-magots-v1.md) keeps the pavement in place and turns the chairs. Use the panel links to test what a reader sees before reading the explanation.

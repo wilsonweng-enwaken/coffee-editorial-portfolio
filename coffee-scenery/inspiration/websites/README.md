@@ -252,3 +252,11 @@ Names link to resources or historical accounts. The evidence column opens the su
 In [New Orleans](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/posts/new-orleans-chicory.md), **S · Sequence** joins the blue flower and the roasted root across frames 02–03. The rim is a visual connection. On 05, **D · Diagrams** uses a whole cup with two labelled halves to express equal volumes. Try hiding the fractions. Can a reader still distinguish a comparison of forms from a recipe? Reserve “continuous swipe” for S when seeing the next frame changes the meaning. A repeated border that simply keeps time belongs to R.
 
 [Review the seven decisions](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/websites/reviews/2026-12-18-coffee-scenery-new-orleans-chicory-v1.md) · Category version 1 retained.
+
+## 20 December 2026 · What can a reader follow?
+
+In [Hamburg](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/websites/reviews/2026-12-20-coffee-scenery-hamburg-coffee-lift-v1.md), **D · Diagrams** gives the orange route a destination at the hatch. Thin lines identify parts. In [Paris](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/websites/reviews/2026-12-19-room-for-coffee-les-deux-magots-v1.md), the street stays fixed while the chairs turn. Cover the headings. Ask what moves in each plan and what stays in place.
+
+In [olfaction](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/websites/reviews/2026-12-20-espresso-coffee-9-3-v1.md), **S · Sequence** moves from a sensory neuron to a pattern of signals. In [psychophysics](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/websites/reviews/2026-12-20-espresso-coffee-9-4-v1.md), **R · Pattern** repeats three cups before the probability calculation. Ask which comparison the cups represent. A repeated mark can help the reader recognise the task even when the next panel changes the question.
+
+Category version 1 retained. Lucide W067 informed Hamburg’s strokes. The website links in the two science reviews are later comparisons.

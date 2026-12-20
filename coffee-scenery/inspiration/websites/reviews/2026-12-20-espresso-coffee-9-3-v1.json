@@ -1,0 +1,191 @@
+{
+  "id": "espresso-coffee-9-3",
+  "series": "Espresso Coffee",
+  "title": "§9.3 · How Do We Recognise Coffee by Smell?",
+  "date": "2026-12-18",
+  "reviewed": "2026-12-20",
+  "revision": 1,
+  "category_version": 1,
+  "place": "Chapter 9 · Physiology of perception",
+  "case": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/55fcaf0209d2be79f153c062ff9b895561be207f/espresso-coffee/chapters/09_Physiology_of_Perception/9.3_Olfaction/source-notes.md",
+  "gallery": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/55fcaf0209d2be79f153c062ff9b895561be207f/espresso-coffee/chapters/09_Physiology_of_Perception/9.3_Olfaction/README.md",
+  "question": "How can a reader follow a smell from a cup to a memory?",
+  "lesson": "Use the repeated botanical frame to keep the chapter in view as the illustrations change scale. The coffee in the opening scene becomes a molecule, a neural signal and a word that two people may choose differently.",
+  "artwork": [
+    {
+      "panel": 1,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/55fcaf0209d2be79f153c062ff9b895561be207f/espresso-coffee/chapters/09_Physiology_of_Perception/Images/20261218/01_Cover.png",
+      "sha256": "0a3ed348755d30b4b85649572056dfc6654d5e0bc739ce70c7cd270addd02a57"
+    },
+    {
+      "panel": 2,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/55fcaf0209d2be79f153c062ff9b895561be207f/espresso-coffee/chapters/09_Physiology_of_Perception/Images/20261218/02_Naming.png",
+      "sha256": "74b6c3180839bd3fa61545808a5ba221635513d8a4ef2b2e98c5de9f5e818b8e"
+    },
+    {
+      "panel": 3,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/55fcaf0209d2be79f153c062ff9b895561be207f/espresso-coffee/chapters/09_Physiology_of_Perception/Images/20261218/03_Proust.png",
+      "sha256": "946c50861e413e84437c351c0bde45ae4c05059a03824946b9e691452d34351e"
+    },
+    {
+      "panel": 4,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/55fcaf0209d2be79f153c062ff9b895561be207f/espresso-coffee/chapters/09_Physiology_of_Perception/Images/20261218/04_Odorants.png",
+      "sha256": "2fcc81788fb40f6b428e1b5534fd25506c96aa6636988870b9b3072cc4437a2f"
+    },
+    {
+      "panel": 5,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/55fcaf0209d2be79f153c062ff9b895561be207f/espresso-coffee/chapters/09_Physiology_of_Perception/Images/20261218/05_Nose.png",
+      "sha256": "240e3370feec34733b375a2c092c863e2007360d3da67fac30e0c9bca0731fdd"
+    },
+    {
+      "panel": 6,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/55fcaf0209d2be79f153c062ff9b895561be207f/espresso-coffee/chapters/09_Physiology_of_Perception/Images/20261218/06_Neurons.png",
+      "sha256": "3233e6de704a58093febd6f1a4218bb121ac976eaadb85f33fe8845411cd9fea"
+    },
+    {
+      "panel": 7,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/55fcaf0209d2be79f153c062ff9b895561be207f/espresso-coffee/chapters/09_Physiology_of_Perception/Images/20261218/07_Glomeruli.png",
+      "sha256": "0554ba26ad21dc6c766580ff2a0db4c3e73deb3d5ac49dee9b8b8e4433b57e2c"
+    },
+    {
+      "panel": 8,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/55fcaf0209d2be79f153c062ff9b895561be207f/espresso-coffee/chapters/09_Physiology_of_Perception/Images/20261218/08_Genes.png",
+      "sha256": "d26da1ed0fd38ea58d2a3835b75a4ea1bdb9bc9e5b4f3ad37f8991a6b605919a"
+    },
+    {
+      "panel": 9,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/55fcaf0209d2be79f153c062ff9b895561be207f/espresso-coffee/chapters/09_Physiology_of_Perception/Images/20261218/09_Signals.png",
+      "sha256": "dcb31b63f11aef861c4a4269a81d0639d32f851f27f223a051007c178485c2b2"
+    },
+    {
+      "panel": 10,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/55fcaf0209d2be79f153c062ff9b895561be207f/espresso-coffee/chapters/09_Physiology_of_Perception/Images/20261218/10_Patterns.png",
+      "sha256": "f32c2fdf1be9c00dbc2cbd0d9b4e10d97f23b938b2b902b8d12bd658a12874b3"
+    },
+    {
+      "panel": 11,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/55fcaf0209d2be79f153c062ff9b895561be207f/espresso-coffee/chapters/09_Physiology_of_Perception/Images/20261218/11_Concentration.png",
+      "sha256": "171d44d5f5c32dd27e71c4074a5b04f55306eacba87bf03e222256f45dba7137"
+    },
+    {
+      "panel": 12,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/55fcaf0209d2be79f153c062ff9b895561be207f/espresso-coffee/chapters/09_Physiology_of_Perception/Images/20261218/12_Memory_and_Context.png",
+      "sha256": "1b49e746fa70aa1ff0d2746ce4c9863bd2ee040b08519c56defd135a6c8a473a"
+    }
+  ],
+  "references": [],
+  "limit": "Retrospective review of the original illustrations. The brief called for continuity with preceding Chapter 9 panels. No named website or award influence was recorded. Reader tests are proposals. The neural drawings simplify structure and scale. A gene count cannot tell us the number of smells a person can recognise.",
+  "categories": {
+    "C": {
+      "panels": [
+        1,
+        2,
+        12
+      ],
+      "evidence": "Visual reading",
+      "decision": "01–12 use a rust ribbon against an ivory page. The same red appears on the coffee cherries.",
+      "benefit": "The ribbon gives readers a consistent place to find the question.",
+      "test": "At phone width, compare the source line and the question. Can a reader find both without zooming?",
+      "web": [
+        {
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "L": {
+      "panels": [
+        2
+      ],
+      "evidence": "Visual reading",
+      "decision": "On 02 three vials or samples run left to right, above two contrasting environments.",
+      "benefit": "Detection, discrimination and identification can be compared before adding context.",
+      "test": "Cover the captions and check if the middle sample still reads as a two-sample task.",
+      "web": []
+    },
+    "T": {
+      "panels": [
+        4,
+        5
+      ],
+      "evidence": "Visual reading",
+      "decision": "04 and 05 distinguish the numbered heading, italic question and smaller body copy.",
+      "benefit": "Readers can move between the chapter structure and a specific everyday example.",
+      "test": "Compare the smallest line of 05 with 02 at 360 pixels wide.",
+      "web": [
+        {
+          "id": "W024",
+          "listing": 24,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "R": {
+      "panels": [
+        7,
+        9
+      ],
+      "evidence": "Visual reading",
+      "decision": "The upper branch, page count and lower boxed line repeat. Three columns on 07 become three horizontal rows on 09.",
+      "benefit": "A stable frame accommodates both convergence and time order.",
+      "test": "Ask readers to follow the steps in 09 before reading its conclusion.",
+      "web": []
+    },
+    "P": {
+      "panels": [
+        3
+      ],
+      "evidence": "Visual reading",
+      "decision": "The madeleine, room and cup on 03 share the same painted surface.",
+      "benefit": "Objects and imagined place can be read as one recalled event.",
+      "test": "This is an illustrative interpretation. Check that a reader distinguishes the imagined setting from documentary evidence.",
+      "web": []
+    },
+    "D": {
+      "panels": [
+        6,
+        7,
+        9
+      ],
+      "evidence": "Visual reading",
+      "decision": "06 labels the sensory cell. 07 shows dispersed inputs converging. 09 changes scale from binding to a brain.",
+      "benefit": "Three views connect the site of detection to transmission.",
+      "test": "These are schematics. Ask which structures receive molecules and which carry signals without displaying the written explanation.",
+      "web": [
+        {
+          "id": "W051",
+          "listing": 51,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "S": {
+      "panels": [
+        1,
+        11,
+        12
+      ],
+      "evidence": "Visual reading",
+      "decision": "01 promises receptors, patterns and memory. 11 compares two concentrations, then 12 invites independent descriptions.",
+      "benefit": "The last step gives readers a way to notice a difference without forcing agreement.",
+      "test": "Without the headings, ask whether the coffee and cabbage represent two doses of the same compound. Then compare descriptions of one cup.",
+      "web": [
+        {
+          "id": "W045",
+          "listing": 45,
+          "relationship": "Comparison"
+        }
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "id": "Chapter 9 · Taste buds",
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/55fcaf0209d2be79f153c062ff9b895561be207f/espresso-coffee/chapters/09_Physiology_of_Perception/9.2_Gustation/Images/20261216/04_Taste_Buds.png",
+      "category": "D",
+      "panel": 6,
+      "relationship": "Comparison"
+    }
+  ]
+}

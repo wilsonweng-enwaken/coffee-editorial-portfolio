@@ -8,6 +8,24 @@ C Color and contrast · L Layout and space · T Typography · R Pattern and rhyt
 
 ## Finished work
 
+### [Hamburg · How did coffee get through those doors?](2026-12-20-coffee-scenery-hamburg-coffee-lift-v1.md)
+
+Coffee Scenery · 2026-12-19 · Reviewed 2026-12-20 · v1 · [Data](2026-12-20-coffee-scenery-hamburg-coffee-lift-v1.json)
+
+Show the path of one sack. Put the cable outside the wall, then turn the line into the storage floor it serves.
+
+### [§9.4 · Can We Measure What We Taste?](2026-12-20-espresso-coffee-9-4-v1.md)
+
+Espresso Coffee · 2026-12-19 · Reviewed 2026-12-20 · v1 · [Data](2026-12-20-espresso-coffee-9-4-v1.json)
+
+Keep the cup and the intensity score constant. Change only the liking score. Readers can then ask what a sensory test actually measures before choosing a scale.
+
+### [§9.3 · How Do We Recognise Coffee by Smell?](2026-12-20-espresso-coffee-9-3-v1.md)
+
+Espresso Coffee · 2026-12-18 · Reviewed 2026-12-20 · v1 · [Data](2026-12-20-espresso-coffee-9-3-v1.json)
+
+Use the repeated botanical frame to keep the chapter in view as the illustrations change scale. The coffee in the opening scene becomes a molecule, a neural signal and a word that two people may choose differently.
+
 ### [Where will she sit?](2026-12-19-room-for-coffee-les-deux-magots-v1.md)
 
 Room for Coffee · 2026-12-19 · Reviewed 2026-12-19 · v1 · [Data](2026-12-19-room-for-coffee-les-deux-magots-v1.json)
@@ -41,11 +59,14 @@ Keep the question in the same place on each ingredient page. Let a change in the
 ## Look up a website
 
 - [UI Movement](https://rocketgems.com/blog/goodbye-uimovement/) · W007 / 7 · [New Orleans · What does a flower have to do with coffee?](2026-12-18-coffee-scenery-new-orleans-chicory-v1.md)
-- [Typewolf](https://www.typewolf.com/) · W024 / 24 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md) · [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md)
-- [Happy Hues](https://www.happyhues.co/) · W034 / 34 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md) · [One coffee, three ceilings.](2026-12-17-room-for-coffee-caffe-florian-v1.md) · [New Orleans · What does a flower have to do with coffee?](2026-12-18-coffee-scenery-new-orleans-chicory-v1.md) · [Where will she sit?](2026-12-19-room-for-coffee-les-deux-magots-v1.md)
+- [Typewolf](https://www.typewolf.com/) · W024 / 24 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md) · [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md) · [§9.3 · How Do We Recognise Coffee by Smell?](2026-12-20-espresso-coffee-9-3-v1.md) · [§9.4 · Can We Measure What We Taste?](2026-12-20-espresso-coffee-9-4-v1.md)
+- [Happy Hues](https://www.happyhues.co/) · W034 / 34 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md) · [One coffee, three ceilings.](2026-12-17-room-for-coffee-caffe-florian-v1.md) · [New Orleans · What does a flower have to do with coffee?](2026-12-18-coffee-scenery-new-orleans-chicory-v1.md) · [Where will she sit?](2026-12-19-room-for-coffee-les-deux-magots-v1.md) · [Hamburg · How did coffee get through those doors?](2026-12-20-coffee-scenery-hamburg-coffee-lift-v1.md) · [§9.3 · How Do We Recognise Coffee by Smell?](2026-12-20-espresso-coffee-9-3-v1.md) · [§9.4 · Can We Measure What We Taste?](2026-12-20-espresso-coffee-9-4-v1.md)
 - [UI Colors](https://uicolors.app/) · W039 / 39 · [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md)
 - [Angle.sh](https://angle.sh/) · W043 / 43 · [One coffee, three ceilings.](2026-12-17-room-for-coffee-caffe-florian-v1.md) · [Where will she sit?](2026-12-19-room-for-coffee-les-deux-magots-v1.md)
+- [Previewed](https://previewed.app/) · W045 / 45 · [§9.3 · How Do We Recognise Coffee by Smell?](2026-12-20-espresso-coffee-9-3-v1.md) · [§9.4 · Can We Measure What We Taste?](2026-12-20-espresso-coffee-9-4-v1.md)
+- [Storyset](https://storyset.com/) · W051 / 51 · [Hamburg · How did coffee get through those doors?](2026-12-20-coffee-scenery-hamburg-coffee-lift-v1.md) · [§9.3 · How Do We Recognise Coffee by Smell?](2026-12-20-espresso-coffee-9-3-v1.md) · [§9.4 · Can We Measure What We Taste?](2026-12-20-espresso-coffee-9-4-v1.md)
 - [Blush](https://docs.blush.design/) · W059 / 59 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md)
+- [Lucide](https://lucide.dev/contribute/icons/design-principles) · W067 / 67 · [Hamburg · How did coffee get through those doors?](2026-12-20-coffee-scenery-hamburg-coffee-lift-v1.md)
 - [Noun Project](https://thenounproject.com/browse/icons/term/coffee/) · W069 / 69 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md)
 - [Unsplash](https://unsplash.com/s/photos/coffee) · W072 / 72 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md) · [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md)
 - [Blender](https://docs.blender.org/manual/en/2.80/editors/3dview/navigate/projections.html) · W091 / 92 · [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md)
