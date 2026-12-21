@@ -6,7 +6,31 @@ Find a decision to study, then follow the original link to its selected frame. R
 
 C Color and contrast · L Layout and space · T Typography · R Pattern and rhythm · P Photography and image treatment · D Diagrams and notation · S Sequence and pacing
 
-27 examples · Updated 2026-12-20
+29 examples · Updated 2026-12-21
+
+## [Does a spritz change grinder static?](https://www.instagram.com/reel/DguouKHxWL2/)
+
+@chionglab · posting account · Grinder, chute close-up, current charge calculation and chart · Reviewed 2026-12-21
+
+**Diagrams and notation · Pattern and rhythm**
+
+The grinder stays in place while the grounds, close-up, figures and trace change together. The caption identifies two conditions with the same 18 g dose. Keep the apparatus still. Name what was added separately from the total that a reader sees.
+
+**Try it**  Can a viewer identify which part of the apparatus stayed fixed and which value changed?
+
+Muted Safari inspection of the reel and visible caption. Publication date, audio and electrostatic model unverified. Independent study.
+
+## [Painted door guardians and fluorescent acrylic](https://www.instagram.com/reels/Dg104ACiWJR/)
+
+@chloemakesdesign · posting account · Door guardian, transparent sheets, exhibition poster and a second illustrated source · Reviewed 2026-12-21
+
+**Color and contrast · Sequence and pacing**
+
+A painted figure and luminous acrylic sheets occupy adjacent positions. Bright pink and orange edges then give the familiar silhouette a new surface. Extract one material property. Keep the original subject recognizable and attach the altered edge to the detail the reader should follow.
+
+**Try it**  Take away the colored glow. Can a viewer still find the same curve on the café, bus and sugar packet?
+
+Muted Safari review. The Buenos Aires edition uses illuminated lettering and a sequence of small local emblems. No reel images included. Posting date unverified. [Documented case · Buenos Aires · The smallest sign](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/posts/buenos-aires-fileteado.md)
 
 ## [Industrial coffee bean roasting](https://www.instagram.com/reel/DghydgNhtr0/)
 

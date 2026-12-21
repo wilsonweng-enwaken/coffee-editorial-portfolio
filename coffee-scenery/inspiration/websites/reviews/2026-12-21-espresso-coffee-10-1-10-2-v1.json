@@ -1,0 +1,222 @@
+{
+  "id": "espresso-coffee-10-1-10-2",
+  "series": "Espresso Coffee",
+  "title": "§§10.1–10.2 · Two Cups a Day. How Much Caffeine?",
+  "date": "2026-12-21",
+  "reviewed": "2026-12-21",
+  "revision": 1,
+  "category_version": 1,
+  "place": "Chapter 10 · Coffee consumption and health",
+  "case": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/18e7c90f9670227bb33c2b91ce01d0ce60bd4274/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/source-notes.md",
+  "gallery": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/18e7c90f9670227bb33c2b91ce01d0ce60bd4274/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/README.md",
+  "question": "How do you compare two drinks when the word “cup” hides their size?",
+  "lesson": "Keep the count at two on both sides of the page. Put volume and caffeine per serving above the two totals. Return to the same drinks in a diary so readers can see which four details they could collect themselves.",
+  "artwork": [
+    {
+      "panel": 1,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/18e7c90f9670227bb33c2b91ce01d0ce60bd4274/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261221/01_Two_Cups.png",
+      "sha256": "37e2132528b029b767e52f05b5d9b7e549e14320081b9257eec5c50bbf04bfdc"
+    },
+    {
+      "panel": 2,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/18e7c90f9670227bb33c2b91ce01d0ce60bd4274/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261221/02_Coffee_as_Food.png",
+      "sha256": "dee06dc468dde9a904b9fa5a21324a8dc637f2415595f1d35dc2c2ce04d291a3"
+    },
+    {
+      "panel": 3,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/18e7c90f9670227bb33c2b91ce01d0ce60bd4274/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.1_Consumption_Patterns/Images/20261221/03_Counting_Cups.png",
+      "sha256": "5b1ce609f75891ea38baf493e2ec5ed8148f30d9223424186a4ed25870584e88"
+    },
+    {
+      "panel": 4,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/18e7c90f9670227bb33c2b91ce01d0ce60bd4274/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.1_Consumption_Patterns/Images/20261221/04_Espresso_and_Filter.png",
+      "sha256": "4bdbf689a9d402bdd90270106b58980eb2d6f30af21730d835788e2383834de9"
+    },
+    {
+      "panel": 5,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/18e7c90f9670227bb33c2b91ce01d0ce60bd4274/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.1_Consumption_Patterns/Images/20261221/05_Caffeine_in_the_Bean.png",
+      "sha256": "fc8594e32f7cd7df35d1b75b671cc3124d02d265ea86022528fe6d202d585a21"
+    },
+    {
+      "panel": 6,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/18e7c90f9670227bb33c2b91ce01d0ce60bd4274/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.1_Consumption_Patterns/Images/20261221/06_Four_Brews.png",
+      "sha256": "876f363cf1fdda564f14365ba7033e56dcf37abc0e3d18a5a4dcb31ab64eb5af"
+    },
+    {
+      "panel": 7,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/18e7c90f9670227bb33c2b91ce01d0ce60bd4274/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.1_Consumption_Patterns/Images/20261221/07_Coffee_by_Country.png",
+      "sha256": "4c7e372151389dda5ea86f7c86bcec5da5d3d1e0eed629f76ce1fbc577f84655"
+    },
+    {
+      "panel": 8,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/18e7c90f9670227bb33c2b91ce01d0ce60bd4274/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.1_Consumption_Patterns/Images/20261221/08_Brewing_Traditions.png",
+      "sha256": "75bd2c3c07fd054c0241cd3f62fd053eca0ea6d68ff929391ce046212a89487f"
+    },
+    {
+      "panel": 9,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/18e7c90f9670227bb33c2b91ce01d0ce60bd4274/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.2_Coffee_Is_More_Than_Caffeine/Images/20261221/09_Coffee_Oils.png",
+      "sha256": "8440661af5d94ed8052750e3490010724711726e8ebc0fbd91caaf1bf5aff6e3"
+    },
+    {
+      "panel": 10,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/18e7c90f9670227bb33c2b91ce01d0ce60bd4274/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.2_Coffee_Is_More_Than_Caffeine/Images/20261221/10_Espresso_Study.png",
+      "sha256": "f5148bf71f3a6d730a9b476eda3b4a30126323e693f52ac115628f56c2390ef0"
+    },
+    {
+      "panel": 11,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/18e7c90f9670227bb33c2b91ce01d0ce60bd4274/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.2_Coffee_Is_More_Than_Caffeine/Images/20261221/11_Caffeine_Beyond_Coffee.png",
+      "sha256": "0c668c0091cdbe7c49bfc8b815db047afe76c0acc159820fefe97ef55edba0e0"
+    },
+    {
+      "panel": 12,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/18e7c90f9670227bb33c2b91ce01d0ce60bd4274/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261221/12_Coffee_Diary.png",
+      "sha256": "32c09162ad49815238fc9fe7e6fa4b5d426fc691ac5f75c1483e60fee47294b3"
+    }
+  ],
+  "references": [
+    {
+      "name": "Chapter 9 · The established botanical series",
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/18e7c90f9670227bb33c2b91ce01d0ce60bd4274/espresso-coffee/chapters/09_Physiology_of_Perception/README.md"
+    }
+  ],
+  "limit": "Retrospective visual review. The source brief requested continuity with Chapter 9. No website or award influence was documented. The illustrations are explanatory and the cups are drawn at illustrative scales. The arithmetic describes examples. It cannot establish a reader’s intake. The reader tests below have not been run.",
+  "categories": {
+    "C": {
+      "panels": [
+        1,
+        4,
+        10
+      ],
+      "evidence": "Visual reading",
+      "decision": "Rust ribbons separate the question from the text. On 04 the totals use the same red on both sides, even though the numbers differ.",
+      "benefit": "A reader can find the comparable pair without treating one number as a warning.",
+      "test": "Reduce the page to grayscale. Can a reader still find both totals before the small print?",
+      "web": [
+        {
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "L": {
+      "panels": [
+        3,
+        4,
+        10
+      ],
+      "evidence": "Visual reading",
+      "decision": "On 04 the two shots and two filter cups sit above aligned rows of volume, caffeine and total. On 10 two café scenes lead into the same three measurements in each column.",
+      "benefit": "The reader can move across a row to compare the same quantity.",
+      "test": "Ask which city has the larger serving and which pair of numbers is in milligrams of caffeine. Record any row slips.",
+      "web": [
+        {
+          "id": "W011",
+          "listing": 11,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "T": {
+      "panels": [
+        4,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "Numbered section headings stay above italic red prompts. Each method in 06 shares a line with a caffeine range, with the serving volume above the rows.",
+      "benefit": "Readers can scan for a method and recover the unit and serving basis.",
+      "test": "At phone width, ask for the serving volume behind the French press range. Check whether readers notice the line above the list.",
+      "web": [
+        {
+          "id": "W024",
+          "listing": 24,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "R": {
+      "panels": [
+        1,
+        4,
+        12
+      ],
+      "evidence": "Visual reading",
+      "decision": "The same espresso and filter pairing returns as a question, a calculation and a diary entry.",
+      "benefit": "Keeping the pair familiar lets each appearance ask a different question.",
+      "test": "Hide the text and ask which two drink types persist when the viewpoint and setting change.",
+      "web": []
+    },
+    "P": {
+      "panels": [
+        2,
+        7,
+        10
+      ],
+      "evidence": "Visual reading",
+      "decision": "Painted scenes show a goat, farms and cafés. Dates and place labels separate a legend, historical figures and measured samples.",
+      "benefit": "Readers can locate each example in time and place before interpreting the numbers.",
+      "test": "Ask which city comparison draws on a measured sample and whether the painted cafés identify specific outlets.",
+      "web": [
+        {
+          "id": "W079",
+          "listing": 79,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "D": {
+      "panels": [
+        1,
+        5,
+        9
+      ],
+      "evidence": "Visual reading",
+      "decision": "Four leaders on the cover identify recipe variables. Panel 05 follows beans, grounds and espresso through three mass calculations. Panel 09 places a mesh screen beside paper.",
+      "benefit": "Three separate views distinguish what goes into a brew, what reaches the cup and what the filter retains.",
+      "test": "Ask what the 75% refers to and which mass is in the grounds. A correct answer needs both the quantity and its unit.",
+      "web": [
+        {
+          "id": "W051",
+          "listing": 51,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "S": {
+      "panels": [
+        1,
+        4,
+        11,
+        12
+      ],
+      "evidence": "Visual reading",
+      "decision": "The first spread asks whether the same drink count can hide different doses. Panel 04 works the example, 11 expands the sources and 12 proposes a diary.",
+      "benefit": "A recipe record becomes a practical way to explain why the initial count was incomplete.",
+      "test": "Give a reader a blank diary. Can they record beans, dry dose, method and volume, then say which value still needs measurement?",
+      "web": [
+        {
+          "id": "W045",
+          "listing": 45,
+          "relationship": "Comparison"
+        }
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "id": "§9.4 · One cup, three questions",
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/18e7c90f9670227bb33c2b91ce01d0ce60bd4274/espresso-coffee/chapters/09_Physiology_of_Perception/Images/20261219/04_Three_Questions.png",
+      "category": "L",
+      "panel": 4,
+      "relationship": "Comparison"
+    },
+    {
+      "id": "Chiong Lab · a fixed coffee dose and one changed input",
+      "url": "https://www.instagram.com/reel/DguouKHxWL2/",
+      "category": "D",
+      "panel": 5,
+      "relationship": "Comparison"
+    }
+  ]
+}

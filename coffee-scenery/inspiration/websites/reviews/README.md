@@ -8,6 +8,18 @@ C Color and contrast · L Layout and space · T Typography · R Pattern and rhyt
 
 ## Finished work
 
+### [§§10.1–10.2 · Two Cups a Day. How Much Caffeine?](2026-12-21-espresso-coffee-10-1-10-2-v1.md)
+
+Espresso Coffee · 2026-12-21 · Reviewed 2026-12-21 · v1 · [Data](2026-12-21-espresso-coffee-10-1-10-2-v1.json)
+
+Keep the count at two on both sides of the page. Put volume and caffeine per serving above the two totals. Return to the same drinks in a diary so readers can see which four details they could collect themselves.
+
+### [Buenos Aires · The smallest sign](2026-12-21-coffee-scenery-buenos-aires-fileteado-v1.md)
+
+Coffee Scenery · 2026-12-21 · Reviewed 2026-12-21 · v1 · [Data](2026-12-21-coffee-scenery-buenos-aires-fileteado-v1.json)
+
+Match the arch of the two names above their portraits. Follow that curve down to the scale of a sugar packet.
+
 ### [Hamburg · How did coffee get through those doors?](2026-12-20-coffee-scenery-hamburg-coffee-lift-v1.md)
 
 Coffee Scenery · 2026-12-19 · Reviewed 2026-12-20 · v1 · [Data](2026-12-20-coffee-scenery-hamburg-coffee-lift-v1.json)
@@ -59,14 +71,17 @@ Keep the question in the same place on each ingredient page. Let a change in the
 ## Look up a website
 
 - [UI Movement](https://rocketgems.com/blog/goodbye-uimovement/) · W007 / 7 · [New Orleans · What does a flower have to do with coffee?](2026-12-18-coffee-scenery-new-orleans-chicory-v1.md)
-- [Typewolf](https://www.typewolf.com/) · W024 / 24 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md) · [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md) · [§9.3 · How Do We Recognise Coffee by Smell?](2026-12-20-espresso-coffee-9-3-v1.md) · [§9.4 · Can We Measure What We Taste?](2026-12-20-espresso-coffee-9-4-v1.md)
-- [Happy Hues](https://www.happyhues.co/) · W034 / 34 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md) · [One coffee, three ceilings.](2026-12-17-room-for-coffee-caffe-florian-v1.md) · [New Orleans · What does a flower have to do with coffee?](2026-12-18-coffee-scenery-new-orleans-chicory-v1.md) · [Where will she sit?](2026-12-19-room-for-coffee-les-deux-magots-v1.md) · [Hamburg · How did coffee get through those doors?](2026-12-20-coffee-scenery-hamburg-coffee-lift-v1.md) · [§9.3 · How Do We Recognise Coffee by Smell?](2026-12-20-espresso-coffee-9-3-v1.md) · [§9.4 · Can We Measure What We Taste?](2026-12-20-espresso-coffee-9-4-v1.md)
+- [Figma](https://help.figma.com/hc/en-us/articles/360040451373-Guide-to-auto-layout-in-Figma) · W011 / 11 · [§§10.1–10.2 · Two Cups a Day. How Much Caffeine?](2026-12-21-espresso-coffee-10-1-10-2-v1.md)
+- [Typewolf](https://www.typewolf.com/) · W024 / 24 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md) · [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md) · [§9.3 · How Do We Recognise Coffee by Smell?](2026-12-20-espresso-coffee-9-3-v1.md) · [§9.4 · Can We Measure What We Taste?](2026-12-20-espresso-coffee-9-4-v1.md) · [§§10.1–10.2 · Two Cups a Day. How Much Caffeine?](2026-12-21-espresso-coffee-10-1-10-2-v1.md)
+- [Velvetyne](https://github.com/velvetyne/Victorianna) · W027 / 27 · [Buenos Aires · The smallest sign](2026-12-21-coffee-scenery-buenos-aires-fileteado-v1.md)
+- [Happy Hues](https://www.happyhues.co/) · W034 / 34 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md) · [One coffee, three ceilings.](2026-12-17-room-for-coffee-caffe-florian-v1.md) · [New Orleans · What does a flower have to do with coffee?](2026-12-18-coffee-scenery-new-orleans-chicory-v1.md) · [Where will she sit?](2026-12-19-room-for-coffee-les-deux-magots-v1.md) · [Hamburg · How did coffee get through those doors?](2026-12-20-coffee-scenery-hamburg-coffee-lift-v1.md) · [§9.3 · How Do We Recognise Coffee by Smell?](2026-12-20-espresso-coffee-9-3-v1.md) · [§9.4 · Can We Measure What We Taste?](2026-12-20-espresso-coffee-9-4-v1.md) · [Buenos Aires · The smallest sign](2026-12-21-coffee-scenery-buenos-aires-fileteado-v1.md) · [§§10.1–10.2 · Two Cups a Day. How Much Caffeine?](2026-12-21-espresso-coffee-10-1-10-2-v1.md)
 - [UI Colors](https://uicolors.app/) · W039 / 39 · [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md)
 - [Angle.sh](https://angle.sh/) · W043 / 43 · [One coffee, three ceilings.](2026-12-17-room-for-coffee-caffe-florian-v1.md) · [Where will she sit?](2026-12-19-room-for-coffee-les-deux-magots-v1.md)
-- [Previewed](https://previewed.app/) · W045 / 45 · [§9.3 · How Do We Recognise Coffee by Smell?](2026-12-20-espresso-coffee-9-3-v1.md) · [§9.4 · Can We Measure What We Taste?](2026-12-20-espresso-coffee-9-4-v1.md)
-- [Storyset](https://storyset.com/) · W051 / 51 · [Hamburg · How did coffee get through those doors?](2026-12-20-coffee-scenery-hamburg-coffee-lift-v1.md) · [§9.3 · How Do We Recognise Coffee by Smell?](2026-12-20-espresso-coffee-9-3-v1.md) · [§9.4 · Can We Measure What We Taste?](2026-12-20-espresso-coffee-9-4-v1.md)
+- [Previewed](https://previewed.app/) · W045 / 45 · [§9.3 · How Do We Recognise Coffee by Smell?](2026-12-20-espresso-coffee-9-3-v1.md) · [§9.4 · Can We Measure What We Taste?](2026-12-20-espresso-coffee-9-4-v1.md) · [§§10.1–10.2 · Two Cups a Day. How Much Caffeine?](2026-12-21-espresso-coffee-10-1-10-2-v1.md)
+- [Storyset](https://storyset.com/) · W051 / 51 · [Hamburg · How did coffee get through those doors?](2026-12-20-coffee-scenery-hamburg-coffee-lift-v1.md) · [§9.3 · How Do We Recognise Coffee by Smell?](2026-12-20-espresso-coffee-9-3-v1.md) · [§9.4 · Can We Measure What We Taste?](2026-12-20-espresso-coffee-9-4-v1.md) · [Buenos Aires · The smallest sign](2026-12-21-coffee-scenery-buenos-aires-fileteado-v1.md) · [§§10.1–10.2 · Two Cups a Day. How Much Caffeine?](2026-12-21-espresso-coffee-10-1-10-2-v1.md)
 - [Blush](https://docs.blush.design/) · W059 / 59 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md)
 - [Lucide](https://lucide.dev/contribute/icons/design-principles) · W067 / 67 · [Hamburg · How did coffee get through those doors?](2026-12-20-coffee-scenery-hamburg-coffee-lift-v1.md)
 - [Noun Project](https://thenounproject.com/browse/icons/term/coffee/) · W069 / 69 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md)
 - [Unsplash](https://unsplash.com/s/photos/coffee) · W072 / 72 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md) · [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md)
+- [Burst](https://www.shopify.com/stock-photos/coffee) · W079 / 79 · [§§10.1–10.2 · Two Cups a Day. How Much Caffeine?](2026-12-21-espresso-coffee-10-1-10-2-v1.md)
 - [Blender](https://docs.blender.org/manual/en/2.80/editors/3dview/navigate/projections.html) · W091 / 92 · [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md)

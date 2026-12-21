@@ -43,3 +43,5 @@ End the thin pink arc at the name printed on a sugar packet. Readers can find a 
 <img src="../../../coffee-scenery/buenos-aires-fileteado/panels/06_The_smallest_sign.png" width="360" alt="A cortado and a pastry on a red tablecloth. A fine pink line traces the curve of the Café Tortoni lettering on a small sugar packet beside the cup. The arch recalls the café sign and bus in the first two pictures.">
 
 **Next test**  Hide the pink arcs. Can a reader still find each name, first over the door, then on the bus and finally beside the cup?
+
+[Seven design checks](../websites/reviews/2026-12-21-coffee-scenery-buenos-aires-fileteado-v1.md) · [Study the reel](../daily/chloe-material-pairings.md)

@@ -13,6 +13,91 @@
   "meaning": "Each file covers one published design revision. A comparison identifies a way to study the work. An influence requires an explicit source. Tests are proposals.",
   "records": [
     {
+      "id": "espresso-coffee-10-1-10-2",
+      "series": "Espresso Coffee",
+      "title": "§§10.1–10.2 · Two Cups a Day. How Much Caffeine?",
+      "date": "2026-12-21",
+      "reviewed": "2026-12-21",
+      "revision": 1,
+      "category_version": 1,
+      "case": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/18e7c90f9670227bb33c2b91ce01d0ce60bd4274/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/source-notes.md",
+      "lesson": "Keep the count at two on both sides of the page. Put volume and caffeine per serving above the two totals. Return to the same drinks in a diary so readers can see which four details they could collect themselves.",
+      "data": "2026-12-21-espresso-coffee-10-1-10-2-v1.json",
+      "guide": "2026-12-21-espresso-coffee-10-1-10-2-v1.md",
+      "web": [
+        {
+          "category": "C",
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "L",
+          "id": "W011",
+          "listing": 11,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "T",
+          "id": "W024",
+          "listing": 24,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "P",
+          "id": "W079",
+          "listing": 79,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "D",
+          "id": "W051",
+          "listing": 51,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "S",
+          "id": "W045",
+          "listing": 45,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    {
+      "id": "buenos-aires-fileteado",
+      "series": "Coffee Scenery",
+      "title": "Buenos Aires · The smallest sign",
+      "date": "2026-12-21",
+      "reviewed": "2026-12-21",
+      "revision": 1,
+      "category_version": 1,
+      "case": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/18e7c90f9670227bb33c2b91ce01d0ce60bd4274/coffee-scenery/inspiration/posts/buenos-aires-fileteado.md",
+      "lesson": "Match the arch of the two names above their portraits. Follow that curve down to the scale of a sugar packet.",
+      "data": "2026-12-21-coffee-scenery-buenos-aires-fileteado-v1.json",
+      "guide": "2026-12-21-coffee-scenery-buenos-aires-fileteado-v1.md",
+      "web": [
+        {
+          "category": "C",
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "T",
+          "id": "W027",
+          "listing": 27,
+          "relationship": "Influence",
+          "evidence_url": "https://github.com/velvetyne/Victorianna"
+        },
+        {
+          "category": "D",
+          "id": "W051",
+          "listing": 51,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    {
       "id": "hamburg-coffee-lift",
       "series": "Coffee Scenery",
       "title": "Hamburg · How did coffee get through those doors?",
@@ -291,5 +376,5 @@
       ]
     }
   ],
-  "through": "2026-12-20"
+  "through": "2026-12-21"
 }

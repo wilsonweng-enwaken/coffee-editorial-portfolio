@@ -74,3 +74,7 @@ Start at [poster 3](daily/george-kempster-botanical-posters.md). Compare the thr
 ### What stays fixed when something changes? · 20 December 2026
 
 Compare the [Hamburg route](websites/reviews/2026-12-20-coffee-scenery-hamburg-coffee-lift-v1.md), [olfaction](websites/reviews/2026-12-20-espresso-coffee-9-3-v1.md) and [tasting scores](websites/reviews/2026-12-20-espresso-coffee-9-4-v1.md). The first follows a load through a building. The second follows a signal through a change of scale. The third keeps the bitterness score fixed while the liking score changes. The [Paris seating study](websites/reviews/2026-12-19-room-for-coffee-les-deux-magots-v1.md) keeps the pavement in place and turns the chairs. Use the panel links to test what a reader sees before reading the explanation.
+
+### A comparison needs one constant · 21 December 2026
+
+[The smallest sign](websites/reviews/2026-12-21-coffee-scenery-buenos-aires-fileteado-v1.md) holds the arch over a portrait while the subject changes from café to bus. [Two Cups a Day](websites/reviews/2026-12-21-espresso-coffee-10-1-10-2-v1.md) holds the count at two while serving size and caffeine dose change. Find the [grinder study](websites/examples/README.md) by its title, “Does a spritz change grinder static?” The reel is an independent comparison. Only the painted guardian and acrylic reel is documented as a daily influence on Buenos Aires.

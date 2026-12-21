@@ -1,0 +1,195 @@
+{
+  "id": "buenos-aires-fileteado",
+  "series": "Coffee Scenery",
+  "title": "Buenos Aires · The smallest sign",
+  "place": "Buenos Aires, Argentina",
+  "date": "2026-12-21",
+  "reviewed": "2026-12-21",
+  "revision": 1,
+  "category_version": 1,
+  "case": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/18e7c90f9670227bb33c2b91ce01d0ce60bd4274/coffee-scenery/inspiration/posts/buenos-aires-fileteado.md",
+  "gallery": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/18e7c90f9670227bb33c2b91ce01d0ce60bd4274/coffee-scenery/buenos-aires-fileteado/README.md",
+  "artwork": [
+    {
+      "panel": 1,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/18e7c90f9670227bb33c2b91ce01d0ce60bd4274/coffee-scenery/buenos-aires-fileteado/panels/01_Buenos_Aires.png",
+      "sha256": "fda6056e86791b50c490d180bb70e3c22619a010bb3418c7c8be31d032cb96c5"
+    },
+    {
+      "panel": 2,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/18e7c90f9670227bb33c2b91ce01d0ce60bd4274/coffee-scenery/buenos-aires-fileteado/panels/02_Line_12.png",
+      "sha256": "c51a627314dd296425306fbd960761014ca99321e43c138b9c1d74afd80c03c3"
+    },
+    {
+      "panel": 3,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/18e7c90f9670227bb33c2b91ce01d0ce60bd4274/coffee-scenery/buenos-aires-fileteado/panels/03_The_painted_curl.png",
+      "sha256": "32fb4d90e229a3194949c6a5c6c2cea98c41e483b13f8ee6845cbef752ad24f6"
+    },
+    {
+      "panel": 4,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/18e7c90f9670227bb33c2b91ce01d0ce60bd4274/coffee-scenery/buenos-aires-fileteado/panels/04_Window_seat.png",
+      "sha256": "90e6496e3107f92c7badadf70d5bc7f1d669ce197907c7fad3fdd94f51e5a2f6"
+    },
+    {
+      "panel": 5,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/18e7c90f9670227bb33c2b91ce01d0ce60bd4274/coffee-scenery/buenos-aires-fileteado/panels/05_Medialunas.png",
+      "sha256": "a70947416743913c1b705ac5b4b4a5b6921b95e7f43107f39ef0d97e17734e28"
+    },
+    {
+      "panel": 6,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/18e7c90f9670227bb33c2b91ce01d0ce60bd4274/coffee-scenery/buenos-aires-fileteado/panels/06_The_smallest_sign.png",
+      "sha256": "c23694777f3da4750e7d35818c810845f9d65a4716582818baf7d59851e65504"
+    }
+  ],
+  "references": [
+    {
+      "name": "@chloemakesdesign · Instagram · Door painting and fluorescent acrylic",
+      "url": "https://www.instagram.com/reels/Dg104ACiWJR/"
+    },
+    {
+      "name": "D&AD · My Japan Railway",
+      "url": "https://www.dandad.org/work/d-ad-awards-archive/my-japan-railway"
+    },
+    {
+      "name": "D&AD · Hiroyuki Kato",
+      "url": "https://www.dandad.org/creative-community/directory/hiroyuki-kato"
+    },
+    {
+      "name": "Velvetyne · Victorianna · W027",
+      "url": "https://github.com/velvetyne/Victorianna"
+    },
+    {
+      "name": "Figma font library · Milonga by Impallari Type",
+      "url": "https://www.figma.com/fonts/milonga/"
+    }
+  ],
+  "question": "What does a café in San Telmo share with a restored Buenos Aires bus?",
+  "lesson": "Match the arch of the two names above their portraits. Follow that curve down to the scale of a sugar packet.",
+  "limit": "Separate documentary photographs. The location of the brush photograph is unconfirmed. The pastry and the packet are visual analogies. The acrylic effect belongs to the graphics. The reel supplied a material analogy. The line leading to a detail is compared retrospectively with the archive’s leading lines study. The proposed tests have no recorded reader results.",
+  "categories": {
+    "C": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "A warm face and pink edge light the headlines. A thin arc points out the bus lettering, pastry and sugar packet.",
+      "benefit": "A single color points readers to a small detail.",
+      "test": "Hide the pink. Can you still trace the arch by its pale edge and the object beneath it?",
+      "web": [
+        {
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "L": {
+      "panels": [
+        1,
+        2
+      ],
+      "evidence": "Visual reading",
+      "decision": "The café name and bus lettering both sit over a portrait. The first swipe lets the eye find the shared arch.",
+      "benefit": "An unexpected comparison becomes visible in one swipe.",
+      "test": "Switch between the first two panels without reading. Does the eye return to the name over the portrait?",
+      "web": []
+    },
+    "T": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "Milonga carries the city and Spanish words. The tilde in porteño stays clear. Helvetica Neue carries the explanation.",
+      "benefit": "Readers can enjoy the ornament without losing the story.",
+      "test": "Check the tilde and the small gaps inside the title at 360 pixels.",
+      "web": [
+        {
+          "id": "W027",
+          "listing": 27,
+          "relationship": "Influence",
+          "evidence_url": "https://github.com/velvetyne/Victorianna"
+        }
+      ]
+    },
+    "R": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "Six original medallions collect an awning, bus, brush, window, pastry and cup. A painted curl returns below the last image.",
+      "benefit": "The little pictures offer a second way to remember the route.",
+      "test": "Cover the words. Can a reader put the six icons in the order in which they appeared?",
+      "web": []
+    },
+    "P": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "Seven real images remain visible behind separate drawing layers. The window reads backwards in the original interior photograph.",
+      "benefit": "Real people and places keep the story connected to a lived café routine.",
+      "test": "Check the window orientation against both originals. Does the shift from outside to inside survive?",
+      "web": []
+    },
+    "D": {
+      "panels": [
+        3
+      ],
+      "evidence": "Documented",
+      "decision": "Three views of one curl progress from flat color to depth and a final bright edge. The sequence is labeled as illustration.",
+      "benefit": "The drawing gives readers a tool for looking at other signs.",
+      "test": "Cover the labels and identify which curl looks most raised.",
+      "web": [
+        {
+          "id": "W051",
+          "listing": 51,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "S": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "Start with a café and a bus. Visit the painter and a window table. Repeat the curve at breakfast and on the packet beside the cup.",
+      "benefit": "The reader gets to find a quieter echo at the scale of a cup.",
+      "test": "Show the last photograph without the arc. Does anyone notice the lettering on the packet?",
+      "web": []
+    }
+  },
+  "comparisons": [
+    {
+      "id": "ig-DgSd1FDlzrH",
+      "url": "https://www.instagram.com/p/DgSd1FDlzrH/?img_index=3",
+      "category": "L",
+      "panel": 1,
+      "relationship": "Comparison"
+    }
+  ]
+}
