@@ -1,0 +1,17 @@
+M. Petracco and R. Viani, “Coffee consumption and health”, in Espresso Coffee, The Science of Quality, 2nd ed., pp. 352–357. Chapter opening and §§10.1–10.2. Fig. 10.1 shows the Ugandan pouches. Table 10.1 provides historical brewing estimates. Figs. 10.2–10.3 report production in 2001 and consumption per person in 2000.
+
+04  The illustrative servings fall within the main ranges in Table 10.1. The espresso contains 70 ÷ 30 ≈ 2.33 mg/mL and the filter coffee 150 ÷ 170 ≈ 0.88 mg/mL. The total doses for two servings are 140 mg and 300 mg. The table separately lists 130 mg in parentheses for espresso without explaining the figure. The examples are neither standard doses nor suggested intake levels.
+
+05  The table uses 1.3% and 2.4% as illustrative caffeine mass fractions for arabica and robusta. At 7,000 mg of dry coffee × 0.013 × 0.75, the estimated caffeine dose is 68.25 mg. The 75% describes the fraction of caffeine extracted from the beans.
+
+09  M. Y. Rendón, M. B. dos Santos Scholz and N. Bragagnolo (2018). Physical characteristics of the paper filter and low cafestol content filter coffee brews. Food Research International, 108, 280–285.
+https://pubmed.ncbi.nlm.nih.gov/29735059/
+
+10  I. A. Ludwig et al. (2014). Variations in caffeine and chlorogenic acid contents of coffees. What are we drinking? Food & Function, 5, 1718–1726. Table 8 reports the medians for the samples. These figures describe cafés in the study, so they should not be used as national averages.
+https://doi.org/10.1039/C4FO00290C
+
+11  US Food and Drug Administration, Spilling the Beans. How Much Caffeine is Too Much?
+https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much
+
+11  US National Library of Medicine, MedlinePlus, Caffeine.
+https://medlineplus.gov/caffeine.html

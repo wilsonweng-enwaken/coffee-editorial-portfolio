@@ -1,0 +1,156 @@
+[
+  {
+    "title": "Bar El Federal.jpg",
+    "creator": "Irenef74",
+    "source": "https://commons.wikimedia.org/wiki/File:Bar_El_Federal.jpg",
+    "short_source": "https://commons.wikimedia.org/?curid=21472415",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "location": "El Federal, San Telmo, Buenos Aires, Argentina",
+    "date": "2012-09-19",
+    "notes": "Corner entrance of Bar El Federal. The lettering arches above a portrait.",
+    "sha256": "bbb7bfe85a153a0edbdd297550de7320f11febba547b955ae0dd07333d210963",
+    "dimensions": [
+      2844,
+      2448
+    ],
+    "sha1_validated": true,
+    "encoded_dimensions": [
+      2844,
+      2448
+    ],
+    "orientation": 1,
+    "frames": "01",
+    "treatment": "Vertical crop and richer blue shadows. Original lettering occupies the lower field.",
+    "reviewed": "2026-12-21"
+  },
+  {
+    "title": "Colectivo línea 12 Bedford fileteado parte trasera.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Colectivo_l%C3%ADnea_12_Bedford_fileteado_parte_trasera.JPG",
+    "creator": "Roberto Fiadone",
+    "date": "2014-06-20",
+    "location": "Buenos Aires line 12 bus, Argentina, exact photo site unconfirmed",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "Rear of a restored Bedford from Line 12. Paintwork credited to Dinare. The photo site is unconfirmed.",
+    "short_source": "https://commons.wikimedia.org/?curid=34995864",
+    "sha256": "a8b2022745d7c6f517454ebb1029eb8c9e0b515adf5592fdace09a6aa106b97c",
+    "dimensions": [
+      2254,
+      2257
+    ],
+    "frames": "02",
+    "treatment": "Wide crop of the painted panel. Softened yellow cast and added a luminous line above the name.",
+    "reviewed": "2026-12-21"
+  },
+  {
+    "title": "Fileteador Adrián Clara.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fileteador_Adri%C3%A1n_Clara.jpg",
+    "creator": "Gustavo Milstein",
+    "date": "2017-11-01",
+    "location": "Argentina, exact site unconfirmed",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "notes": "Hand of filete artist Adrián Clara. Exact location unconfirmed. The source notes incomplete community consent documentation.",
+    "short_source": "https://commons.wikimedia.org/?curid=134274229",
+    "sha256": "6d624a9201ce0ac8b039b9a781326c80cb07ca72b4615e597ce32f03c98af2c7",
+    "dimensions": [
+      3480,
+      2448
+    ],
+    "frames": "03",
+    "treatment": "Close crop isolates the brush and hand, excluding the face. Restrained blue lift and dark edges.",
+    "reviewed": "2026-12-21"
+  },
+  {
+    "title": "Café Margot, el emblemático cafe de Boedo.jpg",
+    "creator": "Lucia Pallero",
+    "source": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Margot,_el_emblem%C3%A1tico_cafe_de_Boedo.jpg",
+    "short_source": "https://commons.wikimedia.org/?curid=72431348",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "location": "Café Margot, Avenida Boedo 857, Boedo, Buenos Aires, Argentina",
+    "date": "2018-08-27",
+    "notes": "Upper image. Café Margot above the doorway in Boedo.",
+    "sha256": "ff128f8863efcd2bf8c0c05a5c225c3620658e72a138bb0f745eea93f19c210e",
+    "dimensions": [
+      3024,
+      4032
+    ],
+    "sha1_validated": true,
+    "encoded_dimensions": [
+      4032,
+      3024
+    ],
+    "orientation": 6,
+    "frames": "04",
+    "treatment": "Upright detail of the nameplate, retaining the painted curls. Toned down bright stone.",
+    "reviewed": "2026-12-21"
+  },
+  {
+    "title": "Café Margot inteior.jpg",
+    "creator": "Unknown author / Turismo de Buenos Aires",
+    "source": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Margot_inteior.jpg",
+    "short_source": "https://commons.wikimedia.org/?curid=124644326",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "location": "Café Margot, Boedo, Buenos Aires, Argentina",
+    "date": "2022-10-01",
+    "notes": "Lower image. The glass shows CAFÉ in reverse from inside the room. City image matched to Commons.",
+    "sha256": "5f159802aa22d1e1a2b721147f6b82ed1f47665ad49e14ad00c7015206a1e7a1",
+    "dimensions": [
+      1200,
+      489
+    ],
+    "sha1_validated": true,
+    "encoded_dimensions": [
+      1200,
+      489
+    ],
+    "orientation": 1,
+    "retrieved_from": "https://turismo.buenosaires.gob.ar/sites/turismo/files/cafe_margot_inteior_salon_1200.jpg",
+    "frames": "04",
+    "treatment": "Wide view with window, tables and writing. Slight warmth. No reversal of the photograph.",
+    "reviewed": "2026-12-21"
+  },
+  {
+    "title": "Café y medialunas en Buenos Aires.jpg",
+    "creator": "Ivanmartinez",
+    "source": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_y_medialunas_en_Buenos_Aires.jpg",
+    "short_source": "https://commons.wikimedia.org/?curid=11608136",
+    "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Caf%C3%A9_y_medialunas_en_Buenos_Aires.jpg/1920px-Caf%C3%A9_y_medialunas_en_Buenos_Aires.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "location": "Buenos Aires, Argentina",
+    "date": "2009-07-25 (Commons), 2009-08-25 (EXIF)",
+    "notes": "Coffee and two medialunas at breakfast. Year is certain. Commons and EXIF months differ. The source is a 1920 px rendition.",
+    "sha256": "dd76ee37872c9ba896a71cac0844c0026e8aa372133b7d215587a7d8caa47da5",
+    "dimensions": [
+      1920,
+      1440
+    ],
+    "frames": "05",
+    "treatment": "Tighter crop with warmed pastry highlights. An added arc follows the pastry on the right.",
+    "reviewed": "2026-12-21"
+  },
+  {
+    "title": "Cafe cortado y un medialuna.jpg",
+    "creator": "Natalie HG",
+    "source": "https://commons.wikimedia.org/wiki/File:Cafe_cortado_y_un_medialuna.jpg",
+    "short_source": "https://commons.wikimedia.org/?curid=39273854",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Cafe_cortado_y_un_medialuna.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "location": "Buenos Aires, Argentina",
+    "date": "2008-12-16",
+    "notes": "The packet reads Café Tortoni. The photographer confirms Buenos Aires. The venue is not independently established.",
+    "sha256": "4d0042493e316baa344de728306829836fc2eaf5ad041867ed629ca105848c47",
+    "dimensions": [
+      3456,
+      2304
+    ],
+    "frames": "06",
+    "treatment": "Tight cup and packet crop. Brighter reds. A drawn arc points out the name without covering it.",
+    "reviewed": "2026-12-21"
+  }
+]

@@ -293,5 +293,18 @@
     "stories": [
       "hamburg-coffee-lift"
     ]
+  },
+  {
+    "id": "buenos-aires",
+    "place": "Buenos Aires",
+    "label": "Buenos Aires",
+    "coordinates": [
+      -58.37416,
+      -34.61959
+    ],
+    "scope": "Bar El Federal in San Telmo, the opening scene. The story visits several places in Buenos Aires. Coordinates https://mapcarta.com/N2722510492",
+    "stories": [
+      "buenos-aires-fileteado"
+    ]
   }
 ]

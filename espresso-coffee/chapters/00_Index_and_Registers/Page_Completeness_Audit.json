@@ -1371,5 +1371,43 @@
       "09_Physiology_of_Perception/Images/20261219/15_Sensory_Statistics.png",
       "09_Physiology_of_Perception/Images/20261219/16_Two_Tasting_Notes.png"
     ]
+  },
+  {
+    "section": "10.1–10.2",
+    "version": "20261221",
+    "file_count": 12,
+    "printed_total": 12,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_NUMBERED",
+    "note": "Twelve distinct original PNGs match the printed sequence and the final list. Panels 01, 02 and 12 are shared chapter material.",
+    "files": [
+      "10_Coffee_Consumption_and_Health/Images/20261221/01_Two_Cups.png",
+      "10_Coffee_Consumption_and_Health/Images/20261221/02_Coffee_as_Food.png",
+      "10_Coffee_Consumption_and_Health/10.1_Consumption_Patterns/Images/20261221/03_Counting_Cups.png",
+      "10_Coffee_Consumption_and_Health/10.1_Consumption_Patterns/Images/20261221/04_Espresso_and_Filter.png",
+      "10_Coffee_Consumption_and_Health/10.1_Consumption_Patterns/Images/20261221/05_Caffeine_in_the_Bean.png",
+      "10_Coffee_Consumption_and_Health/10.1_Consumption_Patterns/Images/20261221/06_Four_Brews.png",
+      "10_Coffee_Consumption_and_Health/10.1_Consumption_Patterns/Images/20261221/07_Coffee_by_Country.png",
+      "10_Coffee_Consumption_and_Health/10.1_Consumption_Patterns/Images/20261221/08_Brewing_Traditions.png",
+      "10_Coffee_Consumption_and_Health/10.2_Coffee_Is_More_Than_Caffeine/Images/20261221/09_Coffee_Oils.png",
+      "10_Coffee_Consumption_and_Health/10.2_Coffee_Is_More_Than_Caffeine/Images/20261221/10_Espresso_Study.png",
+      "10_Coffee_Consumption_and_Health/10.2_Coffee_Is_More_Than_Caffeine/Images/20261221/11_Caffeine_Beyond_Coffee.png",
+      "10_Coffee_Consumption_and_Health/Images/20261221/12_Coffee_Diary.png"
+    ]
   }
 ]

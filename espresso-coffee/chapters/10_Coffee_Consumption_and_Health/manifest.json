@@ -1,0 +1,186 @@
+{
+  "title": "Two Cups a Day. How Much Caffeine?",
+  "section": "10.1–10.2",
+  "source_date": "2026-12-21",
+  "verified": "2026-12-21",
+  "original_count": 12,
+  "panels": [
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261221/01_Two_Cups.png",
+      "size": 2922487,
+      "sha": "8286ba8cde79526fb7f37341e44345c6e3940306",
+      "sha256": "37e2132528b029b767e52f05b5d9b7e549e14320081b9257eec5c50bbf04bfdc",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "section": "10",
+      "printed_index": 1,
+      "printed_total": 12,
+      "title": "Two Cups a Day. How Much Caffeine?"
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261221/02_Coffee_as_Food.png",
+      "size": 3113396,
+      "sha": "e9875819ab2bbd08b00a9d8dcb7f7cb5040126f2",
+      "sha256": "dee06dc468dde9a904b9fa5a21324a8dc637f2415595f1d35dc2c2ce04d291a3",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "section": "10",
+      "printed_index": 2,
+      "printed_total": 12,
+      "title": "Coffee as food"
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.1_Consumption_Patterns/Images/20261221/03_Counting_Cups.png",
+      "size": 2597854,
+      "sha": "4ec9b280a74987307273b3a19bec2253cd07153e",
+      "sha256": "5b1ce609f75891ea38baf493e2ec5ed8148f30d9223424186a4ed25870584e88",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "section": "10.1",
+      "printed_index": 3,
+      "printed_total": 12,
+      "title": "10.1 Counting cups"
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.1_Consumption_Patterns/Images/20261221/04_Espresso_and_Filter.png",
+      "size": 2672827,
+      "sha": "371bebc65e0132e41b3e0f3441306bdc529046bd",
+      "sha256": "4bdbf689a9d402bdd90270106b58980eb2d6f30af21730d835788e2383834de9",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "section": "10.1",
+      "printed_index": 4,
+      "printed_total": 12,
+      "title": "10.1 Two cups each"
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.1_Consumption_Patterns/Images/20261221/05_Caffeine_in_the_Bean.png",
+      "size": 2474346,
+      "sha": "0c44bb760694e8f26c99afa6c6b67aa968bb0cd9",
+      "sha256": "fc8594e32f7cd7df35d1b75b671cc3124d02d265ea86022528fe6d202d585a21",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "section": "10.1",
+      "printed_index": 5,
+      "printed_total": 12,
+      "title": "10.1 Inside the bean"
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.1_Consumption_Patterns/Images/20261221/06_Four_Brews.png",
+      "size": 2373922,
+      "sha": "7f49aee22678a579a5b5019719d36574c0fde61f",
+      "sha256": "876f363cf1fdda564f14365ba7033e56dcf37abc0e3d18a5a4dcb31ab64eb5af",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "section": "10.1",
+      "printed_index": 6,
+      "printed_total": 12,
+      "title": "10.1 Four brews"
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.1_Consumption_Patterns/Images/20261221/07_Coffee_by_Country.png",
+      "size": 2785571,
+      "sha": "39e045430848da8998b150c9aa3e9993e38efe5a",
+      "sha256": "4c7e372151389dda5ea86f7c86bcec5da5d3d1e0eed629f76ce1fbc577f84655",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "section": "10.1",
+      "printed_index": 7,
+      "printed_total": 12,
+      "title": "10.1 Counting coffee"
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.1_Consumption_Patterns/Images/20261221/08_Brewing_Traditions.png",
+      "size": 2437963,
+      "sha": "8f9f74c38625fc1ffbdb119311ac06a27a6fed42",
+      "sha256": "75bd2c3c07fd054c0241cd3f62fd053eca0ea6d68ff929391ce046212a89487f",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "section": "10.1",
+      "printed_index": 8,
+      "printed_total": 12,
+      "title": "10.1 How water moves"
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.2_Coffee_Is_More_Than_Caffeine/Images/20261221/09_Coffee_Oils.png",
+      "size": 2655091,
+      "sha": "328648416fa6e45651b1062f2f0118ca9c9bcfd4",
+      "sha256": "8440661af5d94ed8052750e3490010724711726e8ebc0fbd91caaf1bf5aff6e3",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "section": "10.2",
+      "printed_index": 9,
+      "printed_total": 12,
+      "title": "10.2 Coffee oils"
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.2_Coffee_Is_More_Than_Caffeine/Images/20261221/10_Espresso_Study.png",
+      "size": 2944629,
+      "sha": "54abc6db80324518261da3dd9ad7df16d64d4c4f",
+      "sha256": "f5148bf71f3a6d730a9b476eda3b4a30126323e693f52ac115628f56c2390ef0",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "section": "10.2",
+      "printed_index": 10,
+      "printed_total": 12,
+      "title": "10.2 Inside 104 espressos"
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.2_Coffee_Is_More_Than_Caffeine/Images/20261221/11_Caffeine_Beyond_Coffee.png",
+      "size": 2681122,
+      "sha": "da2298edacae53569274cc8dfb19a1db130170c4",
+      "sha256": "0c668c0091cdbe7c49bfc8b815db047afe76c0acc159820fefe97ef55edba0e0",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "section": "10.2",
+      "printed_index": 11,
+      "printed_total": 12,
+      "title": "10.2 Beyond coffee"
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261221/12_Coffee_Diary.png",
+      "size": 2894325,
+      "sha": "cff3251a92caf6590ca32c01fe5c1e4b4ed06d70",
+      "sha256": "32c09162ad49815238fc9fe7e6fa4b5d426fc691ac5f75c1483e60fee47294b3",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "section": "10",
+      "printed_index": 12,
+      "printed_total": 12,
+      "title": "10.1–10.2 A coffee diary"
+    }
+  ],
+  "caption_versions": [
+    "caption-reply.txt",
+    "caption-notes.txt"
+  ],
+  "alt": "alt-text.txt",
+  "sources": [
+    "sources-and-calculations.txt",
+    "source-notes.md"
+  ]
+}

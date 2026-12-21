@@ -66,3 +66,8 @@ Illustrated notes from *Espresso Coffee: The Science of Quality*. Each section b
 - [9.2 — Gustation](chapters/09_Physiology_of_Perception/9.2_Gustation/README.md)
 - [9.3 — Olfaction](chapters/09_Physiology_of_Perception/9.3_Olfaction/README.md) · 12 panels
 - [9.4 — Human chemosensory psychophysics](chapters/09_Physiology_of_Perception/9.4_Human_Chemosensory_Psychophysics/README.md) · 16 panels
+
+### [Chapter 10 — Coffee consumption and health](chapters/10_Coffee_Consumption_and_Health/README.md)
+
+- [10.1 — Consumption patterns](chapters/10_Coffee_Consumption_and_Health/10.1_Consumption_Patterns/README.md)
+- [10.2 — Coffee is more than caffeine](chapters/10_Coffee_Consumption_and_Health/10.2_Coffee_Is_More_Than_Caffeine/README.md)

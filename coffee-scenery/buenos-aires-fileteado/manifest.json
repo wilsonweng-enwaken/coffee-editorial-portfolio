@@ -1,0 +1,82 @@
+{
+  "id": "buenos-aires-fileteado",
+  "title": "Buenos Aires · The smallest sign",
+  "date": "2026-12-21",
+  "format": "Carousel",
+  "frame_count": 6,
+  "panels": [
+    {
+      "path": "coffee-scenery/buenos-aires-fileteado/panels/01_Buenos_Aires.png",
+      "size": 2086612,
+      "sha": "cbc3e738dc55c3821d4e9a490e42f793d551f843",
+      "sha256": "fda6056e86791b50c490d180bb70e3c22619a010bb3418c7c8be31d032cb96c5",
+      "printed_index": 1,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "Buenos Aires"
+    },
+    {
+      "path": "coffee-scenery/buenos-aires-fileteado/panels/02_Line_12.png",
+      "size": 1543139,
+      "sha": "168b45989a9d2623275cfb06d00bf3c7e4600356",
+      "sha256": "c51a627314dd296425306fbd960761014ca99321e43c138b9c1d74afd80c03c3",
+      "printed_index": 2,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "Fileteado porteño"
+    },
+    {
+      "path": "coffee-scenery/buenos-aires-fileteado/panels/03_The_painted_curl.png",
+      "size": 1990704,
+      "sha": "756cc24dc9fed9a900a08984498f1eafc262b2da",
+      "sha256": "32fb4d90e229a3194949c6a5c6c2cea98c41e483b13f8ee6845cbef752ad24f6",
+      "printed_index": 3,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "A curl of paint"
+    },
+    {
+      "path": "coffee-scenery/buenos-aires-fileteado/panels/04_Window_seat.png",
+      "size": 2522460,
+      "sha": "33eacc6da7ab9d6fe3b1a7f0a4294c4894dce0d3",
+      "sha256": "90e6496e3107f92c7badadf70d5bc7f1d669ce197907c7fad3fdd94f51e5a2f6",
+      "printed_index": 4,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "A window seat"
+    },
+    {
+      "path": "coffee-scenery/buenos-aires-fileteado/panels/05_Medialunas.png",
+      "size": 1876300,
+      "sha": "d8ef391a1080fbb5bbd28ca5477c48e6637fd497",
+      "sha256": "a70947416743913c1b705ac5b4b4a5b6921b95e7f43107f39ef0d97e17734e28",
+      "printed_index": 5,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "Medialunas"
+    },
+    {
+      "path": "coffee-scenery/buenos-aires-fileteado/panels/06_The_smallest_sign.png",
+      "size": 2003172,
+      "sha": "d8ba5a6ec56d5ac93025f58e1b2018713de7d5d1",
+      "sha256": "c23694777f3da4750e7d35818c810845f9d65a4716582818baf7d59851e65504",
+      "printed_index": 6,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "The smallest sign"
+    }
+  ],
+  "credits": [
+    "rights-and-credits.md",
+    "photo-credits.json"
+  ],
+  "caption": "caption.txt",
+  "alt_text": "alt-text.txt",
+  "sources": "design-notes.md"
+}

@@ -38,6 +38,7 @@ Visual stories about the rituals, places, and people around a cup of coffee. Eac
 | Mexico · Xochimilco | [Café de olla](coffee-scenery/mexico-cafe-de-olla/README.md) |
 | United States · New Orleans | [What does a flower have to do with coffee?](coffee-scenery/new-orleans-chicory/README.md) |
 | Germany · Hamburg | [How did coffee get through those doors?](coffee-scenery/hamburg-coffee-lift/README.md) |
+| Argentina · Buenos Aires | [The smallest sign](coffee-scenery/buenos-aires-fileteado/README.md) |
 
 ## Room for Coffee
 
@@ -113,3 +114,8 @@ Illustrated notes from *Espresso Coffee: The Science of Quality*. Each section b
 - [9.2 — Gustation](espresso-coffee/chapters/09_Physiology_of_Perception/9.2_Gustation/README.md)
 - [9.3 — Olfaction](espresso-coffee/chapters/09_Physiology_of_Perception/9.3_Olfaction/README.md) · 12 panels
 - [9.4 — Human chemosensory psychophysics](espresso-coffee/chapters/09_Physiology_of_Perception/9.4_Human_Chemosensory_Psychophysics/README.md) · 16 panels
+
+### [Chapter 10 — Coffee consumption and health](espresso-coffee/chapters/10_Coffee_Consumption_and_Health/README.md)
+
+- [10.1 — Consumption patterns](espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.1_Consumption_Patterns/README.md)
+- [10.2 — Coffee is more than caffeine](espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.2_Coffee_Is_More_Than_Caffeine/README.md)

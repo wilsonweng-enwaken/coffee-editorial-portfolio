@@ -42,3 +42,5 @@ Visual stories about coffee, people and place.
 - [New Orleans · What does a flower have to do with coffee?](new-orleans-chicory/README.md) — 6 frames · [design study](inspiration/posts/new-orleans-chicory.md)
 
 - [Hamburg · How did coffee get through those doors?](hamburg-coffee-lift/README.md) — 6 frames · [design study](inspiration/posts/hamburg-coffee-lift.md)
+
+- [Buenos Aires · The smallest sign](buenos-aires-fileteado/README.md) — 6 frames · [design study](inspiration/posts/buenos-aires-fileteado.md)

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "repository": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio",
   "website_library": {
     "guide": "websites/README.md",
@@ -1756,6 +1756,91 @@
         "coffee-scenery/hamburg-coffee-lift/panels/06_A_seat_by_the_roaster.png"
       ],
       "case_study": "coffee-scenery/inspiration/posts/hamburg-coffee-lift.md"
+    },
+    {
+      "id": "buenos-aires-fileteado",
+      "repo": "buenos-aires-fileteado",
+      "title": "The smallest sign",
+      "place": "Buenos Aires, Argentina",
+      "date": "2026-12-21",
+      "awards": [
+        "D2024"
+      ],
+      "refs": [
+        "D2024-02",
+        "D2024-03",
+        "D2024-04",
+        "D2024-05"
+      ],
+      "daily": [
+        "chloe-material-pairings"
+      ],
+      "summary": "A café sign and a restored Line 12 bus share an arch. It reappears at breakfast on the scale of a sugar packet.",
+      "provenance": "The production study credits the Dentsu Tokyo station stamps, the acrylic pairing in @chloemakesdesign’s reel and the W027 ornamental lettering study.",
+      "applications": [
+        [
+          "1",
+          "Buenos Aires",
+          "Frame the arched name and portrait at El Federal above a curved title.",
+          "Readers know what to look for when they swipe.",
+          "The pink edge belongs to the headline."
+        ],
+        [
+          "2",
+          "Fileteado porteño",
+          "Hold the name and portrait in a similar position on the restored Line 12 bus.",
+          "The two objects become easy to compare without a split screen.",
+          "The photograph does not identify a location on the bus route."
+        ],
+        [
+          "3",
+          "A curl of paint",
+          "Repeat one illustrated curl, adding a shadow and then a highlight.",
+          "Three views isolate the marks that suggest a raised surface.",
+          "This is an analytical illustration. The photograph records a brush and hand."
+        ],
+        [
+          "4",
+          "A window seat",
+          "Set a street view above an interior view at Café Margot, preserving the reversed lettering on the glass.",
+          "The word CAFÉ lets a reader work out which side of the window they are on.",
+          "These photographs date from different years."
+        ],
+        [
+          "5",
+          "Medialunas",
+          "Trace one crescent on a plate of medialunas.",
+          "The familiar arch moves from a painted name to a breakfast table.",
+          "The shape is a visual rhyme. There is no claim about the pastry’s origin."
+        ],
+        [
+          "6",
+          "The smallest sign",
+          "End the thin pink arc at the name printed on a sugar packet.",
+          "Readers can find a small echo of the first sign beside the cortado.",
+          "A packet bearing the name Café Tortoni cannot establish where the picture was made."
+        ]
+      ],
+      "examples": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "frame_count": 6,
+      "provenance_status": "documented",
+      "media": "Seven credited photographs, original vector ornaments and Milonga lettering. See the terms for each image.",
+      "panels": [
+        "coffee-scenery/buenos-aires-fileteado/panels/01_Buenos_Aires.png",
+        "coffee-scenery/buenos-aires-fileteado/panels/02_Line_12.png",
+        "coffee-scenery/buenos-aires-fileteado/panels/03_The_painted_curl.png",
+        "coffee-scenery/buenos-aires-fileteado/panels/04_Window_seat.png",
+        "coffee-scenery/buenos-aires-fileteado/panels/05_Medialunas.png",
+        "coffee-scenery/buenos-aires-fileteado/panels/06_The_smallest_sign.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/buenos-aires-fileteado.md"
     }
   ],
   "daily_references": [
@@ -2374,6 +2459,27 @@
       ],
       "applications": [
         "hamburg-coffee-lift"
+      ]
+    },
+    {
+      "id": "chloe-material-pairings",
+      "title": "Painted door guardians and fluorescent acrylic",
+      "reviewed": "2026-12-21",
+      "creator": "@chloemakesdesign · posting account",
+      "url": "https://www.instagram.com/reels/Dg104ACiWJR/",
+      "observed": [
+        "A painted figure and luminous acrylic sheets occupy adjacent positions. Bright pink and orange edges then give the familiar silhouette a new surface."
+      ],
+      "lesson": "Extract one material property. Keep the original subject recognizable and attach the altered edge to the detail the reader should follow.",
+      "limit": "Muted Safari review. The Buenos Aires edition uses illuminated lettering and a sequence of small local emblems. No reel images included. Posting date unverified.",
+      "examples": [
+        {
+          "label": "Door guardian, transparent sheets, exhibition poster and a second illustrated source",
+          "url": "https://www.instagram.com/reels/Dg104ACiWJR/"
+        }
+      ],
+      "applications": [
+        "buenos-aires-fileteado"
       ]
     }
   ],

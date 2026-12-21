@@ -34,6 +34,7 @@ Coffee stories about the places, rituals and rooms people share.
 - **Xochimilco, Mexico City, Mexico** · [Café de olla · Three plants, one pot](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/mexico-cafe-de-olla/README.md)
 - **New Orleans, Louisiana, USA** · [What does a flower have to do with coffee?](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/new-orleans-chicory/README.md)
 - **Hamburg, Germany** · [How did coffee get through those doors?](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/hamburg-coffee-lift/README.md)
+- **Buenos Aires, Argentina** · [The smallest sign](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/buenos-aires-fileteado/README.md)
 
 ## Room for Coffee
 

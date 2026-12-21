@@ -1,6 +1,6 @@
-# Espresso Coffee — Chapters 2–9
+# Espresso Coffee — Chapters 2–10
 
-332 original image files, organized by chapter and subsection. This is a preservation archive: individual pages, alternate versions and composite sheets retain their original artwork. Source dates run from 4 November to 19 December 2026.
+344 original image files, organized by chapter and subsection. This is a preservation archive: individual pages, alternate versions and composite sheets retain their original artwork. Source dates run from 4 November to 21 December 2026.
 
 [Page completeness audit](00_Index_and_Registers/Page_Completeness_Audit.md) · [Image inventory](00_Index_and_Registers/Image_Register.csv) · [Downloadable visual directory](Directory.html)
 
@@ -14,6 +14,7 @@ The audit checks the printed page index and total. Complete numbered sets have e
 - [Chapter 7 — Percolation](07_Percolation/README.md)
 - [Chapter 8 — The Cup](08_The_Cup/README.md)
 - [Chapter 9 — Physiology of Perception](09_Physiology_of_Perception/README.md)
+- [Chapter 10 — Coffee consumption and health](10_Coffee_Consumption_and_Health/README.md)
 
 Recovered ZIP packages were CRC-tested and every archived PNG was decoded. Page numbering was read using OCR, with composite and ambiguous variants visually checked. This recovery does not constitute a new scientific review of every claim. Source book photographs and presenter video packages are outside this public image archive.
 
@@ -34,3 +35,5 @@ The 17 December release adds all twelve numbered [§§9.1–9.2.5 panels](09_Phy
 18 December 2026 · [§9.3 Olfaction](09_Physiology_of_Perception/9.3_Olfaction/README.md) adds the caption and a reading guide through §9.3.6. All twelve original panels were recovered on 19 December and appear in printed order.
 
 19 December 2026 · [§9.4 Human chemosensory psychophysics](09_Physiology_of_Perception/9.4_Human_Chemosensory_Psychophysics/README.md) adds 16 numbered panels, the original caption, and notes on the scales, sensory tests and worked examples through §9.4.5.
+
+21 December 2026 · [§§10.1–10.2](10_Coffee_Consumption_and_Health/README.md) adds 12 original panels, two caption versions and the calculations for “Two Cups a Day”. The introduction and final diary sit on the chapter page.

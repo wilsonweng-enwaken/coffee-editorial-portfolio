@@ -408,6 +408,23 @@
           53.54333
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "buenos-aires",
+      "properties": {
+        "title": "Buenos Aires",
+        "description": "Bar El Federal in San Telmo, the opening scene. The story visits several places in Buenos Aires. Coordinates https://mapcarta.com/N2722510492<br><br><a href=\"https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/buenos-aires-fileteado/README.md\" target=\"_blank\" rel=\"noopener\">The smallest sign</a>",
+        "marker-color": "#9e472d",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.37416,
+          -34.61959
+        ]
+      }
     }
   ]
 }
