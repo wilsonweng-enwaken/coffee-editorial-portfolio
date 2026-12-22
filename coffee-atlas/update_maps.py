@@ -114,8 +114,8 @@ def linked_pin(pin, point, box_data, stories, radius):
     name = f"{pin['place']} · {pin['series']} · {titles}"
     end_x = left if x < left else right
     symbol = marker(x, y, pin["series"])
-    if pin["series"] == SCENERY and radius < 5.5:
-        symbol = f'<circle class="marker" cx="{x:.1f}" cy="{y:.1f}" r="{max(1, radius - .6):.1f}" fill="{color}" style="stroke-width:1"/>' 
+    if pin["id"] in {"costa-rica", "boquete"} and radius < 5.5:
+        symbol = f'<circle class="marker" cx="{x:.1f}" cy="{y:.1f}" r="{max(1, radius - .6):.1f}" fill="{color}" style="stroke-width:1"/>'
     return (
         f'<a href="{html.escape(href, quote=True)}" aria-label="{html.escape(name, quote=True)}">'
         f'<title>{html.escape(name)}{"" if pin["series"] == SCENERY and name.endswith(("?", "!", ".")) else "."} {html.escape(pin["scope"])}</title>'
