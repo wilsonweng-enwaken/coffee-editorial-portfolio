@@ -8,6 +8,12 @@ C Color and contrast · L Layout and space · T Typography · R Pattern and rhyt
 
 ## Finished work
 
+### [Boquete · Who put jasmine in the coffee?](2026-12-22-coffee-scenery-boquete-geisha-v1.md)
+
+Coffee Scenery · 2026-12-22 · Reviewed 2026-12-22 · v1 · [Data](2026-12-22-coffee-scenery-boquete-geisha-v1.json)
+
+Isolate the two lines on the card. The place takes you to Boquete and the aroma gives the fragments a shape when they meet again.
+
 ### [§§10.1–10.2 · Two Cups a Day. How Much Caffeine?](2026-12-21-espresso-coffee-10-1-10-2-v1.md)
 
 Espresso Coffee · 2026-12-21 · Reviewed 2026-12-21 · v1 · [Data](2026-12-21-espresso-coffee-10-1-10-2-v1.json)
@@ -82,6 +88,7 @@ Keep the question in the same place on each ingredient page. Let a change in the
 - [Blush](https://docs.blush.design/) · W059 / 59 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md)
 - [Lucide](https://lucide.dev/contribute/icons/design-principles) · W067 / 67 · [Hamburg · How did coffee get through those doors?](2026-12-20-coffee-scenery-hamburg-coffee-lift-v1.md)
 - [Noun Project](https://thenounproject.com/browse/icons/term/coffee/) · W069 / 69 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md)
+- [Pexels](https://www.pexels.com/search/coffee/) · W071 / 71 · [Boquete · Who put jasmine in the coffee?](2026-12-22-coffee-scenery-boquete-geisha-v1.md)
 - [Unsplash](https://unsplash.com/s/photos/coffee) · W072 / 72 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md) · [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md)
 - [Burst](https://www.shopify.com/stock-photos/coffee) · W079 / 79 · [§§10.1–10.2 · Two Cups a Day. How Much Caffeine?](2026-12-21-espresso-coffee-10-1-10-2-v1.md)
 - [Blender](https://docs.blender.org/manual/en/2.80/editors/3dview/navigate/projections.html) · W091 / 92 · [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md)

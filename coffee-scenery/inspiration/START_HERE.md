@@ -78,3 +78,7 @@ Compare the [Hamburg route](websites/reviews/2026-12-20-coffee-scenery-hamburg-c
 ### A comparison needs one constant · 21 December 2026
 
 [The smallest sign](websites/reviews/2026-12-21-coffee-scenery-buenos-aires-fileteado-v1.md) holds the arch over a portrait while the subject changes from café to bus. [Two Cups a Day](websites/reviews/2026-12-21-espresso-coffee-10-1-10-2-v1.md) holds the count at two while serving size and caffeine dose change. Find the [grinder study](websites/examples/README.md) by its title, “Does a spritz change grinder static?” The reel is an independent comparison. Only the painted guardian and acrylic reel is documented as a daily influence on Buenos Aires.
+
+### Read the same photograph twice · 22 December 2026
+
+Open [Boquete](posts/boquete-geisha.md) at panels 01 and 02. Find the card before reading the enlarged detail. At 06 count how many photographs you recognize. [Seven design checks](websites/reviews/2026-12-22-coffee-scenery-boquete-geisha-v1.md) connect W071 to the crop. The [original poster study](daily/heartwrk-panama.md) explains the change of scale. Compare [Buenos Aires](posts/buenos-aires-fileteado.md), where one small object, a sugar packet, recalls the opening arch.

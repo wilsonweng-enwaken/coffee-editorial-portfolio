@@ -6,7 +6,19 @@ Find a decision to study, then follow the original link to its selected frame. R
 
 C Color and contrast · L Layout and space · T Typography · R Pattern and rhythm · P Photography and image treatment · D Diagrams and notation · S Sequence and pacing
 
-29 examples · Updated 2026-12-21
+30 examples · Updated 2026-12-22
+
+## [A poster comes apart and returns](https://www.instagram.com/p/DgNbP4LjkrK/)
+
+@heart.wrk · All four images · Panama, Trabant, numeral 2 and enclosing collage · Reviewed 2026-12-22
+
+**Sequence and pacing · Layout and space**
+
+A poster gives way to an isolated cactus and car. A cropped face and a large 2 fill the next frame. The original poster returns among surrounding prints. Let an object on the cover supply the next detail. When the original scene returns, give readers a new reason to look at it.
+
+**Try it**  After the tasting card close-up, can someone find the place name again and explain what jasmine means here?
+
+Four panels inspected in Safari. Panama on the print is a visual prompt. No location or intent is inferred from the found images. The Boquete story uses separately credited photography. [Documented case · Boquete · Who put jasmine in the coffee?](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/posts/boquete-geisha.md)
 
 ## [Does a spritz change grinder static?](https://www.instagram.com/reel/DguouKHxWL2/)
 

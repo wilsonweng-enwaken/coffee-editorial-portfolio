@@ -1,0 +1,185 @@
+{
+  "id": "boquete-geisha",
+  "series": "Coffee Scenery",
+  "title": "Boquete · Who put jasmine in the coffee?",
+  "place": "Boquete, Panama",
+  "date": "2026-12-22",
+  "reviewed": "2026-12-22",
+  "revision": 1,
+  "category_version": 1,
+  "case": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/179f09c69dbbac56894c91aa3853b264956fde3f/coffee-scenery/inspiration/posts/boquete-geisha.md",
+  "gallery": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/179f09c69dbbac56894c91aa3853b264956fde3f/coffee-scenery/boquete-geisha/README.md",
+  "artwork": [
+    {
+      "panel": 1,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/179f09c69dbbac56894c91aa3853b264956fde3f/coffee-scenery/boquete-geisha/panels/01_Jasmine.png",
+      "sha256": "835daeb0530f55bfe789606b0706e18dcda316813b12dd6f6575344b3a051067"
+    },
+    {
+      "panel": 2,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/179f09c69dbbac56894c91aa3853b264956fde3f/coffee-scenery/boquete-geisha/panels/02_Tasting_card.png",
+      "sha256": "65004e2660365eeb926f6b0b3cf242733a3e8c50c99d502cea8416a328d44f18"
+    },
+    {
+      "panel": 3,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/179f09c69dbbac56894c91aa3853b264956fde3f/coffee-scenery/boquete-geisha/panels/03_Boquete.png",
+      "sha256": "9bf17d6e24cb9f13348b8f2500580a521e4a21b6632a0bfa1485241a44c2d013"
+    },
+    {
+      "panel": 4,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/179f09c69dbbac56894c91aa3853b264956fde3f/coffee-scenery/boquete-geisha/panels/04_The_2004_harvest.png",
+      "sha256": "d12d266cb8a41b995903c9f31b073e18b4a373194b0e28ef919d7cbe2b6e5ba9"
+    },
+    {
+      "panel": 5,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/179f09c69dbbac56894c91aa3853b264956fde3f/coffee-scenery/boquete-geisha/panels/05_Jaramillo.png",
+      "sha256": "fe62542810190db4e609723a4e40269586b9674fae6021563cc0fde1dc252125"
+    },
+    {
+      "panel": 6,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/179f09c69dbbac56894c91aa3853b264956fde3f/coffee-scenery/boquete-geisha/panels/06_First_sip.png",
+      "sha256": "0c7bc2baedcfd3bb0910b0b1279939fd2c3fa3efe8f01247f0a2afcaa5f7daa4"
+    }
+  ],
+  "references": [
+    {
+      "name": "@heart.wrk · Instagram · A poster comes apart and returns",
+      "url": "https://www.instagram.com/p/DgNbP4LjkrK/"
+    },
+    {
+      "name": "D&AD · Channel 4 Identity · Idents",
+      "url": "https://www.dandad.org/work/d-ad-awards-archive/channel-4-identity-idents-diner-pylons-skyline-council"
+    },
+    {
+      "name": "Stash · Issue 06 · Channel 4 rebrand IDs · 06.12",
+      "url": "https://www.stashmedia.tv/pdfs/Stash06_booklet_screen.pdf#page=17"
+    },
+    {
+      "name": "Pexels · archived website study · W071 · Coffee image crops",
+      "url": "https://www.pexels.com/search/coffee/"
+    },
+    {
+      "name": "Hacienda La Esmeralda · Our Story · Best of Panama 2004",
+      "url": "https://haciendaesmeralda.com/our-story/"
+    },
+    {
+      "name": "World Coffee Research · Geisha (Panama) · History",
+      "url": "https://varieties.worldcoffeeresearch.org/varieties/geisha-Panama"
+    }
+  ],
+  "question": "Who put jasmine in the coffee?",
+  "lesson": "Isolate the two lines on the card. The place takes you to Boquete and the aroma gives the fragments a shape when they meet again.",
+  "limit": "The photograph of the tray is from Sydney in 2017. The drying photograph shows Café Ruiz. The shapes and number of lots in 05 are illustrative. The Jaramillo lot is distinct from the coffee on the card. The flower is a sensory analogy. W071 was a documented crop study. The Buenos Aires comparison is retrospective. The proposed tests have no recorded reader results.",
+  "categories": {
+    "C": {
+      "panels": [
+        1,
+        2,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "A red arrow opens the question. A yellow circle locates the tasting notes and the final yellow field expands the cue.",
+      "benefit": "The reader knows where to look on a crowded tray.",
+      "test": "Can the circle and close-up still point to the same word in grayscale?",
+      "web": []
+    },
+    "L": {
+      "panels": [
+        1,
+        2
+      ],
+      "evidence": "Visual reading",
+      "decision": "A cutout cup floats over the hillside. A wide view restores the table. An inset enlarges two consecutive lines from the card.",
+      "benefit": "An apparently floating cup has a real setting.",
+      "test": "Show the card for three seconds. Can a reader locate Boquete again on the original tray?",
+      "web": []
+    },
+    "T": {
+      "panels": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "Boquete fills the sky. The oversized 2004 marks a shift back in time. Italic words link the opening scent with the last question.",
+      "benefit": "The jump to an earlier harvest has an unmistakable date.",
+      "test": "Can someone place 2017 and 2004 in the correct order?",
+      "web": []
+    },
+    "R": {
+      "panels": [
+        1,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "Loose petals on the cover become a flower in one drawn cup. Five photographic petals gather around the photographed cup at the end.",
+      "benefit": "An invisible scent has a visible form.",
+      "test": "Which parts of the last flower are recognizable at phone size?",
+      "web": []
+    },
+    "P": {
+      "panels": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "The Sydney tray stays in view behind the enlarged card detail. The dated drying yard has its own Café Ruiz label.",
+      "benefit": "The place of service and the place of origin stay distinct.",
+      "test": "Ask where the drink was served, where the drying photograph was taken and which estate the text discusses. Can readers distinguish the three?",
+      "web": [
+        {
+          "id": "W071",
+          "listing": 71,
+          "relationship": "Influence",
+          "evidence_url": "https://www.pexels.com/search/coffee/"
+        }
+      ]
+    },
+    "D": {
+      "panels": [
+        2,
+        5
+      ],
+      "evidence": "Visual reading",
+      "decision": "On 02 a line connects the card to a magnified detail. On 05 three arrows link three illustrated areas to three cups. One flower singles out a cup. The shapes and count are illustrative.",
+      "benefit": "Keeping batches apart becomes visible.",
+      "test": "Can someone explain a lot without assuming that exactly three existed?",
+      "web": []
+    },
+    "S": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "The opening image takes a cup out of its setting. The last image places it among five fragments of the story. Compare the Buenos Aires ending, where a single sugar packet echoes a sign from panel 01.",
+      "benefit": "A habit at the coffee table brings the history into daily life.",
+      "test": "Withhold the final question. Does the picture invite readers to smell their own cup?",
+      "web": []
+    }
+  },
+  "comparisons": [
+    {
+      "id": "ig-DgF2IjsI_VC",
+      "url": "https://www.instagram.com/p/DgF2IjsI_VC/?img_index=4",
+      "category": "L",
+      "panel": 1,
+      "relationship": "Comparison"
+    },
+    {
+      "id": "Buenos Aires · The smallest sign",
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/179f09c69dbbac56894c91aa3853b264956fde3f/coffee-scenery/buenos-aires-fileteado/README.md",
+      "category": "S",
+      "panel": 6,
+      "relationship": "Comparison"
+    }
+  ]
+}

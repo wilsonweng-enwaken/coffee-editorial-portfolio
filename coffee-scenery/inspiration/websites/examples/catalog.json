@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "categories": {
     "C": "Color and contrast",
     "L": "Layout and space",
@@ -637,6 +637,27 @@
       "relationship": "Documented case",
       "study": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/posts/buenos-aires-fileteado.md",
       "study_name": "Buenos Aires · The smallest sign"
+    },
+    {
+      "name": "A poster comes apart and returns",
+      "creator": "@heart.wrk",
+      "url": "https://www.instagram.com/p/DgNbP4LjkrK/",
+      "published": "2026-11-26",
+      "reviewed": "2026-12-22",
+      "locator": "All four images · Panama, Trabant, numeral 2 and enclosing collage",
+      "primary": "S",
+      "secondary": "L",
+      "observation": "A poster gives way to an isolated cactus and car. A cropped face and a large 2 fill the next frame. The original poster returns among surrounding prints.",
+      "lesson": "Let an object on the cover supply the next detail. When the original scene returns, give readers a new reason to look at it.",
+      "test": "After the tasting card close-up, can someone find the place name again and explain what jasmine means here?",
+      "scope": "Four panels inspected in Safari. Panama on the print is a visual prompt. No location or intent is inferred from the found images. The Boquete story uses separately credited photography.",
+      "application": "boquete-geisha",
+      "source_study": "heartwrk-panama-collage",
+      "id": "ig-DgNbP4LjkrK",
+      "format": "Post",
+      "relationship": "Documented case",
+      "study": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/posts/boquete-geisha.md",
+      "study_name": "Boquete · Who put jasmine in the coffee?"
     }
   ]
 }

@@ -45,3 +45,5 @@ Assemble the mountain, seedling, hillside, card and worker around the cup. Reade
 <img src="../../../coffee-scenery/boquete-geisha/panels/06_First_sip.png" width="360" alt="On a yellow background, the mountain, seedlings, hillside, tasting card and worker form five petals around the original cup. The text asks what you smell and invites you to taste a coffee before reading the notes, as you can do on farms in Boquete.">
 
 **Next test**  Cover the last line. Can a reader name the five images and tell which one contains the original tasting note?
+
+[Seven design checks](../websites/reviews/2026-12-22-coffee-scenery-boquete-geisha-v1.md) · [Study the four-image sequence](../daily/heartwrk-panama.md)

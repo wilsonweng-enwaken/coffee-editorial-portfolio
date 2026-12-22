@@ -13,6 +13,28 @@
   "meaning": "Each file covers one published design revision. A comparison identifies a way to study the work. An influence requires an explicit source. Tests are proposals.",
   "records": [
     {
+      "id": "boquete-geisha",
+      "series": "Coffee Scenery",
+      "title": "Boquete · Who put jasmine in the coffee?",
+      "date": "2026-12-22",
+      "reviewed": "2026-12-22",
+      "revision": 1,
+      "category_version": 1,
+      "case": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/179f09c69dbbac56894c91aa3853b264956fde3f/coffee-scenery/inspiration/posts/boquete-geisha.md",
+      "lesson": "Isolate the two lines on the card. The place takes you to Boquete and the aroma gives the fragments a shape when they meet again.",
+      "data": "2026-12-22-coffee-scenery-boquete-geisha-v1.json",
+      "guide": "2026-12-22-coffee-scenery-boquete-geisha-v1.md",
+      "web": [
+        {
+          "category": "P",
+          "id": "W071",
+          "listing": 71,
+          "relationship": "Influence",
+          "evidence_url": "https://www.pexels.com/search/coffee/"
+        }
+      ]
+    },
+    {
       "id": "espresso-coffee-10-1-10-2",
       "series": "Espresso Coffee",
       "title": "§§10.1–10.2 · Two Cups a Day. How Much Caffeine?",
@@ -376,5 +398,5 @@
       ]
     }
   ],
-  "through": "2026-12-21"
+  "through": "2026-12-22"
 }
