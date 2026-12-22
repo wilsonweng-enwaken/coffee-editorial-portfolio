@@ -39,6 +39,7 @@ Visual stories about the rituals, places, and people around a cup of coffee. Eac
 | United States · New Orleans | [What does a flower have to do with coffee?](coffee-scenery/new-orleans-chicory/README.md) |
 | Germany · Hamburg | [How did coffee get through those doors?](coffee-scenery/hamburg-coffee-lift/README.md) |
 | Argentina · Buenos Aires | [The smallest sign](coffee-scenery/buenos-aires-fileteado/README.md) |
+| Panama · Boquete | [Who put jasmine in the coffee?](coffee-scenery/boquete-geisha/README.md) |
 
 ## Room for Coffee
 

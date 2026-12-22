@@ -1,0 +1,82 @@
+{
+  "id": "boquete-geisha",
+  "title": "Boquete · Who put jasmine in the coffee?",
+  "date": "2026-12-22",
+  "format": "Carousel",
+  "frame_count": 6,
+  "panels": [
+    {
+      "path": "coffee-scenery/boquete-geisha/panels/01_Jasmine.png",
+      "size": 1769667,
+      "sha": "cfa8e23bffe510d6b49bcffb8e3741cf868e5a74",
+      "sha256": "835daeb0530f55bfe789606b0706e18dcda316813b12dd6f6575344b3a051067",
+      "printed_index": 1,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "Who put jasmine in the coffee?"
+    },
+    {
+      "path": "coffee-scenery/boquete-geisha/panels/02_Tasting_card.png",
+      "size": 2182601,
+      "sha": "654689a1b90ee09f5d4b14b077a54e025db90f7e",
+      "sha256": "65004e2660365eeb926f6b0b3cf242733a3e8c50c99d502cea8416a328d44f18",
+      "printed_index": 2,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "The tasting card"
+    },
+    {
+      "path": "coffee-scenery/boquete-geisha/panels/03_Boquete.png",
+      "size": 2647766,
+      "sha": "5ca9d4de27eb149d2e1c4acad280341882198e69",
+      "sha256": "9bf17d6e24cb9f13348b8f2500580a521e4a21b6632a0bfa1485241a44c2d013",
+      "printed_index": 3,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "Boquete"
+    },
+    {
+      "path": "coffee-scenery/boquete-geisha/panels/04_The_2004_harvest.png",
+      "size": 2015810,
+      "sha": "e4a83454c0d4876f4a89ae671f2640d3cd28ae3f",
+      "sha256": "d12d266cb8a41b995903c9f31b073e18b4a373194b0e28ef919d7cbe2b6e5ba9",
+      "printed_index": 4,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "The 2004 harvest"
+    },
+    {
+      "path": "coffee-scenery/boquete-geisha/panels/05_Jaramillo.png",
+      "size": 1011692,
+      "sha": "301f301ae193691eaa264a9665b0a89c191e070c",
+      "sha256": "fe62542810190db4e609723a4e40269586b9674fae6021563cc0fde1dc252125",
+      "printed_index": 5,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "Jaramillo"
+    },
+    {
+      "path": "coffee-scenery/boquete-geisha/panels/06_First_sip.png",
+      "size": 1306522,
+      "sha": "895cf8d31611884f3e8f1fa9722f257ff95205b1",
+      "sha256": "0c7bc2baedcfd3bb0910b0b1279939fd2c3fa3efe8f01247f0a2afcaa5f7daa4",
+      "printed_index": 6,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "The first sip"
+    }
+  ],
+  "credits": [
+    "rights-and-credits.md",
+    "photo-credits.json"
+  ],
+  "caption": "caption.txt",
+  "alt_text": "alt-text.txt",
+  "sources": "design-notes.md"
+}

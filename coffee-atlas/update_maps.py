@@ -113,12 +113,15 @@ def linked_pin(pin, point, box_data, stories, radius):
     titles = " · ".join(item["title"] for item in targets)
     name = f"{pin['place']} · {pin['series']} · {titles}"
     end_x = left if x < left else right
+    symbol = marker(x, y, pin["series"])
+    if pin["series"] == SCENERY and radius < 5.5:
+        symbol = f'<circle class="marker" cx="{x:.1f}" cy="{y:.1f}" r="{max(1, radius - .6):.1f}" fill="{color}" style="stroke-width:1"/>' 
     return (
         f'<a href="{html.escape(href, quote=True)}" aria-label="{html.escape(name, quote=True)}">'
-        f'<title>{html.escape(name)}. {html.escape(pin["scope"])}</title>'
+        f'<title>{html.escape(name)}{"" if pin["series"] == SCENERY and name.endswith(("?", "!", ".")) else "."} {html.escape(pin["scope"])}</title>'
         f'<path d="M{x:.1f},{y:.1f}L{end_x:.1f},{top+10:.1f}" stroke="{color}" stroke-width="1" opacity=".6"/>'
         f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{radius:.1f}" fill="transparent"/>'
-        f'{marker(x, y, pin["series"])}'
+        f'{symbol}'
         f'<rect class="label" x="{left:.1f}" y="{top:.1f}" width="{right-left:.1f}" height="20" rx="4" stroke="{color}"/>'
         f'<text class="caption" x="{left+8:.1f}" y="{top+14.2:.1f}" fill="{color}">{html.escape(label)}</text></a>'
     )

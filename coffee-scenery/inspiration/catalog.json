@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "repository": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio",
   "website_library": {
     "guide": "websites/README.md",
@@ -1841,6 +1841,91 @@
         "coffee-scenery/buenos-aires-fileteado/panels/06_The_smallest_sign.png"
       ],
       "case_study": "coffee-scenery/inspiration/posts/buenos-aires-fileteado.md"
+    },
+    {
+      "id": "boquete-geisha",
+      "repo": "boquete-geisha",
+      "title": "Who put jasmine in the coffee?",
+      "place": "Boquete, Panama",
+      "date": "2026-12-22",
+      "awards": [
+        "D2005"
+      ],
+      "refs": [
+        "D2005-01",
+        "D2005-02",
+        "D2005-03",
+        "D2005-04"
+      ],
+      "daily": [
+        "heartwrk-panama"
+      ],
+      "summary": "Two lines on a card take a Sydney coffee drinker to Boquete. Five photographs come together as a flower around the cup.",
+      "provenance": "The production study credits @heart.wrk’s four-image sequence, the 2005 Channel 4 idents by 4Creative and the W071 photography study.",
+      "applications": [
+        [
+          "1",
+          "Who put jasmine in the coffee?",
+          "Cut the cup free of its table and float three petals above the rim.",
+          "Readers meet the question before meeting the label.",
+          "The two photographs are a collage. The cup and hillside were photographed in different countries."
+        ],
+        [
+          "2",
+          "The tasting card",
+          "Restore the whole tray and enlarge the region and tasting notes together.",
+          "The reader can trace the word jasmine back to the original card and find Boquete one line above it.",
+          "This is a 2017 Sydney brew from Quiel, a different lot from the 2004 winner."
+        ],
+        [
+          "3",
+          "Boquete",
+          "Place the name Boquete across the sky, with a seedling at the edge of the mountain view.",
+          "The reader moves from a place name on a small card to a landscape and a plant.",
+          "The nursery photograph does not establish the variety."
+        ],
+        [
+          "4",
+          "The 2004 harvest",
+          "Put the year above the photograph and the name Café Ruiz directly below it.",
+          "The change in year is visible before the account of the Peterson family’s harvest.",
+          "The photograph records a different farm from Hacienda La Esmeralda."
+        ],
+        [
+          "5",
+          "Jaramillo",
+          "Pair each illustrated patch of hillside with its own cup. Give just one a flower.",
+          "The different lots can be compared without a diagram of the entire farm.",
+          "These shapes and their number illustrate separation. They do not record boundaries or a harvest count."
+        ],
+        [
+          "6",
+          "The first sip",
+          "Assemble the mountain, seedling, hillside, card and worker around the cup.",
+          "Readers can recognize earlier scenes and try naming an aroma themselves.",
+          "The flower is an illustration of a tasting note."
+        ]
+      ],
+      "examples": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "frame_count": 6,
+      "provenance_status": "documented",
+      "media": "Five credited photographs, collage and original illustrations. See the individual reuse terms.",
+      "panels": [
+        "coffee-scenery/boquete-geisha/panels/01_Jasmine.png",
+        "coffee-scenery/boquete-geisha/panels/02_Tasting_card.png",
+        "coffee-scenery/boquete-geisha/panels/03_Boquete.png",
+        "coffee-scenery/boquete-geisha/panels/04_The_2004_harvest.png",
+        "coffee-scenery/boquete-geisha/panels/05_Jaramillo.png",
+        "coffee-scenery/boquete-geisha/panels/06_First_sip.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/boquete-geisha.md"
     }
   ],
   "daily_references": [
@@ -2480,6 +2565,27 @@
       ],
       "applications": [
         "buenos-aires-fileteado"
+      ]
+    },
+    {
+      "id": "heartwrk-panama",
+      "title": "A poster comes apart and returns",
+      "reviewed": "2026-12-22",
+      "creator": "@heart.wrk",
+      "url": "https://www.instagram.com/p/DgNbP4LjkrK/",
+      "observed": [
+        "A poster gives way to an isolated cactus and car. A cropped face and a large 2 fill the next frame. The original poster returns among surrounding prints."
+      ],
+      "lesson": "Let an object on the cover supply the next detail. When the original scene returns, give readers a new reason to look at it.",
+      "limit": "Four panels inspected in Safari. Panama on the print is a visual prompt. No location or intent is inferred from the found images. The Boquete story uses separately credited photography.",
+      "examples": [
+        {
+          "label": "All four images · Panama, Trabant, numeral 2 and enclosing collage",
+          "url": "https://www.instagram.com/p/DgNbP4LjkrK/"
+        }
+      ],
+      "applications": [
+        "boquete-geisha"
       ]
     }
   ],

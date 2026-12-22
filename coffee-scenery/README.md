@@ -44,3 +44,5 @@ Visual stories about coffee, people and place.
 - [Hamburg · How did coffee get through those doors?](hamburg-coffee-lift/README.md) — 6 frames · [design study](inspiration/posts/hamburg-coffee-lift.md)
 
 - [Buenos Aires · The smallest sign](buenos-aires-fileteado/README.md) — 6 frames · [design study](inspiration/posts/buenos-aires-fileteado.md)
+
+- [Boquete · Who put jasmine in the coffee?](boquete-geisha/README.md) — 6 frames · [design study](inspiration/posts/boquete-geisha.md)

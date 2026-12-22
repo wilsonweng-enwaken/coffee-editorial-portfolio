@@ -35,6 +35,7 @@ Coffee stories about the places, rituals and rooms people share.
 - **New Orleans, Louisiana, USA** · [What does a flower have to do with coffee?](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/new-orleans-chicory/README.md)
 - **Hamburg, Germany** · [How did coffee get through those doors?](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/hamburg-coffee-lift/README.md)
 - **Buenos Aires, Argentina** · [The smallest sign](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/buenos-aires-fileteado/README.md)
+- **Boquete, Panama** · [Who put jasmine in the coffee?](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/boquete-geisha/README.md)
 
 ## Room for Coffee
 

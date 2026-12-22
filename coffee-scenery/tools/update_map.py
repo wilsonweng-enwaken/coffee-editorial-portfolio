@@ -35,7 +35,8 @@ LABEL_OFFSETS = {
     "sarajevo": (-12, 30),
     "thessaloniki": (12, 46),
     "ethiopia": (-12, 6),
-    "costa-rica": (-12, 16),
+    "costa-rica": (-17, 4),
+    "boquete": (-18, 26),
     "singapore": (12, 19),
     "little-havana": (12, -5),
     "new-orleans": (-14, -18),
@@ -105,6 +106,11 @@ def draw_map(locations, stories):
         x, y = project(*place["coordinates"])
         dx, dy = LABEL_OFFSETS.get(pin_id, (12, -9))
         anchor = "end" if dx < 0 else "start"
+        # Keep two nearby geographic centers distinct. Both labels are clickable.
+        close_pair = pin_id in ("costa-rica", "boquete")
+        hit, dot = (3, 2.45) if close_pair else (13, 6)
+        leader = (f'<path d="M{x:.1f},{y:.1f} L{x+dx+3:.1f},{y+dy-5:.1f}" stroke="#a33f2b" fill="none"/>' if close_pair else "")
+        dot_style = ' style="stroke-width:1"' if close_pair else ""
         group = place["stories"]
         destination = story_url(stories[group[0]]) if len(group) == 1 else f"#stories-{pin_id}"
         label = place["place"]
@@ -112,8 +118,8 @@ def draw_map(locations, stories):
         description = escape(f"{label} · {title}", quote=True)
         pieces.append(
             f'<a href="{destination}" aria-label="{description}"><title>{description}</title>'
-            f'<circle cx="{x:.1f}" cy="{y:.1f}" r="13" fill="transparent"/>'
-            f'<circle class="dot" cx="{x:.1f}" cy="{y:.1f}" r="6"/>'
+            f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{hit}" fill="transparent"/>{leader}'
+            f'<circle class="dot" cx="{x:.1f}" cy="{y:.1f}" r="{dot}"{dot_style}/>'
             f'<text class="place" x="{x+dx:.1f}" y="{y+dy:.1f}" text-anchor="{anchor}">{escape(label)}</text></a>'
         )
     pieces.append('<text class="credit" x="42" y="555">Regional pins are approximate. Land outlines from Natural Earth.</text>')

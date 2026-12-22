@@ -306,5 +306,18 @@
     "stories": [
       "buenos-aires-fileteado"
     ]
+  },
+  {
+    "id": "boquete",
+    "place": "Boquete, Panama",
+    "label": "Boquete, Panama",
+    "coordinates": [
+      -82.44,
+      8.78
+    ],
+    "scope": "Boquete town represents several sites in the district. The tasting card was photographed in Sydney. Coordinates https://en.wikipedia.org/wiki/Boquete,_Chiriqu%C3%AD",
+    "stories": [
+      "boquete-geisha"
+    ]
   }
 ]

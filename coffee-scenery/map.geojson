@@ -425,6 +425,23 @@
           -34.61959
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "boquete",
+      "properties": {
+        "title": "Boquete, Panama",
+        "description": "Boquete town represents several sites in the district. The tasting card was photographed in Sydney. Coordinates https://en.wikipedia.org/wiki/Boquete,_Chiriqu%C3%AD<br><br><a href=\"https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/boquete-geisha/README.md\" target=\"_blank\" rel=\"noopener\">Who put jasmine in the coffee?</a>",
+        "marker-color": "#9e472d",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.44,
+          8.78
+        ]
+      }
     }
   ]
 }
