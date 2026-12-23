@@ -28,20 +28,29 @@ END = "<!-- coffee-scenery-map:end -->"
 
 # Keep labels clear of neighboring pins at a world-map scale.
 LABEL_OFFSETS = {
-    "united-arab-emirates": (12, -14),
-    "south-india": (12, 20),
-    "vietnam": (12, 19),
-    "naples": (-12, -9),
-    "sarajevo": (-12, 30),
-    "thessaloniki": (12, 46),
-    "ethiopia": (-12, 6),
-    "costa-rica": (-17, 4),
-    "boquete": (-18, 26),
-    "singapore": (12, 19),
-    "little-havana": (12, -5),
-    "new-orleans": (-14, -18),
-    "hamburg": (-16, -4),
+    "united-arab-emirates": (14, 8),
+    "south-india": (-13, 45),
+    "vietnam": (14, 20),
+    "naples": (-28, 41),
+    "sarajevo": (65, -5),
+    "thessaloniki": (18, 34),
+    "turkiye": (37, 5),
+    "vienna": (40, -15),
+    "lisbon-kiosks": (-20, -36),
+    "varberg": (15, -13),
+    "ethiopia": (-15, 6),
+    "costa-rica": (-17, 6),
+    "boquete": (-18, 27),
+    "singapore": (35, 6),
+    "yogyakarta-tugu": (15, 18),
+    "little-havana": (21, -3),
+    "xochimilco-cuemanco": (-18, 9),
+    "new-orleans": (-16, -35),
+    "kona": (18, -32),
+    "hamburg": (-24, -24),
     "buenos-aires": (-13, 10),
+    "calarca": (20, 14),
+    "richmond-virginia": (16, -11),
 }
 
 
@@ -85,7 +94,7 @@ def draw_map(locations, stories):
 <style>
   text {{font-family:system-ui,sans-serif;fill:#1d302a}}
   a {{cursor:pointer}}
-  .place {{font-weight:650;font-size:16px;paint-order:stroke;stroke:#eef1e8;stroke-width:4px;stroke-linejoin:round}}
+  .place {{font-weight:650;font-size:14px;paint-order:stroke;stroke:#eef1e8;stroke-width:4px;stroke-linejoin:round}}
   .dot {{fill:#a33f2b;stroke:#fff9f2;stroke-width:2px}}
   a:hover .dot,a:focus .dot {{fill:#412e79;stroke-width:3px}}
   a:hover .place,a:focus .place {{fill:#762b1a;text-decoration:underline}}
@@ -100,7 +109,7 @@ def draw_map(locations, stories):
 <text class="detail" x="42" y="88">Select a place to read its story.</text>
 {draw_world()}
 ''']
-    # Draw labels first so all pins stay visible if future labels overlap.
+    # Keep the full place name in the accessible label and use the short label on the map.
     for place in locations:
         pin_id = place["id"]
         x, y = project(*place["coordinates"])
@@ -108,14 +117,17 @@ def draw_map(locations, stories):
         anchor = "end" if dx < 0 else "start"
         # Keep two nearby geographic centers distinct. Both labels are clickable.
         close_pair = pin_id in ("costa-rica", "boquete")
-        hit, dot = (3, 2.45) if close_pair else (13, 6)
-        leader = (f'<path d="M{x:.1f},{y:.1f} L{x+dx+3:.1f},{y+dy-5:.1f}" stroke="#a33f2b" fill="none"/>' if close_pair else "")
+        hit, dot = (3, 2.45) if close_pair else (7, 6)
+        end_x = x + dx + (3 if dx < 0 else -3)
+        end_x = x + dx + (3 if dx < 0 else -3)
+        leader = (f'<path d="M{x:.1f},{y:.1f} L{end_x:.1f},{y+dy-5:.1f}" stroke="#a33f2b" '
+                  'stroke-opacity=".65" fill="none" pointer-events="none"/>' if abs(dx) > 14 or abs(dy) > 12 else "")
         dot_style = ' style="stroke-width:1"' if close_pair else ""
         group = place["stories"]
         destination = story_url(stories[group[0]]) if len(group) == 1 else f"#stories-{pin_id}"
-        label = place["place"]
+        label = place.get("label") or place["place"]
         title = stories[group[0]]["title"] if len(group) == 1 else f"{len(group)} stories"
-        description = escape(f"{label} · {title}", quote=True)
+        description = escape(place["place"] + " · " + title, quote=True)
         pieces.append(
             f'<a href="{destination}" aria-label="{description}"><title>{description}</title>'
             f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{hit}" fill="transparent"/>{leader}'
