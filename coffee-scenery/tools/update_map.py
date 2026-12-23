@@ -31,13 +31,13 @@ LABEL_OFFSETS = {
     "united-arab-emirates": (14, 8),
     "south-india": (-13, 45),
     "vietnam": (14, 20),
-    "naples": (-28, 41),
+    "naples": (-28, 61),
     "sarajevo": (65, -5),
     "thessaloniki": (18, 34),
     "turkiye": (37, 5),
     "vienna": (40, -15),
     "lisbon-kiosks": (-20, -36),
-    "varberg": (15, -13),
+    "varberg": (54, -13),
     "ethiopia": (-15, 6),
     "costa-rica": (-17, 6),
     "boquete": (-18, 27),
@@ -120,12 +120,13 @@ def draw_map(locations, stories):
         hit, dot = (3, 2.45) if close_pair else (7, 6)
         end_x = x + dx + (3 if dx < 0 else -3)
         end_x = x + dx + (3 if dx < 0 else -3)
+        end_x = x + dx + (3 if dx < 0 else -3)
         leader = (f'<path d="M{x:.1f},{y:.1f} L{end_x:.1f},{y+dy-5:.1f}" stroke="#a33f2b" '
                   'stroke-opacity=".65" fill="none" pointer-events="none"/>' if abs(dx) > 14 or abs(dy) > 12 else "")
         dot_style = ' style="stroke-width:1"' if close_pair else ""
         group = place["stories"]
         destination = story_url(stories[group[0]]) if len(group) == 1 else f"#stories-{pin_id}"
-        label = place.get("label") or place["place"]
+        label = "Xochimilco" if pin_id == "xochimilco-cuemanco" else place.get("label") or place["place"]
         title = stories[group[0]]["title"] if len(group) == 1 else f"{len(group)} stories"
         description = escape(place["place"] + " · " + title, quote=True)
         pieces.append(
