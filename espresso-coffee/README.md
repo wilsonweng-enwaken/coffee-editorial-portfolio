@@ -71,3 +71,4 @@ Illustrated notes from *Espresso Coffee: The Science of Quality*. Each section b
 
 - [10.1 — Consumption patterns](chapters/10_Coffee_Consumption_and_Health/10.1_Consumption_Patterns/README.md)
 - [10.2 — Coffee is more than caffeine](chapters/10_Coffee_Consumption_and_Health/10.2_Coffee_Is_More_Than_Caffeine/README.md)
+- [10.3 — Is Coffee Good for You?](chapters/10_Coffee_Consumption_and_Health/10.3_Coffee_and_Health/README.md) · Reading guide and caption · Gallery pending

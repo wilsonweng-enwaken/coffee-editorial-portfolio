@@ -37,3 +37,5 @@ The 17 December release adds all twelve numbered [§§9.1–9.2.5 panels](09_Phy
 19 December 2026 · [§9.4 Human chemosensory psychophysics](09_Physiology_of_Perception/9.4_Human_Chemosensory_Psychophysics/README.md) adds 16 numbered panels, the original caption, and notes on the scales, sensory tests and worked examples through §9.4.5.
 
 21 December 2026 · [§§10.1–10.2](10_Coffee_Consumption_and_Health/README.md) adds 12 original panels, two caption versions and the calculations for “Two Cups a Day”. The introduction and final diary sit on the chapter page.
+
+23 December 2026 · [§10.3 — Is Coffee Good for You?](10_Coffee_Consumption_and_Health/10.3_Coffee_and_Health/README.md) · Read the caption and 16-page order. Five original files are still needed for the gallery.

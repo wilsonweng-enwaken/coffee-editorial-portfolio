@@ -40,6 +40,7 @@ Visual stories about the rituals, places, and people around a cup of coffee. Eac
 | Germany · Hamburg | [How did coffee get through those doors?](coffee-scenery/hamburg-coffee-lift/README.md) |
 | Argentina · Buenos Aires | [The smallest sign](coffee-scenery/buenos-aires-fileteado/README.md) |
 | Panama · Boquete | [Who put jasmine in the coffee?](coffee-scenery/boquete-geisha/README.md) |
+| Finland · Muonio | [A century of campfire coffee](coffee-scenery/finland-campfire-coffee/README.md) |
 
 ## Room for Coffee
 
@@ -120,3 +121,4 @@ Illustrated notes from *Espresso Coffee: The Science of Quality*. Each section b
 
 - [10.1 — Consumption patterns](espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.1_Consumption_Patterns/README.md)
 - [10.2 — Coffee is more than caffeine](espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.2_Coffee_Is_More_Than_Caffeine/README.md)
+- [10.3 — Is Coffee Good for You?](espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.3_Coffee_and_Health/README.md) · Reading guide and caption · Gallery pending

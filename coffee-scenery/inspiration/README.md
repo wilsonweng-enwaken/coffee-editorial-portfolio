@@ -8,7 +8,7 @@ A traceable record of how cultural stories become visual stories: **award preced
 
 ## Every published episode
 
-The table includes all 26 episodes currently archived. Follow a case study for source examples, visual summaries, exact panel decisions and finished images. Early attribution gaps remain explicit. Publication here means archived on GitHub; it does not assert that an Instagram post is live.
+The table includes all 27 episodes currently archived. Follow a case study for source examples, visual summaries, exact panel decisions and finished images. Early attribution gaps remain explicit. Publication here means archived on GitHub; it does not assert that an Instagram post is live.
 
 | Episode / case study | 1 · Award winner | 2 · Daily reference | 3 · Application |
 |---|---|---|---|
@@ -38,6 +38,7 @@ The table includes all 26 episodes currently archived. Follow a case study for s
 | [Hamburg · How did coffee get through those doors?](posts/hamburg-coffee-lift.md) | [Richard Rogers · 2007 · Lloyd’s of London](awards/P2007.md) | [@transparent9910 · Roasting reel](daily/transparent9910-coffee-roaster.md) | A clear strip beside the wall shows the lift. A separate drum drawing reveals tumbling beans. |
 | [Buenos Aires · The smallest sign](posts/buenos-aires-fileteado.md) | [Dentsu Tokyo · 2024 · My Japan Railway](awards/D2024.md) | [@chloemakesdesign · Painted guardian and acrylic](daily/chloe-material-pairings.md) | A series of circular marks and luminous curves guides readers from a café sign to a sugar packet. |
 | [Boquete · Who put jasmine in the coffee?](posts/boquete-geisha.md) | [4Creative · Brett Foraker and team · 2005 · Channel 4 Identity](awards/D2005.md) | [@heart.wrk · A poster comes apart and returns](daily/heartwrk-panama.md) | Five photographs become petals around the cup, returning the reader to the scent on a tasting card. |
+| [Finland · A century of campfire coffee](posts/finland-campfire-coffee.md) | [Peter Zumthor · 2009 · Therme Vals](awards/P2009.md) | [@willtoulan · Mountain / Refuge, image 7](daily/will-toulan-mountain-refuge.md) | A dotted line leads to a kettle. A wide view and a close view hold the date in place across a century. |
 
 ## Three paths into the archive
 

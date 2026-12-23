@@ -1,0 +1,152 @@
+{
+  "section": "10.3",
+  "title": "Is Coffee Good for You?",
+  "source_date": "2026-12-23",
+  "verified": "2026-12-23",
+  "source_panel_count": 16,
+  "ordered_preview_count": 16,
+  "printed_gaps": [],
+  "printed_duplicates": [],
+  "originals_recovered": 11,
+  "missing_originals": [
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "public_images": 0,
+  "status": "TEXT_ONLY_ORIGINALS_PENDING",
+  "caption": "caption.txt",
+  "caption_status": "Original caption draft",
+  "order": [
+    {
+      "printed_index": 1,
+      "printed_total": 16,
+      "section": "10.3",
+      "title": "Is Coffee Good for You?",
+      "source_title": "Coffee and Health",
+      "verification": "Original file"
+    },
+    {
+      "printed_index": 2,
+      "printed_total": 16,
+      "section": "10.3.1",
+      "title": "Health claims",
+      "source_title": "Understanding Health Claims",
+      "verification": "Original file"
+    },
+    {
+      "printed_index": 3,
+      "printed_total": 16,
+      "section": "10.3.1.1",
+      "title": "Coffee & focus",
+      "source_title": "Coffee and Focus",
+      "verification": "Original file"
+    },
+    {
+      "printed_index": 4,
+      "printed_total": 16,
+      "section": "10.3.1.2",
+      "title": "Metabolism",
+      "source_title": "Metabolism",
+      "verification": "Original file"
+    },
+    {
+      "printed_index": 5,
+      "printed_total": 16,
+      "section": "10.3.1.3",
+      "title": "Cancer risk",
+      "source_title": "Cancer Risk",
+      "verification": "Original file"
+    },
+    {
+      "printed_index": 6,
+      "printed_total": 16,
+      "section": "10.3.1.3",
+      "title": "Parkinson’s",
+      "source_title": "Parkinson’s Disease",
+      "verification": "Original file"
+    },
+    {
+      "printed_index": 7,
+      "printed_total": 16,
+      "section": "10.3.1.4",
+      "title": "Digestion",
+      "source_title": "Digestion and Liver Health",
+      "verification": "Original file"
+    },
+    {
+      "printed_index": 8,
+      "printed_total": 16,
+      "section": "10.3.1.4",
+      "title": "Diabetes",
+      "source_title": "Coffee and Diabetes",
+      "verification": "Original file"
+    },
+    {
+      "printed_index": 9,
+      "printed_total": 16,
+      "section": "10.3.2",
+      "title": "Caffeine & time",
+      "source_title": "Caffeine and Time",
+      "verification": "Original file"
+    },
+    {
+      "printed_index": 10,
+      "printed_total": 16,
+      "section": "10.3.2",
+      "title": "Coffee & sleep",
+      "source_title": "Coffee and Sleep",
+      "verification": "Original file"
+    },
+    {
+      "printed_index": 11,
+      "printed_total": 16,
+      "section": "10.3.2.1",
+      "title": "Alertness",
+      "source_title": "Alertness",
+      "verification": "Original file"
+    },
+    {
+      "printed_index": 12,
+      "printed_total": 16,
+      "section": "10.3.2.2",
+      "title": "Endurance",
+      "source_title": "Exercise and Endurance",
+      "verification": "Source preview only"
+    },
+    {
+      "printed_index": 13,
+      "printed_total": 16,
+      "section": "10.3.2.3",
+      "title": "Symptom relief",
+      "source_title": "Symptom Relief",
+      "verification": "Source preview only"
+    },
+    {
+      "printed_index": 14,
+      "printed_total": 16,
+      "section": "10.3.3",
+      "title": "Cholesterol",
+      "source_title": "Coffee Oils and Cholesterol",
+      "verification": "Source preview only"
+    },
+    {
+      "printed_index": 15,
+      "printed_total": 16,
+      "section": "10.3.3",
+      "title": "Roasting",
+      "source_title": "Roasting and Antioxidants",
+      "verification": "Source preview only"
+    },
+    {
+      "printed_index": 16,
+      "printed_total": 16,
+      "section": "10.3",
+      "title": "Coffee & health",
+      "source_title": "How to Read Coffee Health Headlines",
+      "verification": "Source preview only"
+    }
+  ]
+}

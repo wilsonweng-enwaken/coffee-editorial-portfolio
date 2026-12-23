@@ -319,5 +319,18 @@
     "stories": [
       "boquete-geisha"
     ]
+  },
+  {
+    "id": "muonio",
+    "place": "Muonio, Finland",
+    "label": "Muonio, Finland",
+    "coordinates": [
+      23.683,
+      67.9583
+    ],
+    "scope": "Approximate municipal marker for the 1923 photograph in a multi-site Finland story. Coordinates https://en.wikipedia.org/wiki/Muonio",
+    "stories": [
+      "finland-campfire-coffee"
+    ]
   }
 ]

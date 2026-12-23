@@ -36,6 +36,7 @@ Coffee stories about the places, rituals and rooms people share.
 - **Hamburg, Germany** · [How did coffee get through those doors?](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/hamburg-coffee-lift/README.md)
 - **Buenos Aires, Argentina** · [The smallest sign](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/buenos-aires-fileteado/README.md)
 - **Boquete, Panama** · [Who put jasmine in the coffee?](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/boquete-geisha/README.md)
+- **Muonio, Finland** · [A century of campfire coffee](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/finland-campfire-coffee/README.md)
 
 ## Room for Coffee
 

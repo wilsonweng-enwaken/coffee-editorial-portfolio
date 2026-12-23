@@ -76,6 +76,8 @@ def label_boxes(locations, points):
         # Keep the existing layout when possible, then try the gaps between rows.
         options = [(distance, offsets) for distance in distances]
         options.extend((distance, range(-100, 101)) for distance in distances)
+        # In a dense cluster, try one more band before giving up on a label.
+        options.extend((distance, [v for k in range(101, 151) for v in (-k,k)]) for distance in distances)
         for distance, vertical_offsets in options:
             for delta_y in vertical_offsets:
                 for left in (False, True):

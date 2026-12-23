@@ -1409,5 +1409,41 @@
       "10_Coffee_Consumption_and_Health/10.2_Coffee_Is_More_Than_Caffeine/Images/20261221/11_Caffeine_Beyond_Coffee.png",
       "10_Coffee_Consumption_and_Health/Images/20261221/12_Coffee_Diary.png"
     ]
+  },
+  {
+    "section": "10.3",
+    "version": "20261223",
+    "file_count": 0,
+    "printed_total": 16,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "TEXT_ONLY_ORIGINALS_PENDING",
+    "missing_original_files": [
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "note": "Text only. The original response showed pages 01–16 once each, including revised 04 and 08. Originals 01–11 recovered. Awaiting 12–16 before publishing a gallery.",
+    "files": []
   }
 ]

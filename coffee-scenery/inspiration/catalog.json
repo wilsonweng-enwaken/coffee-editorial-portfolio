@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "repository": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio",
   "website_library": {
     "guide": "websites/README.md",
@@ -1926,6 +1926,91 @@
         "coffee-scenery/boquete-geisha/panels/06_First_sip.png"
       ],
       "case_study": "coffee-scenery/inspiration/posts/boquete-geisha.md"
+    },
+    {
+      "id": "finland-campfire-coffee",
+      "repo": "finland-campfire-coffee",
+      "title": "A century of campfire coffee",
+      "place": "Muonio, Finland",
+      "date": "2026-12-23",
+      "awards": [
+        "P2009"
+      ],
+      "refs": [
+        "P2009-05",
+        "P2009-12",
+        "P2009-13",
+        "P2009-17"
+      ],
+      "daily": [
+        "will-toulan-mountain-refuge"
+      ],
+      "summary": "Find the small pot in a 1923 photograph and meet its blackened surface at close range in 2023. The first part of a Finnish word names the soot.",
+      "provenance": "The production study credits Peter Zumthor’s Therme Vals, image seven of Mountain / Refuge by @willtoulan and the W079 exercise on photographic scale.",
+      "applications": [
+        [
+          "1",
+          "A century of campfire coffee",
+          "Follow a dotted curve from a winter hut to the little kettle.",
+          "A warm point below the photograph gives the eye somewhere to land.",
+          "The line is an illustration, never a trail to the hut."
+        ],
+        [
+          "2",
+          "Muonio, 1923",
+          "Look below the thread of smoke between the two girls.",
+          "The wide archival photograph gives the reader time to find a small pot.",
+          "The 1923 photograph records a moment in Muonio. It cannot stand for every household."
+        ],
+        [
+          "3",
+          "Midsummer, 2023",
+          "Keep the year in place and bring the kettle close enough to see the soot.",
+          "One swipe makes the century legible even as the light and scale change.",
+          "The 2023 photograph comes from a different scene. The cottage location is unspecified."
+        ],
+        [
+          "4",
+          "Nokipannukahvi",
+          "Place the blackened pot beside three short lines on a pale ground.",
+          "The visible soot gives the first part of nokipannukahvi a meaning before translation.",
+          "The word describes a coffee tradition with many variations."
+        ],
+        [
+          "5",
+          "The wait",
+          "Give heating, resting and pouring their own drawings beside the four kuksa cups.",
+          "A quiet middle drawing gives the wait as much space as either action.",
+          "The cups are from Inari. The sketches illustrate one published method."
+        ],
+        [
+          "6",
+          "The soot",
+          "Open the frame to a trail of winter light across the shelter.",
+          "The return to snow lets the reader connect the soot with time spent outdoors.",
+          "Kirnukangas is a separate location. The soot is a guide’s observation, never a precise measure."
+        ]
+      ],
+      "examples": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "frame_count": 6,
+      "provenance_status": "documented",
+      "media": "Six credited photographs and original diagrams. See the individual reuse terms.",
+      "panels": [
+        "coffee-scenery/finland-campfire-coffee/panels/01_Campfire_coffee.png",
+        "coffee-scenery/finland-campfire-coffee/panels/02_Muonio_1923.png",
+        "coffee-scenery/finland-campfire-coffee/panels/03_Midsummer_2023.png",
+        "coffee-scenery/finland-campfire-coffee/panels/04_Nokipannukahvi.png",
+        "coffee-scenery/finland-campfire-coffee/panels/05_The_wait.png",
+        "coffee-scenery/finland-campfire-coffee/panels/06_The_soot.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/finland-campfire-coffee.md"
     }
   ],
   "daily_references": [
@@ -2586,6 +2671,27 @@
       ],
       "applications": [
         "boquete-geisha"
+      ]
+    },
+    {
+      "id": "will-toulan-mountain-refuge",
+      "title": "Mountain / Refuge",
+      "reviewed": "2026-12-23",
+      "creator": "@willtoulan",
+      "url": "https://www.instagram.com/p/Dgy2N-ngLT7/?img_index=7",
+      "observed": [
+        "A line curves into a snowy pass toward a tiny figure. The dark door narrows the view. One amber light makes the room feel warmer than the snow outside."
+      ],
+      "lesson": "Keep the frame steady and change the scale of its subject. A small warm point can signal shelter before we see a fire.",
+      "limit": "All eight images studied in Safari. Displayed date December 11. Post marked AI content and tagged Midjourney. Finland uses six independent real photographs and an original frame.",
+      "examples": [
+        {
+          "label": "Image 7 of 8 · the partly open door, amber light and distant figure",
+          "url": "https://www.instagram.com/p/Dgy2N-ngLT7/?img_index=7"
+        }
+      ],
+      "applications": [
+        "finland-campfire-coffee"
       ]
     }
   ],

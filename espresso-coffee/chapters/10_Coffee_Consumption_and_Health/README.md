@@ -6,6 +6,7 @@ Two people each drink two coffees. In the example on panel 04, the smaller drink
 
 - [10.1 — Consumption patterns](10.1_Consumption_Patterns/README.md) · Panels 03–08
 - [10.2 — Coffee is more than caffeine](10.2_Coffee_Is_More_Than_Caffeine/README.md) · Panels 09–11
+- [10.3 — Is Coffee Good for You?](10.3_Coffee_and_Health/README.md) · Reading guide and caption · Gallery pending
 
 The cover, opening story and final exercise connect the two sections. Both original caption versions are preserved. The notes version gives the serving volumes.
 

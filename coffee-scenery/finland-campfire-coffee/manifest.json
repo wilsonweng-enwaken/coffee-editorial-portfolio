@@ -1,0 +1,82 @@
+{
+  "id": "finland-campfire-coffee",
+  "title": "Finland · A century of campfire coffee",
+  "date": "2026-12-23",
+  "format": "Carousel",
+  "frame_count": 6,
+  "panels": [
+    {
+      "path": "coffee-scenery/finland-campfire-coffee/panels/01_Campfire_coffee.png",
+      "size": 1709005,
+      "sha": "046cb7736877bcd7b31db5dfe4cca8e31a20249d",
+      "sha256": "65de91437796b553355948c915382c4699235ad18f10883cc699c628d049dab4",
+      "printed_index": 1,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "A century of campfire coffee"
+    },
+    {
+      "path": "coffee-scenery/finland-campfire-coffee/panels/02_Muonio_1923.png",
+      "size": 1456626,
+      "sha": "5ac3f30e656e501c9b3d83ca0b4ab53fd4ac8f45",
+      "sha256": "6f34a499f7af7b7576d110797810e2386a1503dbc816d585c45db3f4b4f73358",
+      "printed_index": 2,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "Muonio, 1923"
+    },
+    {
+      "path": "coffee-scenery/finland-campfire-coffee/panels/03_Midsummer_2023.png",
+      "size": 1510434,
+      "sha": "7930cdd31ed07367024d26f907fdbfb0a1f0dd1f",
+      "sha256": "1b25ee6da9917fab198abdd8b82be5f5edf555e850c919505122a986a405cefb",
+      "printed_index": 3,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "Midsummer, 2023"
+    },
+    {
+      "path": "coffee-scenery/finland-campfire-coffee/panels/04_Nokipannukahvi.png",
+      "size": 1234396,
+      "sha": "1d07b60654e5619c4c1fc0ba905b04c9f2bbd829",
+      "sha256": "39d9e65b3e5ff9ebe00e594fcc952f8d97611dc38fd0e4d70e6bd25f5ba861b6",
+      "printed_index": 4,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "Nokipannukahvi"
+    },
+    {
+      "path": "coffee-scenery/finland-campfire-coffee/panels/05_The_wait.png",
+      "size": 1063578,
+      "sha": "faa7f42b4aace457556c710433f6ab488285d74c",
+      "sha256": "c19cebd91ca3b36fc055f7e7c6117790012d604383e4484bebc45ac0a38e3b21",
+      "printed_index": 5,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "The wait"
+    },
+    {
+      "path": "coffee-scenery/finland-campfire-coffee/panels/06_The_soot.png",
+      "size": 1440727,
+      "sha": "ad0606dd5721249e6506d0d2dcb60fd45fb61bf1",
+      "sha256": "d987b5857368d5073971e4d53ab47b74edf0e10ff7fbbbade1191afeaefa4212",
+      "printed_index": 6,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "The soot"
+    }
+  ],
+  "credits": [
+    "rights-and-credits.md",
+    "photo-credits.json"
+  ],
+  "caption": "caption.txt",
+  "alt_text": "alt-text.txt",
+  "sources": "design-notes.md"
+}

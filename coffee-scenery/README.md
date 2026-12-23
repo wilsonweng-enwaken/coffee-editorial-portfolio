@@ -46,3 +46,5 @@ Visual stories about coffee, people and place.
 - [Buenos Aires · The smallest sign](buenos-aires-fileteado/README.md) — 6 frames · [design study](inspiration/posts/buenos-aires-fileteado.md)
 
 - [Boquete · Who put jasmine in the coffee?](boquete-geisha/README.md) — 6 frames · [design study](inspiration/posts/boquete-geisha.md)
+
+- [Finland · A century of campfire coffee](finland-campfire-coffee/README.md) — 6 frames · [design study](inspiration/posts/finland-campfire-coffee.md)

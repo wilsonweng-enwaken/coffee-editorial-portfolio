@@ -442,6 +442,23 @@
           8.78
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "muonio",
+      "properties": {
+        "title": "Muonio, Finland",
+        "description": "Approximate municipal marker for the 1923 photograph in a multi-site Finland story. Coordinates https://en.wikipedia.org/wiki/Muonio<br><br><a href=\"https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/finland-campfire-coffee/README.md\" target=\"_blank\" rel=\"noopener\">A century of campfire coffee</a>",
+        "marker-color": "#9e472d",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.683,
+          67.9583
+        ]
+      }
     }
   ]
 }
