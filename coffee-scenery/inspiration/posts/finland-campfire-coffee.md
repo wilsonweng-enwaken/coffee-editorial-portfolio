@@ -45,3 +45,5 @@ Give heating, resting and pouring their own drawings beside the four kuksa cups.
 Open the frame to a trail of winter light across the shelter. The return to snow lets the reader connect the soot with time spent outdoors. Kirnukangas is a separate location. The soot is a guide’s observation, never a precise measure.
 
 **Next test**  Show panels 02 and 03 at phone size without the copy. Ask where the pot is, how much time passed and which scene could be located on a map.
+
+[Seven design checks](../websites/reviews/2026-12-23-coffee-scenery-finland-campfire-coffee-v1.md) · [Study the doorway](../daily/will-toulan-mountain-refuge.md)

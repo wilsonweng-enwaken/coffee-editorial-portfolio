@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "categories": {
     "C": "Color and contrast",
     "L": "Layout and space",
@@ -658,6 +658,27 @@
       "relationship": "Documented case",
       "study": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/posts/boquete-geisha.md",
       "study_name": "Boquete · Who put jasmine in the coffee?"
+    },
+    {
+      "name": "Mountain / Refuge",
+      "creator": "@willtoulan",
+      "url": "https://www.instagram.com/p/Dgy2N-ngLT7/?img_index=7",
+      "published": null,
+      "reviewed": "2026-12-23",
+      "locator": "Image 7 of 8 · the partly open door, amber light and distant figure",
+      "primary": "L",
+      "secondary": "C",
+      "observation": "A line curves into a snowy pass toward a tiny figure. The dark door narrows the view. One amber light makes the room feel warmer than the snow outside.",
+      "lesson": "Keep the frame steady and change the scale of its subject. A small warm point can signal shelter before we see a fire.",
+      "test": "Remove the decorative line. Is the viewer still drawn to the small shelter and then to the pot?",
+      "scope": "All eight images studied in Safari. Displayed date December 11. Post marked AI content and tagged Midjourney. Finland uses six independent real photographs and an original frame.",
+      "application": "finland-campfire-coffee",
+      "source_study": "willtoulan-mountain-refuge",
+      "id": "ig-Dgy2N-ngLT7",
+      "format": "Post",
+      "relationship": "Documented case",
+      "study": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/posts/finland-campfire-coffee.md",
+      "study_name": "Finland · A century of campfire coffee"
     }
   ]
 }

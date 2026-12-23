@@ -1,0 +1,184 @@
+{
+  "id": "finland-campfire-coffee",
+  "series": "Coffee Scenery",
+  "title": "Finland · A century of campfire coffee",
+  "place": "Finland",
+  "date": "2026-12-23",
+  "reviewed": "2026-12-23",
+  "revision": 1,
+  "category_version": 1,
+  "case": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/1f2104121c253275757cb97b1eceef2a74c6fe76/coffee-scenery/inspiration/posts/finland-campfire-coffee.md",
+  "gallery": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/1f2104121c253275757cb97b1eceef2a74c6fe76/coffee-scenery/finland-campfire-coffee/README.md",
+  "artwork": [
+    {
+      "panel": 1,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/1f2104121c253275757cb97b1eceef2a74c6fe76/coffee-scenery/finland-campfire-coffee/panels/01_Campfire_coffee.png",
+      "sha256": "65de91437796b553355948c915382c4699235ad18f10883cc699c628d049dab4"
+    },
+    {
+      "panel": 2,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/1f2104121c253275757cb97b1eceef2a74c6fe76/coffee-scenery/finland-campfire-coffee/panels/02_Muonio_1923.png",
+      "sha256": "6f34a499f7af7b7576d110797810e2386a1503dbc816d585c45db3f4b4f73358"
+    },
+    {
+      "panel": 3,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/1f2104121c253275757cb97b1eceef2a74c6fe76/coffee-scenery/finland-campfire-coffee/panels/03_Midsummer_2023.png",
+      "sha256": "1b25ee6da9917fab198abdd8b82be5f5edf555e850c919505122a986a405cefb"
+    },
+    {
+      "panel": 4,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/1f2104121c253275757cb97b1eceef2a74c6fe76/coffee-scenery/finland-campfire-coffee/panels/04_Nokipannukahvi.png",
+      "sha256": "39d9e65b3e5ff9ebe00e594fcc952f8d97611dc38fd0e4d70e6bd25f5ba861b6"
+    },
+    {
+      "panel": 5,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/1f2104121c253275757cb97b1eceef2a74c6fe76/coffee-scenery/finland-campfire-coffee/panels/05_The_wait.png",
+      "sha256": "c19cebd91ca3b36fc055f7e7c6117790012d604383e4484bebc45ac0a38e3b21"
+    },
+    {
+      "panel": 6,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/1f2104121c253275757cb97b1eceef2a74c6fe76/coffee-scenery/finland-campfire-coffee/panels/06_The_soot.png",
+      "sha256": "d987b5857368d5073971e4d53ab47b74edf0e10ff7fbbbade1191afeaefa4212"
+    }
+  ],
+  "references": [
+    {
+      "name": "@willtoulan · Instagram · Mountain / Refuge · frame 7 of 8",
+      "url": "https://www.instagram.com/p/Dgy2N-ngLT7/?img_index=7"
+    },
+    {
+      "name": "The Pritzker Architecture Prize · Peter Zumthor · 2009 laureate",
+      "url": "https://www.pritzkerprize.com/laureates/2009"
+    },
+    {
+      "name": "ArchDaily · The Therme Vals / Peter Zumthor",
+      "url": "https://www.archdaily.com/13358/the-therme-vals"
+    },
+    {
+      "name": "Burst · archived website lesson · W079 · changing the scale of a photograph",
+      "url": "https://www.shopify.com/stock-photos/coffee"
+    },
+    {
+      "name": "Minna Jakosuo · Yle · Nokipannukahvin salaisuudet",
+      "url": "https://yle.fi/aihe/a/20-166161"
+    },
+    {
+      "name": "Meira · Pannukahvin valmistus liedellä tai nuotiolla",
+      "url": "https://meira.fi/pannukahvin-valmistus-liedella-tai-nuotiolla/"
+    }
+  ],
+  "question": "What can soot tell you about a Finnish coffee pot?",
+  "lesson": "Hold the doorway still. Let the reader spot a little pot, then move closer a century later. Return to the wide view with a new appreciation of the soot.",
+  "limit": "The pots are distinct and the views span different sites and seasons. The 2023 scene was at Midsummer. The dotted path is an illustration. The pause is one brewing method. Boquete enlarges a detail within one photograph. Finland crosses a century between two different records. That comparison is retrospective. The reader tests remain proposals.",
+  "categories": {
+    "C": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "The amber light stays centered above every view. Cold blue snow gives way to the orange rim of a pot, then to firelit timber.",
+      "benefit": "The eye has a warm reference point in each view.",
+      "test": "In grayscale, can a viewer still find the pot and hut?",
+      "web": []
+    },
+    "L": {
+      "panels": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "A round-cornered opening contains a tiny hut. The same opening holds two photographs at different scales. A wider view closes the story.",
+      "benefit": "The viewer gets the pleasure of finding the subject.",
+      "test": "Show 02 for three seconds. Does a viewer find the pot without a drawn circle?",
+      "web": []
+    },
+    "T": {
+      "panels": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "Condensed numerals fix two years in the same spot. Baskerville italic softens the last question. One tall word separates into three familiar ideas.",
+      "benefit": "The spelling is intact and a long term becomes approachable.",
+      "test": "Can someone repeat the three parts of nokipannukahvi after one swipe?",
+      "web": []
+    },
+    "R": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "The thin amber rim and lamp recur. A pale page breaks the dark sequence just long enough to explain the Finnish word.",
+      "benefit": "Readers can distinguish the language interlude from the photographic sequence.",
+      "test": "Does the pale page help a viewer pause to read the word?",
+      "web": []
+    },
+    "P": {
+      "panels": [
+        2,
+        3
+      ],
+      "evidence": "Visual reading",
+      "decision": "Both girls and their pot remain in the 1923 photograph. The 2023 view makes the kettle fill the same space. Separate dates distinguish the two sources.",
+      "benefit": "Two dated records make a century tangible.",
+      "test": "Can a reader tell which image was taken at Midsummer?",
+      "web": [
+        {
+          "id": "W079",
+          "listing": 79,
+          "relationship": "Influence",
+          "evidence_url": "https://www.shopify.com/stock-photos/coffee"
+        }
+      ]
+    },
+    "D": {
+      "panels": [
+        1,
+        5
+      ],
+      "evidence": "Visual reading",
+      "decision": "A dotted curve joins the hut and kettle illustration. Dots return between three drawings for heating, settling and pouring. The time is approximate.",
+      "benefit": "The action inside the pot becomes visible.",
+      "test": "Do readers know when the five minutes begin?",
+      "web": []
+    },
+    "S": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "A winter hut leads to two pots a century apart. The word and method explain the soot. A firelit shelter closes with a guide’s observation.",
+      "benefit": "A familiar surface becomes a reminder of past outings.",
+      "test": "What does the soot suggest to someone who has read the last frame?",
+      "web": []
+    }
+  },
+  "comparisons": [
+    {
+      "id": "Boquete · Who put jasmine in the coffee?",
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/1f2104121c253275757cb97b1eceef2a74c6fe76/coffee-scenery/boquete-geisha/README.md",
+      "category": "P",
+      "panel": 2,
+      "relationship": "Comparison"
+    }
+  ]
+}

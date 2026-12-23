@@ -82,3 +82,7 @@ Compare the [Hamburg route](websites/reviews/2026-12-20-coffee-scenery-hamburg-c
 ### Read the same photograph twice · 22 December 2026
 
 Open [Boquete](posts/boquete-geisha.md) at panels 01 and 02. Find the card before reading the enlarged detail. At 06 count how many photographs you recognize. [Seven design checks](websites/reviews/2026-12-22-coffee-scenery-boquete-geisha-v1.md) connect W071 to the crop. The [original poster study](daily/heartwrk-panama.md) explains the change of scale. Compare [Buenos Aires](posts/buenos-aires-fileteado.md), where one small object, a sugar packet, recalls the opening arch.
+
+### Find a kettle across a century · 23 December 2026
+
+Look for the pot in [Finland 02](posts/finland-campfire-coffee.md), then turn to 03. The eye finds the new year where it found the earlier one. Read [the doorway study](daily/will-toulan-mountain-refuge.md) for the path into the picture and [the seven design checks](websites/reviews/2026-12-23-coffee-scenery-finland-campfire-coffee-v1.md) for the role of W079. Compare [Boquete](posts/boquete-geisha.md), where the two views come from a single photograph.

@@ -6,7 +6,19 @@ Find a decision to study, then follow the original link to its selected frame. R
 
 C Color and contrast · L Layout and space · T Typography · R Pattern and rhythm · P Photography and image treatment · D Diagrams and notation · S Sequence and pacing
 
-30 examples · Updated 2026-12-22
+31 examples · Updated 2026-12-23
+
+## [Mountain / Refuge](https://www.instagram.com/p/Dgy2N-ngLT7/?img_index=7)
+
+@willtoulan · Image 7 of 8 · the partly open door, amber light and distant figure · Reviewed 2026-12-23
+
+**Layout and space · Color and contrast**
+
+A line curves into a snowy pass toward a tiny figure. The dark door narrows the view. One amber light makes the room feel warmer than the snow outside. Keep the frame steady and change the scale of its subject. A small warm point can signal shelter before we see a fire.
+
+**Try it**  Remove the decorative line. Is the viewer still drawn to the small shelter and then to the pot?
+
+All eight images studied in Safari. Displayed date December 11. Post marked AI content and tagged Midjourney. Finland uses six independent real photographs and an original frame. [Documented case · Finland · A century of campfire coffee](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/posts/finland-campfire-coffee.md)
 
 ## [A poster comes apart and returns](https://www.instagram.com/p/DgNbP4LjkrK/)
 

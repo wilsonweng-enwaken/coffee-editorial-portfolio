@@ -8,6 +8,12 @@ C Color and contrast · L Layout and space · T Typography · R Pattern and rhyt
 
 ## Finished work
 
+### [Finland · A century of campfire coffee](2026-12-23-coffee-scenery-finland-campfire-coffee-v1.md)
+
+Coffee Scenery · 2026-12-23 · Reviewed 2026-12-23 · v1 · [Data](2026-12-23-coffee-scenery-finland-campfire-coffee-v1.json)
+
+Hold the doorway still. Let the reader spot a little pot, then move closer a century later. Return to the wide view with a new appreciation of the soot.
+
 ### [Boquete · Who put jasmine in the coffee?](2026-12-22-coffee-scenery-boquete-geisha-v1.md)
 
 Coffee Scenery · 2026-12-22 · Reviewed 2026-12-22 · v1 · [Data](2026-12-22-coffee-scenery-boquete-geisha-v1.json)
@@ -90,5 +96,5 @@ Keep the question in the same place on each ingredient page. Let a change in the
 - [Noun Project](https://thenounproject.com/browse/icons/term/coffee/) · W069 / 69 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md)
 - [Pexels](https://www.pexels.com/search/coffee/) · W071 / 71 · [Boquete · Who put jasmine in the coffee?](2026-12-22-coffee-scenery-boquete-geisha-v1.md)
 - [Unsplash](https://unsplash.com/s/photos/coffee) · W072 / 72 · [Café de olla · Three plants, one pot](2026-12-17-coffee-scenery-mexico-cafe-de-olla-v1.md) · [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md)
-- [Burst](https://www.shopify.com/stock-photos/coffee) · W079 / 79 · [§§10.1–10.2 · Two Cups a Day. How Much Caffeine?](2026-12-21-espresso-coffee-10-1-10-2-v1.md)
+- [Burst](https://www.shopify.com/stock-photos/coffee) · W079 / 79 · [§§10.1–10.2 · Two Cups a Day. How Much Caffeine?](2026-12-21-espresso-coffee-10-1-10-2-v1.md) · [Finland · A century of campfire coffee](2026-12-23-coffee-scenery-finland-campfire-coffee-v1.md)
 - [Blender](https://docs.blender.org/manual/en/2.80/editors/3dview/navigate/projections.html) · W091 / 92 · [How do you get up there?](2026-12-17-room-for-coffee-salon-de-the-rond-v1.md)
