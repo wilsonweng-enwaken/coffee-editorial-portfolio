@@ -2,11 +2,15 @@
 
 Two people each drink two coffees. In the example on panel 04, the smaller drink has more caffeine per millilitre, while the two larger drinks deliver more caffeine in total. Which details would you record in a coffee diary?
 
-**21 December 2026 · 12 original panels · §§10.1–10.2**
+**40 original panels · Three carousels · 21–24 December 2026**
 
 - [10.1 — Consumption patterns](10.1_Consumption_Patterns/README.md) · Panels 03–08
 - [10.2 — Coffee is more than caffeine](10.2_Coffee_Is_More_Than_Caffeine/README.md) · Panels 09–11
-- [10.3 — Is Coffee Good for You?](10.3_Coffee_and_Health/README.md) · Reading guide and caption · Gallery pending
+- [10.3 — Is Coffee Good for You?](10.3_Coffee_and_Health/README.md) · 16 panels
+- [10.4 — Coffee safety](10.4_Coffee_Safety/README.md) · Panels 01–10 of 12
+- [10.5 — Conclusions](10.5_Conclusions/README.md) · Panels 11–12 of 12
+
+## §§10.1–10.2 · Two Cups a Day. How Much Caffeine?
 
 The cover, opening story and final exercise connect the two sections. Both original caption versions are preserved. The notes version gives the serving volumes.
 

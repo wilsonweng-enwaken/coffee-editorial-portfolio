@@ -2,21 +2,15 @@
   "section": "10.3",
   "title": "Is Coffee Good for You?",
   "source_date": "2026-12-23",
-  "verified": "2026-12-23",
+  "verified": "2026-12-24",
   "source_panel_count": 16,
   "ordered_preview_count": 16,
   "printed_gaps": [],
   "printed_duplicates": [],
-  "originals_recovered": 11,
-  "missing_originals": [
-    12,
-    13,
-    14,
-    15,
-    16
-  ],
-  "public_images": 0,
-  "status": "TEXT_ONLY_ORIGINALS_PENDING",
+  "originals_recovered": 16,
+  "missing_originals": [],
+  "public_images": 16,
+  "status": "COMPLETE_NUMBERED",
   "caption": "caption.txt",
   "caption_status": "Original caption draft",
   "order": [
@@ -114,7 +108,7 @@
       "section": "10.3.2.2",
       "title": "Endurance",
       "source_title": "Exercise and Endurance",
-      "verification": "Source preview only"
+      "verification": "Original file"
     },
     {
       "printed_index": 13,
@@ -122,7 +116,7 @@
       "section": "10.3.2.3",
       "title": "Symptom relief",
       "source_title": "Symptom Relief",
-      "verification": "Source preview only"
+      "verification": "Original file"
     },
     {
       "printed_index": 14,
@@ -130,7 +124,7 @@
       "section": "10.3.3",
       "title": "Cholesterol",
       "source_title": "Coffee Oils and Cholesterol",
-      "verification": "Source preview only"
+      "verification": "Original file"
     },
     {
       "printed_index": 15,
@@ -138,7 +132,7 @@
       "section": "10.3.3",
       "title": "Roasting",
       "source_title": "Roasting and Antioxidants",
-      "verification": "Source preview only"
+      "verification": "Original file"
     },
     {
       "printed_index": 16,
@@ -146,7 +140,205 @@
       "section": "10.3",
       "title": "Coffee & health",
       "source_title": "How to Read Coffee Health Headlines",
-      "verification": "Source preview only"
+      "verification": "Original file"
     }
-  ]
+  ],
+  "original_count": 16,
+  "panels": [
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/01_Coffee_and_Health.png",
+      "size": 3001309,
+      "sha": "ad24c0ffd14ae55dec66c5038911b5a4521ef131",
+      "sha256": "41c9a335ea3aa06ef59b412f47746d50cdc4d184562eb9ac2bb0cc53de899cee",
+      "printed_index": 1,
+      "printed_total": 16,
+      "section": "10.3",
+      "title": "Is Coffee Good for You?",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/02_Health_Claims.png",
+      "size": 2682997,
+      "sha": "5512a9ab2295f9ec49b2d4d127e0d566fd8b2518",
+      "sha256": "9108cba2bb365faf6199c1a627aa1d71d11bd14a74e2ed4f22c49c377d2667ee",
+      "printed_index": 2,
+      "printed_total": 16,
+      "section": "10.3.1",
+      "title": "Health claims",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/03_Coffee_and_Focus.png",
+      "size": 2932713,
+      "sha": "1a62159d46ab322e317b12f331555a98ed14e6dc",
+      "sha256": "ca8af88b8ec4ec11f43e84f0fbed96925cb8dfb57163e3b8b948d7ff452a4a82",
+      "printed_index": 3,
+      "printed_total": 16,
+      "section": "10.3.1.1",
+      "title": "Coffee & focus",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/04_Metabolism.png",
+      "size": 2583277,
+      "sha": "cb70149537d8729db17a770ec4e94e567343473d",
+      "sha256": "e3da066b42b4712fe1a196bcaac95656bc1ae2a498c71e80b6983dc078f653bc",
+      "printed_index": 4,
+      "printed_total": 16,
+      "section": "10.3.1.2",
+      "title": "Metabolism",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/05_Cancer_Risk.png",
+      "size": 2662023,
+      "sha": "f1d0fda327dfe04b75fccf0ff02d6c4fca0f21e7",
+      "sha256": "b63bd3081b59d42271bc3dbd7e9d568c3b14ad7bc2798651a9ceea30e947b221",
+      "printed_index": 5,
+      "printed_total": 16,
+      "section": "10.3.1.3",
+      "title": "Cancer risk",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/06_Parkinsons.png",
+      "size": 2941962,
+      "sha": "80a85824d4f0950656c13840ab97e91adeebb4bf",
+      "sha256": "8a141cd456fa8b8073f411ac5ba54af767bbbb59036de159162066a3c8c8ffdc",
+      "printed_index": 6,
+      "printed_total": 16,
+      "section": "10.3.1.3",
+      "title": "Parkinson’s",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/07_Digestion.png",
+      "size": 2713769,
+      "sha": "c896c66134f02d560e169680bdcefe2f476acb0b",
+      "sha256": "11d93be385e49d6e9a3a4476b6c6e1f9432d64f82f7ee728d8029c653414f6f1",
+      "printed_index": 7,
+      "printed_total": 16,
+      "section": "10.3.1.4",
+      "title": "Digestion",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/08_Diabetes.png",
+      "size": 2541630,
+      "sha": "bc03b53c691d4d7f0401248800744b715c543c53",
+      "sha256": "3c12ea07f7274769fc78d7906ebc53d6e3a84771fa8c34f29d46995265e5f3d9",
+      "printed_index": 8,
+      "printed_total": 16,
+      "section": "10.3.1.4",
+      "title": "Diabetes",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/09_Caffeine_and_Time.png",
+      "size": 2739930,
+      "sha": "dfb01ae89604559beecba3a72dfd59f9e205f297",
+      "sha256": "b598a7459e5bf1c7a595d017f1c06eb64de6825663be3179362815bf3b14b67c",
+      "printed_index": 9,
+      "printed_total": 16,
+      "section": "10.3.2",
+      "title": "Caffeine & time",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/10_Coffee_and_Sleep.png",
+      "size": 3003275,
+      "sha": "d935c528b4e40ec711f61df8e0b35b0741727701",
+      "sha256": "ce3a4da3470d0b184e471703eb4fbb11a09382ed46f26b1095cb318a7f91ccd2",
+      "printed_index": 10,
+      "printed_total": 16,
+      "section": "10.3.2",
+      "title": "Coffee & sleep",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/11_Alertness.png",
+      "size": 2750046,
+      "sha": "14fd5968fbfaeadb9a7a97ce1e52571d8828c86a",
+      "sha256": "3fa13df257f6bd88e5691b7b982a6142287710e8b32ba7e5ee7a1fd28e3706b0",
+      "printed_index": 11,
+      "printed_total": 16,
+      "section": "10.3.2.1",
+      "title": "Alertness",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/12_Endurance.png",
+      "size": 3054528,
+      "sha": "79ad6ab234e0bba2b6f0a0cf8f73c416b8e64b59",
+      "sha256": "cfcf24218993c4cf9e474408c190d3fd239cee7efa94f4aeba8d03205a2f2df3",
+      "printed_index": 12,
+      "printed_total": 16,
+      "section": "10.3.2.2",
+      "title": "Endurance",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/13_Symptom_Relief.png",
+      "size": 2882436,
+      "sha": "64affc60a5d7ca3cdc01532f9f9240b280f4b5db",
+      "sha256": "e380c017a9fad987e832d0e3221c4a0fcd3c9544cfa3c13b38c8dec1e4217de2",
+      "printed_index": 13,
+      "printed_total": 16,
+      "section": "10.3.2.3",
+      "title": "Symptom relief",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/14_Cholesterol.png",
+      "size": 2620490,
+      "sha": "d8f94e7b343978e698c9961a9d129796aa905d50",
+      "sha256": "195834b3e3a7f626464809fb7138f82e36d5e138a0aeccadb2c8cc0ae2231594",
+      "printed_index": 14,
+      "printed_total": 16,
+      "section": "10.3.3",
+      "title": "Cholesterol",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/15_Roasting.png",
+      "size": 2806892,
+      "sha": "5b1a57ec0ead9931efe06803c0a2c26c901b6ad9",
+      "sha256": "86a64578b26735b35898cc4d16e5de2b899dd7d4121d6fac9662bb63298c83a4",
+      "printed_index": 15,
+      "printed_total": 16,
+      "section": "10.3.3",
+      "title": "Roasting",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/16_Reading_Headlines.png",
+      "size": 2724687,
+      "sha": "a1fabaf3409b9e09b45c5dc5e8840828f187b4ac",
+      "sha256": "d24feca5fe4d1a14e7e7aeb476e0f685c632c38ab341363e7d2ba83a0e1ad1d3",
+      "printed_index": 16,
+      "printed_total": 16,
+      "section": "10.3",
+      "title": "Coffee & health",
+      "width": 1254,
+      "height": 1254
+    }
+  ],
+  "alt": "alt-text.txt",
+  "sources": "source-notes.md",
+  "alt_provenance": "Archive descriptions prepared 24 December 2026"
 }

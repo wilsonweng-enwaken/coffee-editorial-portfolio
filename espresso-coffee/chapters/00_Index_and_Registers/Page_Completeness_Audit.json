@@ -1413,7 +1413,7 @@
   {
     "section": "10.3",
     "version": "20261223",
-    "file_count": 0,
+    "file_count": 16,
     "printed_total": 16,
     "unique_printed_indices": [
       1,
@@ -1435,15 +1435,63 @@
     ],
     "missing_indices": [],
     "duplicate_indices": [],
-    "status": "TEXT_ONLY_ORIGINALS_PENDING",
-    "missing_original_files": [
-      12,
-      13,
-      14,
-      15,
-      16
+    "status": "COMPLETE_NUMBERED",
+    "note": "All 16 originals, including selected revisions 04 and 08, were recovered and verified by 24 December.",
+    "files": [
+      "10_Coffee_Consumption_and_Health/Images/20261223/01_Coffee_and_Health.png",
+      "10_Coffee_Consumption_and_Health/Images/20261223/02_Health_Claims.png",
+      "10_Coffee_Consumption_and_Health/Images/20261223/03_Coffee_and_Focus.png",
+      "10_Coffee_Consumption_and_Health/Images/20261223/04_Metabolism.png",
+      "10_Coffee_Consumption_and_Health/Images/20261223/05_Cancer_Risk.png",
+      "10_Coffee_Consumption_and_Health/Images/20261223/06_Parkinsons.png",
+      "10_Coffee_Consumption_and_Health/Images/20261223/07_Digestion.png",
+      "10_Coffee_Consumption_and_Health/Images/20261223/08_Diabetes.png",
+      "10_Coffee_Consumption_and_Health/Images/20261223/09_Caffeine_and_Time.png",
+      "10_Coffee_Consumption_and_Health/Images/20261223/10_Coffee_and_Sleep.png",
+      "10_Coffee_Consumption_and_Health/Images/20261223/11_Alertness.png",
+      "10_Coffee_Consumption_and_Health/Images/20261223/12_Endurance.png",
+      "10_Coffee_Consumption_and_Health/Images/20261223/13_Symptom_Relief.png",
+      "10_Coffee_Consumption_and_Health/Images/20261223/14_Cholesterol.png",
+      "10_Coffee_Consumption_and_Health/Images/20261223/15_Roasting.png",
+      "10_Coffee_Consumption_and_Health/Images/20261223/16_Reading_Headlines.png"
+    ]
+  },
+  {
+    "section": "10.4–10.5",
+    "version": "20261224",
+    "file_count": 12,
+    "printed_total": 12,
+    "unique_printed_indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
     ],
-    "note": "Text only. The original response showed pages 01–16 once each, including revised 04 and 08. Originals 01–11 recovered. Awaiting 12–16 before publishing a gallery.",
-    "files": []
+    "missing_indices": [],
+    "duplicate_indices": [],
+    "status": "COMPLETE_NUMBERED",
+    "note": "One sequence across two pages. Read 01–10 under §10.4 and 11–12 under §10.5.",
+    "files": [
+      "10_Coffee_Consumption_and_Health/Images/20261224/01_How_Much_Coffee.png",
+      "10_Coffee_Consumption_and_Health/Images/20261224/02_A_Daily_Habit.png",
+      "10_Coffee_Consumption_and_Health/Images/20261224/03_Caffeine_Withdrawal.png",
+      "10_Coffee_Consumption_and_Health/Images/20261224/04_Caffeine_Dose.png",
+      "10_Coffee_Consumption_and_Health/Images/20261224/05_Pregnancy.png",
+      "10_Coffee_Consumption_and_Health/Images/20261224/06_The_Heart.png",
+      "10_Coffee_Consumption_and_Health/Images/20261224/07_Heartburn.png",
+      "10_Coffee_Consumption_and_Health/Images/20261224/08_Bone_Health.png",
+      "10_Coffee_Consumption_and_Health/Images/20261224/09_Mould_and_Coffee.png",
+      "10_Coffee_Consumption_and_Health/Images/20261224/10_Acrylamide.png",
+      "10_Coffee_Consumption_and_Health/Images/20261224/11_Coffee_Claims.png",
+      "10_Coffee_Consumption_and_Health/Images/20261224/12_The_Last_Sip.png"
+    ]
   }
 ]

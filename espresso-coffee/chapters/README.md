@@ -1,6 +1,6 @@
 # Espresso Coffee — Chapters 2–10
 
-344 original image files, organized by chapter and subsection. This is a preservation archive: individual pages, alternate versions and composite sheets retain their original artwork. Source dates run from 4 November to 21 December 2026.
+372 original image files, organized by chapter and subsection. This is a preservation archive: individual pages, alternate versions and composite sheets retain their original artwork. Source dates run from 4 November to 24 December 2026.
 
 [Page completeness audit](00_Index_and_Registers/Page_Completeness_Audit.md) · [Image inventory](00_Index_and_Registers/Image_Register.csv) · [Downloadable visual directory](Directory.html)
 
@@ -38,4 +38,6 @@ The 17 December release adds all twelve numbered [§§9.1–9.2.5 panels](09_Phy
 
 21 December 2026 · [§§10.1–10.2](10_Coffee_Consumption_and_Health/README.md) adds 12 original panels, two caption versions and the calculations for “Two Cups a Day”. The introduction and final diary sit on the chapter page.
 
-23 December 2026 · [§10.3 — Is Coffee Good for You?](10_Coffee_Consumption_and_Health/10.3_Coffee_and_Health/README.md) · Read the caption and 16-page order. Five original files are still needed for the gallery.
+23 December 2026 · [§10.3 — Is Coffee Good for You?](10_Coffee_Consumption_and_Health/10.3_Coffee_and_Health/README.md) · Read the caption and 16-page order. All 16 originals were recovered by 24 December.
+
+24 December 2026 · [§10.4 Coffee safety](10_Coffee_Consumption_and_Health/10.4_Coffee_Safety/README.md) and [§10.5 Conclusions](10_Coffee_Consumption_and_Health/10.5_Conclusions/README.md) share one 12-panel sequence, two original caption versions, alt text and research notes.

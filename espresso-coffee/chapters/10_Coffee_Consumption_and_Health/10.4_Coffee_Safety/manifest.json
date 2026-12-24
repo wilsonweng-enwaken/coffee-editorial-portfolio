@@ -1,0 +1,165 @@
+{
+  "section": "10.4–10.5",
+  "title": "How Much Coffee Is Too Much?",
+  "source_date": "2026-12-24",
+  "verified": "2026-12-24",
+  "original_count": 12,
+  "status": "COMPLETE_NUMBERED",
+  "panels": [
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261224/01_How_Much_Coffee.png",
+      "size": 3033197,
+      "sha": "e8cdb1503c41bb0ad544f293edcf1bb2a10dd6f7",
+      "sha256": "e598593cd576845ca2c7b428777502fd519589e9a073c21d11bb9e6c3b76e750",
+      "printed_index": 1,
+      "printed_total": 12,
+      "section": "10.4–10.5",
+      "title": "How Much Coffee Is Too Much?",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261224/02_A_Daily_Habit.png",
+      "size": 2761173,
+      "sha": "2f9164f2522c43b13754f49548377e83792a5f4f",
+      "sha256": "7a1f91fa3b971201673b62430feca4ab9422b35a159786a7047b1959278ff14a",
+      "printed_index": 2,
+      "printed_total": 12,
+      "section": "10.4.1.1",
+      "title": "A daily habit",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261224/03_Caffeine_Withdrawal.png",
+      "size": 2696137,
+      "sha": "805b8283be2de7bbb56a1f76d8621f09ab20f9ef",
+      "sha256": "6044315ac9b9118e16063c0b269b4b627284cb4d0dcc333a3db6d210f7d7c22a",
+      "printed_index": 3,
+      "printed_total": 12,
+      "section": "10.4.1.1",
+      "title": "Withdrawal",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261224/04_Caffeine_Dose.png",
+      "size": 2751267,
+      "sha": "9f64a10f398381a061e3350cd487db6602e90b25",
+      "sha256": "cdd6c2025e03aed44f44e73218e1d3f5671d4d248d641180f0bc3400bc73988b",
+      "printed_index": 4,
+      "printed_total": 12,
+      "section": "10.4.1",
+      "title": "Caffeine dose",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261224/05_Pregnancy.png",
+      "size": 2951015,
+      "sha": "8eb847053e335ea57626ae07c8b111d23b1d855a",
+      "sha256": "8431de487b3316b8c8837d0e09bc3812d506dddab7674e4fd63ec9d3c904f927",
+      "printed_index": 5,
+      "printed_total": 12,
+      "section": "10.4.1.2",
+      "title": "Pregnancy",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261224/06_The_Heart.png",
+      "size": 2705765,
+      "sha": "eeb20f3f5103a1814901898b9639d0e6ef266db4",
+      "sha256": "7e98506ec887af7eb97bd6a208067945fdcfc972308a50a9f984e6f9226e3db5",
+      "printed_index": 6,
+      "printed_total": 12,
+      "section": "10.4.1.3",
+      "title": "The heart",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261224/07_Heartburn.png",
+      "size": 2993440,
+      "sha": "df2d812049b4ec6ecadc53c49575a3201114f77a",
+      "sha256": "31f2eca9206c0c09d849de231e41838943e9e6b798d2370955cdb96bbca97a04",
+      "printed_index": 7,
+      "printed_total": 12,
+      "section": "10.4.1.3",
+      "title": "Heartburn",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261224/08_Bone_Health.png",
+      "size": 2712594,
+      "sha": "2262a85680cae247095caa4224b89da4af5981b1",
+      "sha256": "96fd35c89b7cd1de94015f576aca8bbccac22f6cce508b0b0ea455decb0e8ffc",
+      "printed_index": 8,
+      "printed_total": 12,
+      "section": "10.4.1.3",
+      "title": "Bone health",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261224/09_Mould_and_Coffee.png",
+      "size": 2818946,
+      "sha": "00e60f664d58528116117ca5fd231210691606a8",
+      "sha256": "a544e2daaa314d16671f0c0453ac863b2a36b67610257a74a32df4fc47dca455",
+      "printed_index": 9,
+      "printed_total": 12,
+      "section": "10.4.2",
+      "title": "Mould & coffee",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261224/10_Acrylamide.png",
+      "size": 2886863,
+      "sha": "67ecfa22608f6e0bc87bb48a4ca90a6a4fbeeab7",
+      "sha256": "3cd24d8f4e0f8efe37374e46559a5f342667e9686781c07c45a28a1a24204f6e",
+      "printed_index": 10,
+      "printed_total": 12,
+      "section": "10.4.2.2",
+      "title": "Acrylamide",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261224/11_Coffee_Claims.png",
+      "size": 2733643,
+      "sha": "ae7d3b8db8e41a08e7145659abf6c26d5b9d430a",
+      "sha256": "fd53d6f47c80c09b8431a6f29414fdb50552f14ba1c42c6205416bf196078209",
+      "printed_index": 11,
+      "printed_total": 12,
+      "section": "10.5",
+      "title": "Coffee claims",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261224/12_The_Last_Sip.png",
+      "size": 2850509,
+      "sha": "3848388c469f0da193a82c5bc5713afb52142069",
+      "sha256": "ccc7ee6e778f5117eaccbaffff532b1e4ad4ed90e5b0c11157cbf3f2586eac2f",
+      "printed_index": 12,
+      "printed_total": 12,
+      "section": "10.5",
+      "title": "The last sip",
+      "width": 1254,
+      "height": 1254
+    }
+  ],
+  "printed_gaps": [],
+  "printed_duplicates": [],
+  "caption_versions": [
+    "caption-reply.txt",
+    "caption-notes.txt"
+  ],
+  "alt": "alt-text.txt",
+  "sources": [
+    "original-notes.txt",
+    "source-notes.md"
+  ]
+}

@@ -93,4 +93,8 @@ Reviewed 2 December 2026. Printed indices were read with macOS Vision and compos
 
 ## 23 December 2026 · Chapter 10
 
-[§10.3](../10_Coffee_Consumption_and_Health/10.3_Coffee_and_Health/README.md) · Text only. The original response showed pages 01–16 once each, including revised 04 and 08. Originals 01–11 recovered. Awaiting 12–16 before publishing a gallery.
+[§10.3](../10_Coffee_Consumption_and_Health/10.3_Coffee_and_Health/README.md) · 16/16 originals verified on 24 December, including revisions 04 and 08.
+
+## 24 December 2026 · Chapter 10
+
+[§10.4](../10_Coffee_Consumption_and_Health/10.4_Coffee_Safety/README.md) · [§10.5](../10_Coffee_Consumption_and_Health/10.5_Conclusions/README.md) · 12/12 originals, one printed sequence across both sections.
