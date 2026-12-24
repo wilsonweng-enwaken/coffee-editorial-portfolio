@@ -29,7 +29,7 @@ This diagram is our original explanatory summary, not a screenshot or reproducti
 <img src="https://www.theespressolab.com/storage/gahwa-page/sections/7gSUPj5S2Vw0jJWQARD3MAUukEnFOpMAw9o7Ttav.webp" width="420" alt="The Espresso Lab: Gahwa Flavor Chart">
 
 
-Further context: [The Espresso Lab charts](https://www.theespressolab.com/gahwa) · [Initial user-selected moodboard](https://chatgpt.com/space/page_fc958dac073c8191b13c47146df4c7de)
+Further context: [The Espresso Lab charts](https://www.theespressolab.com/gahwa) · Initial eight-image moodboard (private, individual credits unresolved)
 
 ## Application and limits
 

@@ -1,0 +1,228 @@
+{
+  "id": "espresso-coffee-10-3",
+  "title": "§10.3 · Is Coffee Good for You?",
+  "date": "2026-12-23",
+  "place": "Chapter 10 · Coffee consumption and health",
+  "series": "Espresso Coffee",
+  "reviewed": "2026-12-24",
+  "revision": 1,
+  "category_version": 1,
+  "case": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.3_Coffee_and_Health/source-notes.md",
+  "gallery": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.3_Coffee_and_Health/README.md",
+  "lesson": "Follow the same cup from a laboratory to a group of people and then to a trial. Each scene changes the question the reader can answer. Panel 09 offers a useful check. Can you tell which number came from an assumption?",
+  "question": "What can a picture tell us about the strength of a study?",
+  "limit": "This retrospective reading uses the corrected panels 04 and 08. The people, instruments and windows are illustrations. They provide no independent evidence of study results. The sites below offer comparisons for a future design exercise.",
+  "artwork": [
+    {
+      "panel": 1,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/01_Coffee_and_Health.png",
+      "sha256": "41c9a335ea3aa06ef59b412f47746d50cdc4d184562eb9ac2bb0cc53de899cee"
+    },
+    {
+      "panel": 2,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/02_Health_Claims.png",
+      "sha256": "9108cba2bb365faf6199c1a627aa1d71d11bd14a74e2ed4f22c49c377d2667ee"
+    },
+    {
+      "panel": 3,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/03_Coffee_and_Focus.png",
+      "sha256": "ca8af88b8ec4ec11f43e84f0fbed96925cb8dfb57163e3b8b948d7ff452a4a82"
+    },
+    {
+      "panel": 4,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/04_Metabolism.png",
+      "sha256": "e3da066b42b4712fe1a196bcaac95656bc1ae2a498c71e80b6983dc078f653bc"
+    },
+    {
+      "panel": 5,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/05_Cancer_Risk.png",
+      "sha256": "b63bd3081b59d42271bc3dbd7e9d568c3b14ad7bc2798651a9ceea30e947b221"
+    },
+    {
+      "panel": 6,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/06_Parkinsons.png",
+      "sha256": "8a141cd456fa8b8073f411ac5ba54af767bbbb59036de159162066a3c8c8ffdc"
+    },
+    {
+      "panel": 7,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/07_Digestion.png",
+      "sha256": "11d93be385e49d6e9a3a4476b6c6e1f9432d64f82f7ee728d8029c653414f6f1"
+    },
+    {
+      "panel": 8,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/08_Diabetes.png",
+      "sha256": "3c12ea07f7274769fc78d7906ebc53d6e3a84771fa8c34f29d46995265e5f3d9"
+    },
+    {
+      "panel": 9,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/09_Caffeine_and_Time.png",
+      "sha256": "b598a7459e5bf1c7a595d017f1c06eb64de6825663be3179362815bf3b14b67c"
+    },
+    {
+      "panel": 10,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/10_Coffee_and_Sleep.png",
+      "sha256": "ce3a4da3470d0b184e471703eb4fbb11a09382ed46f26b1095cb318a7f91ccd2"
+    },
+    {
+      "panel": 11,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/11_Alertness.png",
+      "sha256": "3fa13df257f6bd88e5691b7b982a6142287710e8b32ba7e5ee7a1fd28e3706b0"
+    },
+    {
+      "panel": 12,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/12_Endurance.png",
+      "sha256": "cfcf24218993c4cf9e474408c190d3fd239cee7efa94f4aeba8d03205a2f2df3"
+    },
+    {
+      "panel": 13,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/13_Symptom_Relief.png",
+      "sha256": "e380c017a9fad987e832d0e3221c4a0fcd3c9544cfa3c13b38c8dec1e4217de2"
+    },
+    {
+      "panel": 14,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/14_Cholesterol.png",
+      "sha256": "195834b3e3a7f626464809fb7138f82e36d5e138a0aeccadb2c8cc0ae2231594"
+    },
+    {
+      "panel": 15,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/15_Roasting.png",
+      "sha256": "86a64578b26735b35898cc4d16e5de2b899dd7d4121d6fac9662bb63298c83a4"
+    },
+    {
+      "panel": 16,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/16_Reading_Headlines.png",
+      "sha256": "d24feca5fe4d1a14e7e7aeb476e0f685c632c38ab341363e7d2ba83a0e1ad1d3"
+    }
+  ],
+  "references": [],
+  "comparisons": [
+    {
+      "relationship": "Comparison",
+      "category": "D",
+      "panel": 9,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/websites/reviews/2026-12-21-espresso-coffee-10-1-10-2-v1.md",
+      "id": "§§10.1–10.2 · Two Cups a Day, where equal counts conceal different doses"
+    }
+  ],
+  "categories": {
+    "C": {
+      "panels": [
+        9,
+        10
+      ],
+      "evidence": "Visual reading",
+      "decision": "On 09, the light outside the windows fades as the amount falls. On 10, daylight marks a walk and darkness marks sleep.",
+      "benefit": "The shift in light locates the event in time. The printed amounts carry the arithmetic.",
+      "test": "Convert 09 to gray. Ask readers which amount belongs to the final window and how they knew.",
+      "web": [
+        {
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "L": {
+      "panels": [
+        3,
+        4,
+        8,
+        14
+      ],
+      "evidence": "Visual reading",
+      "decision": "Parallel views align the two drinks or brewers. On 04, the question widens from energy use during a short interval to weight over time.",
+      "benefit": "Aligned objects invite a comparison. The change of time frame calls for a second reading of the labels.",
+      "test": "Cover the coffee labels on 08 and 14. Which contrast can a reader still identify from the equipment alone?",
+      "web": [
+        {
+          "id": "W011",
+          "listing": 11,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "T": {
+      "panels": [
+        1,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "A large question opens the series. Smaller lines on 05 and 06 specify the cancer site or distinguish diagnosis from symptom relief.",
+      "benefit": "Readers can scan for their question, though an isolated headline loses the qualification.",
+      "test": "At phone width ask a reader to find the line that names the outcome before repeating the headline.",
+      "web": [
+        {
+          "id": "W024",
+          "listing": 24,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "R": {
+      "panels": [
+        1,
+        11,
+        12,
+        13,
+        14
+      ],
+      "evidence": "Visual reading",
+      "decision": "The brain, runner, moon and filter around the cup anticipate later scenes. A repeated footer summarizes even the less familiar lung test on 13.",
+      "benefit": "The familiar closing line gives readers a place to pause between unrelated findings.",
+      "test": "Show 11 through 14 without the cover. Ask which objects a reader would put on a new cover.",
+      "web": []
+    },
+    "P": {
+      "panels": [
+        2,
+        5,
+        7,
+        13,
+        15
+      ],
+      "evidence": "Visual reading",
+      "decision": "The drawings move from laboratory equipment to groups of people, an anatomical view and a hospital visit. Green beans and a roasting drum bring 15 back to a physical process.",
+      "benefit": "A consistent drawing style connects changes of scale. A clinical scene alone cannot identify a specific study.",
+      "test": "Hide the captions and ask which frames a reader mistakes for a record of actual participants.",
+      "web": []
+    },
+    "D": {
+      "panels": [
+        2,
+        9,
+        14
+      ],
+      "evidence": "Visual reading",
+      "decision": "Three windows pair 2, 6 and 10 pm with 100, 50 and 25 mg. Each step assumes four hours for the amount to halve. On 14 the brewers identify two different paths for oils.",
+      "benefit": "The numbers make the example reproducible. The four-hour assumption determines the result.",
+      "test": "Ask what changes at 6 pm if the assumed interval becomes longer. Keep the assumption visible beside the first amount.",
+      "web": [
+        {
+          "id": "W051",
+          "listing": 51,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "S": {
+      "panels": [
+        2,
+        6,
+        10,
+        16
+      ],
+      "evidence": "Visual reading",
+      "decision": "A dish, a population and a trial introduce three ways to study coffee. A later walk and night of sleep give two outcomes. The final card asks what people drank, what was measured and how the groups were compared.",
+      "benefit": "The last card works as a reading guide for earlier panels.",
+      "test": "Start at 16, then show 06. Can readers distinguish a study of new diagnoses from one about treatment?",
+      "web": [
+        {
+          "id": "W045",
+          "listing": 45,
+          "relationship": "Comparison"
+        }
+      ]
+    }
+  }
+}

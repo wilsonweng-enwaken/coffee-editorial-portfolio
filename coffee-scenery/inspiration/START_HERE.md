@@ -86,3 +86,7 @@ Open [Boquete](posts/boquete-geisha.md) at panels 01 and 02. Find the card befor
 ### Find a kettle across a century · 23 December 2026
 
 Look for the pot in [Finland 02](posts/finland-campfire-coffee.md), then turn to 03. The eye finds the new year where it found the earlier one. Read [the doorway study](daily/will-toulan-mountain-refuge.md) for the path into the picture and [the seven design checks](websites/reviews/2026-12-23-coffee-scenery-finland-campfire-coffee-v1.md) for the role of W079. Compare [Boquete](posts/boquete-geisha.md), where the two views come from a single photograph.
+
+### Keep the clock with the amount · 24 December 2026
+
+Start with [the three windows](websites/reviews/2026-12-24-espresso-coffee-10-3-v1.md) on panel 09. Cover the times and try to explain why the amount halves. Then open [the two appearances of 200 mg](websites/reviews/2026-12-24-espresso-coffee-10-4-10-5-v1.md) on 04 and 05. Which people and which time period does each label describe? Both studies are retrospective.

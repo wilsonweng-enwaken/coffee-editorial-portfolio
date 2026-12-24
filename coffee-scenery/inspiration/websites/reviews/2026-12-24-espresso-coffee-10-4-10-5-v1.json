@@ -1,0 +1,210 @@
+{
+  "id": "espresso-coffee-10-4-10-5",
+  "title": "§§10.4–10.5 · How Much Coffee Is Too Much?",
+  "date": "2026-12-24",
+  "place": "Chapter 10 · Coffee consumption and health",
+  "series": "Espresso Coffee",
+  "reviewed": "2026-12-24",
+  "revision": 1,
+  "category_version": 1,
+  "case": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.4_Coffee_Safety/source-notes.md",
+  "gallery": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.4_Coffee_Safety/README.md",
+  "lesson": "Find 200 mg on panels 04 and 05. Read the time period and the population beside each number. A useful crop keeps all three pieces together.",
+  "question": "When does the same number answer two different questions?",
+  "limit": "This retrospective review covers one continuous twelve-panel series. Panels 11 and 12 are in §10.5. The drawings are illustrative and the heartbeat trace is schematic. The comparisons were made after production. The original notes record the sources and the numbering on page 368.",
+  "artwork": [
+    {
+      "panel": 1,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261224/01_How_Much_Coffee.png",
+      "sha256": "e598593cd576845ca2c7b428777502fd519589e9a073c21d11bb9e6c3b76e750"
+    },
+    {
+      "panel": 2,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261224/02_A_Daily_Habit.png",
+      "sha256": "7a1f91fa3b971201673b62430feca4ab9422b35a159786a7047b1959278ff14a"
+    },
+    {
+      "panel": 3,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261224/03_Caffeine_Withdrawal.png",
+      "sha256": "6044315ac9b9118e16063c0b269b4b627284cb4d0dcc333a3db6d210f7d7c22a"
+    },
+    {
+      "panel": 4,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261224/04_Caffeine_Dose.png",
+      "sha256": "cdd6c2025e03aed44f44e73218e1d3f5671d4d248d641180f0bc3400bc73988b"
+    },
+    {
+      "panel": 5,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261224/05_Pregnancy.png",
+      "sha256": "8431de487b3316b8c8837d0e09bc3812d506dddab7674e4fd63ec9d3c904f927"
+    },
+    {
+      "panel": 6,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261224/06_The_Heart.png",
+      "sha256": "7e98506ec887af7eb97bd6a208067945fdcfc972308a50a9f984e6f9226e3db5"
+    },
+    {
+      "panel": 7,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261224/07_Heartburn.png",
+      "sha256": "31f2eca9206c0c09d849de231e41838943e9e6b798d2370955cdb96bbca97a04"
+    },
+    {
+      "panel": 8,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261224/08_Bone_Health.png",
+      "sha256": "96fd35c89b7cd1de94015f576aca8bbccac22f6cce508b0b0ea455decb0e8ffc"
+    },
+    {
+      "panel": 9,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261224/09_Mould_and_Coffee.png",
+      "sha256": "a544e2daaa314d16671f0c0453ac863b2a36b67610257a74a32df4fc47dca455"
+    },
+    {
+      "panel": 10,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261224/10_Acrylamide.png",
+      "sha256": "3cd24d8f4e0f8efe37374e46559a5f342667e9686781c07c45a28a1a24204f6e"
+    },
+    {
+      "panel": 11,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261224/11_Coffee_Claims.png",
+      "sha256": "fd53d6f47c80c09b8431a6f29414fdb50552f14ba1c42c6205416bf196078209"
+    },
+    {
+      "panel": 12,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261224/12_The_Last_Sip.png",
+      "sha256": "ccc7ee6e778f5117eaccbaffff532b1e4ad4ed90e5b0c11157cbf3f2586eac2f"
+    }
+  ],
+  "references": [],
+  "comparisons": [
+    {
+      "relationship": "Comparison",
+      "category": "D",
+      "panel": 4,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/Images/20261223/09_Caffeine_and_Time.png",
+      "id": "§10.3 · Panel 09 pairs each amount with a clock time"
+    }
+  ],
+  "categories": {
+    "C": {
+      "panels": [
+        1,
+        3,
+        4
+      ],
+      "evidence": "Visual reading",
+      "decision": "The red accent moves from the question on the cover to the timing labels on 03. The coffee and chocolate on 04 share warm brown tones.",
+      "benefit": "The accent draws the eye back to the time interval. Its color alone gives no indication of severity.",
+      "test": "In grayscale ask a reader to locate the first time range before reading the explanation.",
+      "web": [
+        {
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "L": {
+      "panels": [
+        4,
+        5,
+        7
+      ],
+      "evidence": "Visual reading",
+      "decision": "On 04 the single occasion and the full day have separate spaces. On 05 a new audience changes the time period attached to 200 mg. On 07 two breakfasts put the cups in comparable positions.",
+      "benefit": "A reader can check the scope of a number and then see what changed between the breakfasts.",
+      "test": "Crop 04 to its two amounts. Expand the crop until a reader can name both the population and interval.",
+      "web": [
+        {
+          "id": "W011",
+          "listing": 11,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "T": {
+      "panels": [
+        3,
+        4,
+        5
+      ],
+      "evidence": "Visual reading",
+      "decision": "The ranges on 03 switch from hours to days. The same milligram figure on 04 and 05 takes its meaning from the words nearby.",
+      "benefit": "The unit and time words prevent a single number from becoming a rule for every reader.",
+      "test": "Show each card for three seconds. Record whether readers recall the interval as well as the value.",
+      "web": [
+        {
+          "id": "W024",
+          "listing": 24,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "R": {
+      "panels": [
+        1,
+        2,
+        3,
+        6,
+        8
+      ],
+      "evidence": "Visual reading",
+      "decision": "A repeated sequence of small scenes moves from a morning routine to a headache and a consultation. Monitor, trace and clinician echo the pattern on 06. Panel 08 groups food, walking and drinks.",
+      "benefit": "Familiar spacing speeds scanning, though a row of scenes can imply time even when the subjects form a list.",
+      "test": "Ask readers which sets need a particular order. Try separating the three examples on 08 with more space.",
+      "web": []
+    },
+    "P": {
+      "panels": [
+        7,
+        9,
+        10,
+        12
+      ],
+      "evidence": "Visual reading",
+      "decision": "The paired breakfasts keep the setting steady. The drying beds, storage and sample checks on 09 change setting with each step. A copper roaster and scoops carry the story into processing.",
+      "benefit": "Drawn tools locate each task while leaving the closing social scene on 12 easy to distinguish.",
+      "test": "Ask someone to point to the quality check. If the drying scene wins, give the testing instrument a tighter crop.",
+      "web": []
+    },
+    "D": {
+      "panels": [
+        4,
+        5,
+        6,
+        10
+      ],
+      "evidence": "Visual reading",
+      "decision": "A cup on its own and several caffeine sources show why the day has to include other drinks and food. The trace on 06 and scoops on 10 depict subjects without a calibrated scale.",
+      "benefit": "Readers can count the items in the example. They need the words for the dose and the measured finding.",
+      "test": "Mask the amounts and ask which pictures can support an exact numerical claim on their own.",
+      "web": [
+        {
+          "id": "W051",
+          "listing": 51,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "S": {
+      "panels": [
+        2,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "evidence": "Visual reading",
+      "decision": "After the personal questions the story goes back to drying and roasting. Panel 11 compares the book with a more recent review. The last panel returns to people sharing coffee.",
+      "benefit": "The reader crosses from consumer choices to production controls and then gets a reason to revisit the source dates.",
+      "test": "Open the story at 10 on a phone. Check whether the reader reaches 11 across the section break and can identify the two sources.",
+      "web": [
+        {
+          "id": "W045",
+          "listing": 45,
+          "relationship": "Comparison"
+        }
+      ]
+    }
+  }
+}

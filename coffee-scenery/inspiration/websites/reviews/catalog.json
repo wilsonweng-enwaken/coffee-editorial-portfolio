@@ -13,6 +13,96 @@
   "meaning": "Each file covers one published design revision. A comparison identifies a way to study the work. An influence requires an explicit source. Tests are proposals.",
   "records": [
     {
+      "id": "espresso-coffee-10-4-10-5",
+      "series": "Espresso Coffee",
+      "title": "§§10.4–10.5 · How Much Coffee Is Too Much?",
+      "date": "2026-12-24",
+      "reviewed": "2026-12-24",
+      "revision": 1,
+      "category_version": 1,
+      "case": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.4_Coffee_Safety/source-notes.md",
+      "lesson": "Find 200 mg on panels 04 and 05. Read the time period and the population beside each number. A useful crop keeps all three pieces together.",
+      "data": "2026-12-24-espresso-coffee-10-4-10-5-v1.json",
+      "guide": "2026-12-24-espresso-coffee-10-4-10-5-v1.md",
+      "web": [
+        {
+          "category": "C",
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "L",
+          "id": "W011",
+          "listing": 11,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "T",
+          "id": "W024",
+          "listing": 24,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "D",
+          "id": "W051",
+          "listing": 51,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "S",
+          "id": "W045",
+          "listing": 45,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    {
+      "id": "espresso-coffee-10-3",
+      "series": "Espresso Coffee",
+      "title": "§10.3 · Is Coffee Good for You?",
+      "date": "2026-12-23",
+      "reviewed": "2026-12-24",
+      "revision": 1,
+      "category_version": 1,
+      "case": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/ab58f87409c51be6979bea4e10a42d7cde649989/espresso-coffee/chapters/10_Coffee_Consumption_and_Health/10.3_Coffee_and_Health/source-notes.md",
+      "lesson": "Follow the same cup from a laboratory to a group of people and then to a trial. Each scene changes the question the reader can answer. Panel 09 offers a useful check. Can you tell which number came from an assumption?",
+      "data": "2026-12-24-espresso-coffee-10-3-v1.json",
+      "guide": "2026-12-24-espresso-coffee-10-3-v1.md",
+      "web": [
+        {
+          "category": "C",
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "L",
+          "id": "W011",
+          "listing": 11,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "T",
+          "id": "W024",
+          "listing": 24,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "D",
+          "id": "W051",
+          "listing": 51,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "S",
+          "id": "W045",
+          "listing": 45,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    {
       "id": "finland-campfire-coffee",
       "series": "Coffee Scenery",
       "title": "Finland · A century of campfire coffee",
@@ -420,5 +510,5 @@
       ]
     }
   ],
-  "through": "2026-12-23"
+  "through": "2026-12-24"
 }

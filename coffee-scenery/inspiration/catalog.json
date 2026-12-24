@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "repository": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio",
   "website_library": {
     "guide": "websites/README.md",
@@ -13,8 +13,8 @@
     "listings": 100,
     "distinct_names": 99,
     "category_version": 1,
-    "reviewed": "2026-12-23",
-    "review_count": 12,
+    "reviewed": "2026-12-24",
+    "review_count": 14,
     "inspiration_examples": 31
   },
   "records": [
@@ -2026,8 +2026,8 @@
           "https://www.theespressolab.com/gahwa"
         ],
         [
-          "Initial user-selected moodboard",
-          "https://chatgpt.com/space/page_fc958dac073c8191b13c47146df4c7de"
+          "Initial user-selected moodboard · public study only",
+          "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/daily/gahwa-original-references.md"
         ]
       ],
       "observed": [
