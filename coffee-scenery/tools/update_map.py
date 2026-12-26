@@ -28,6 +28,7 @@ END = "<!-- coffee-scenery-map:end -->"
 
 # Keep labels clear of neighboring pins at a world-map scale.
 LABEL_OFFSETS = {
+    "st-margrethen": (-29, -22),
     "united-arab-emirates": (14, 8),
     "south-india": (-13, 45),
     "vietnam": (14, 20),
@@ -36,7 +37,7 @@ LABEL_OFFSETS = {
     "thessaloniki": (18, 34),
     "turkiye": (37, 5),
     "vienna": (40, -15),
-    "lisbon-kiosks": (-20, -36),
+    "lisbon-kiosks": (-20, -25),
     "varberg": (54, -13),
     "ethiopia": (-15, 6),
     "costa-rica": (-17, 6),
@@ -118,8 +119,6 @@ def draw_map(locations, stories):
         # Keep two nearby geographic centers distinct. Both labels are clickable.
         close_pair = pin_id in ("costa-rica", "boquete")
         hit, dot = (3, 2.45) if close_pair else (7, 6)
-        end_x = x + dx + (3 if dx < 0 else -3)
-        end_x = x + dx + (3 if dx < 0 else -3)
         end_x = x + dx + (3 if dx < 0 else -3)
         leader = (f'<path d="M{x:.1f},{y:.1f} L{end_x:.1f},{y+dy-5:.1f}" stroke="#a33f2b" '
                   'stroke-opacity=".65" fill="none" pointer-events="none"/>' if abs(dx) > 14 or abs(dy) > 12 else "")

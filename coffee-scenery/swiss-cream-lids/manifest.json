@@ -1,0 +1,82 @@
+{
+  "id": "swiss-cream-lids",
+  "title": "Switzerland · 10 tiny Swiss views",
+  "date": "2026-12-26",
+  "format": "Carousel",
+  "frame_count": 6,
+  "panels": [
+    {
+      "path": "coffee-scenery/swiss-cream-lids/panels/01_Ten_tiny_Swiss_views.png",
+      "size": 545440,
+      "sha": "d8728fc44b11ff3599fc66d010f94036f2885989",
+      "sha256": "801e140880165ff7b03c552c56d775c0af883e8946eb109010ddd9e29b8b7882",
+      "printed_index": 1,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "10 tiny Swiss views"
+    },
+    {
+      "path": "coffee-scenery/swiss-cream-lids/panels/02_Beside_the_cup.png",
+      "size": 1775327,
+      "sha": "a5f1fef983290510f56f4d958808da1d48a172a5",
+      "sha256": "28dcf99d0479ec78b6136adee57832c0ac5c3287c8e563448b76203fdfb3cc9e",
+      "printed_index": 2,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "Beside the cup"
+    },
+    {
+      "path": "coffee-scenery/swiss-cream-lids/panels/03_The_foil_lid.png",
+      "size": 711980,
+      "sha": "6e27a574f4b8b4443e253dc0f9d662a2ff7cafe2",
+      "sha256": "dcfbd78f4479ec58e16c1a5201a0ccb00e4fea035086367bae98307f660ee9df",
+      "printed_index": 3,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "The foil lid"
+    },
+    {
+      "path": "coffee-scenery/swiss-cream-lids/panels/04_One_missing.png",
+      "size": 871074,
+      "sha": "62c95cb46fb6811c069c1f6a3f638ac7eb0ffe1b",
+      "sha256": "a351d87987a9b859b0fc8e4a8310dc6d00b0a497f88cda7863c54c9bd54f4a06",
+      "printed_index": 4,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "One missing"
+    },
+    {
+      "path": "coffee-scenery/swiss-cream-lids/panels/05_The_swap.png",
+      "size": 1998176,
+      "sha": "7816b6c6a1af2d36bcd7ab9915aa4d5c170c027b",
+      "sha256": "29fcf270612cb595f0871b2603f86e5cd11febdd203560c1e8e74db259bdeb2e",
+      "printed_index": 5,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "The swap"
+    },
+    {
+      "path": "coffee-scenery/swiss-cream-lids/panels/06_The_eleventh_lid.png",
+      "size": 1763006,
+      "sha": "c17f555771bdea2aedbf395bed6f4bb11e98e2e4",
+      "sha256": "3fbcbd1b0747171da91c73da5e3ea6bb1ac837b1e6029c855627ab5cbff0c02f",
+      "printed_index": 6,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "The eleventh lid"
+    }
+  ],
+  "credits": [
+    "rights-and-credits.md",
+    "photo-credits.json"
+  ],
+  "caption": "caption.txt",
+  "alt_text": "alt-text.txt",
+  "sources": "design-notes.md"
+}

@@ -48,3 +48,5 @@ Visual stories about coffee, people and place.
 - [Boquete · Who put jasmine in the coffee?](boquete-geisha/README.md) — 6 frames · [design study](inspiration/posts/boquete-geisha.md)
 
 - [Finland · A century of campfire coffee](finland-campfire-coffee/README.md) — 6 frames · [design study](inspiration/posts/finland-campfire-coffee.md)
+
+- [Switzerland · 10 tiny Swiss views](swiss-cream-lids/README.md) — 6 frames · [design study](inspiration/posts/swiss-cream-lids.md)

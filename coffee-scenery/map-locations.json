@@ -332,5 +332,18 @@
     "stories": [
       "finland-campfire-coffee"
     ]
+  },
+  {
+    "id": "st-margrethen",
+    "place": "St. Margrethen, Switzerland",
+    "label": "St. Margrethen",
+    "coordinates": [
+      9.65508,
+      47.45188
+    ],
+    "scope": "Representative location for the Bruggerhorn restaurant area photographed in panel 02. The final café is in Appenzell. Coordinates https://yellowpages.swiss/company/CHE-114.109.709/strandbadrestaurant-bruggerhorn-brand-st-margrethen",
+    "stories": [
+      "swiss-cream-lids"
+    ]
   }
 ]

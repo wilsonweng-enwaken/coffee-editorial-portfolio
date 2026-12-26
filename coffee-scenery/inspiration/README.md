@@ -8,7 +8,7 @@ A traceable record of how cultural stories become visual stories: **award preced
 
 ## Every published episode
 
-The table includes all 27 episodes currently archived. Follow a case study for source examples, visual summaries, exact panel decisions and finished images. Early attribution gaps remain explicit. Publication here means archived on GitHub; it does not assert that an Instagram post is live.
+The table includes all 28 episodes currently archived. Follow a case study for source examples, visual summaries, exact panel decisions and finished images. Early attribution gaps remain explicit. Publication here means archived on GitHub; it does not assert that an Instagram post is live.
 
 | Episode / case study | 1 · Award winner | 2 · Daily reference | 3 · Application |
 |---|---|---|---|
@@ -39,6 +39,7 @@ The table includes all 27 episodes currently archived. Follow a case study for s
 | [Buenos Aires · The smallest sign](posts/buenos-aires-fileteado.md) | [Dentsu Tokyo · 2024 · My Japan Railway](awards/D2024.md) | [@chloemakesdesign · Painted guardian and acrylic](daily/chloe-material-pairings.md) | A series of circular marks and luminous curves guides readers from a café sign to a sugar packet. |
 | [Boquete · Who put jasmine in the coffee?](posts/boquete-geisha.md) | [4Creative · Brett Foraker and team · 2005 · Channel 4 Identity](awards/D2005.md) | [@heart.wrk · A poster comes apart and returns](daily/heartwrk-panama.md) | Five photographs become petals around the cup, returning the reader to the scent on a tasting card. |
 | [Finland · A century of campfire coffee](posts/finland-campfire-coffee.md) | [Peter Zumthor · 2009 · Therme Vals](awards/P2009.md) | [@willtoulan · Mountain / Refuge, image 7](daily/will-toulan-mountain-refuge.md) | A dotted line leads to a kettle. A wide view and a close view hold the date in place across a century. |
+| [Switzerland · 10 tiny Swiss views](posts/swiss-cream-lids.md) | [Family Type and Twomuch Studio · 2020 · Universal Sans](awards/D2020B.md) | [@cotypefoundry · RM Neue, image 7](daily/cotype-rm-neue.md) | A landscape sits inside the zero. The names under the one let readers find the missing view. |
 
 ## Three paths into the archive
 

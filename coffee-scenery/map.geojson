@@ -459,6 +459,23 @@
           67.9583
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "st-margrethen",
+      "properties": {
+        "title": "St. Margrethen, Switzerland",
+        "description": "Representative location for the Bruggerhorn restaurant area photographed in panel 02. The final café is in Appenzell. Coordinates https://yellowpages.swiss/company/CHE-114.109.709/strandbadrestaurant-bruggerhorn-brand-st-margrethen<br><br><a href=\"https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/swiss-cream-lids/README.md\" target=\"_blank\" rel=\"noopener\">10 tiny Swiss views</a>",
+        "marker-color": "#9e472d",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.65508,
+          47.45188
+        ]
+      }
     }
   ]
 }

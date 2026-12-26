@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "repository": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio",
   "website_library": {
     "guide": "websites/README.md",
@@ -2011,6 +2011,93 @@
         "coffee-scenery/finland-campfire-coffee/panels/06_The_soot.png"
       ],
       "case_study": "coffee-scenery/inspiration/posts/finland-campfire-coffee.md"
+    },
+    {
+      "id": "swiss-cream-lids",
+      "repo": "swiss-cream-lids",
+      "title": "10 tiny Swiss views",
+      "place": "St. Margrethen, Switzerland",
+      "date": "2026-12-26",
+      "awards": [
+        "D2020B"
+      ],
+      "refs": [
+        "D2020B-01",
+        "D2020B-02",
+        "D2020B-03",
+        "D2020B-04",
+        "D2020B-05",
+        "D2020B-06"
+      ],
+      "daily": [
+        "cotype-rm-neue"
+      ],
+      "summary": "Find a cyclist on the foil beside a Swiss espresso. A list on the cover helps you find the missing lid in an illustrated album.",
+      "provenance": "The production study identifies Universal Sans by Family Type with Twomuch Studio, image seven of CoType’s RM Neue series after Emil Ruder, and W021 on intermediate type weights.",
+      "applications": [
+        [
+          "1",
+          "10 tiny Swiss views",
+          "A Chillon lid fills the zero. Ten short red names sit under the one.",
+          "The numeral tells you how many views to expect and the small type lets you check the count.",
+          "Ten is the size of this illustrated collection."
+        ],
+        [
+          "2",
+          "Beside the cup",
+          "A single arrow points to the cyclist beside the cup. The green tablecloth and sugar stay in view.",
+          "The espresso gives the reader a familiar measure of the tiny lid.",
+          "Schofför photographed this scene in 2012. It tells us about one serving."
+        ],
+        [
+          "3",
+          "The foil lid",
+          "A dimension line spans Staubbach Falls on a much larger drawing. The translation sits directly under Kaffeerahmdeckeli.",
+          "The reader can say what the word means and picture the lid at its usual diameter.",
+          "35–38 mm is a typical range from the reporting. This image is enlarged."
+        ],
+        [
+          "4",
+          "One missing",
+          "Nine drawings share a rim and a numbered tab. A dashed circle interrupts the row at 07.",
+          "Looking for the missing name gives the list on the cover a second use.",
+          "We designed this album using historical prints. It depicts an imagined set."
+        ],
+        [
+          "5",
+          "The swap",
+          "The red 07 breaks free of the tab and sits over a broad view of Lucerne.",
+          "The jump in scale rewards a reader who found the answer on the cover.",
+          "The Zürich for Lucerne swap is an example of how a trade could work."
+        ],
+        [
+          "6",
+          "The eleventh lid",
+          "The amber awning in Appenzell brings back the yellow of 03. Ten thumbnails leave room for one more idea.",
+          "The invitation to pick a local view moves the collector’s question to the reader’s own street.",
+          "The photograph shows a different café in 2017. The eleventh lid is an invitation."
+        ]
+      ],
+      "examples": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "frame_count": 6,
+      "provenance_status": "documented",
+      "media": "Two credited café photographs, ten historical photochrom prints and original lid drawings. See individual reuse terms.",
+      "panels": [
+        "coffee-scenery/swiss-cream-lids/panels/01_Ten_tiny_Swiss_views.png",
+        "coffee-scenery/swiss-cream-lids/panels/02_Beside_the_cup.png",
+        "coffee-scenery/swiss-cream-lids/panels/03_The_foil_lid.png",
+        "coffee-scenery/swiss-cream-lids/panels/04_One_missing.png",
+        "coffee-scenery/swiss-cream-lids/panels/05_The_swap.png",
+        "coffee-scenery/swiss-cream-lids/panels/06_The_eleventh_lid.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/swiss-cream-lids.md"
     }
   ],
   "daily_references": [
@@ -2692,6 +2779,37 @@
       ],
       "applications": [
         "finland-campfire-coffee"
+      ]
+    },
+    {
+      "id": "cotype-rm-neue",
+      "title": "RM Neue · 10 Zürcher Maler",
+      "reviewed": "2026-12-26",
+      "creator": "@cotypefoundry",
+      "url": "https://www.instagram.com/p/Dg9gJ9BjKhq/?img_index=7",
+      "observed": [
+        "The black 10 fills the sheet above a single line of type. Beneath the 1, a narrow red list lets you count ten painters."
+      ],
+      "lesson": "Make a number double as an image. Give readers a list to check and one gap to discover.",
+      "limit": "Opening overview and selected image 7 inspected in Safari. The Swiss album uses original lid drawings over archive photographs. No poster artwork reused.",
+      "examples": [
+        {
+          "label": "Image 7 · the giant 10 and a column of ten names",
+          "url": "https://www.instagram.com/p/Dg9gJ9BjKhq/?img_index=7"
+        }
+      ],
+      "applications": [
+        "swiss-cream-lids"
+      ],
+      "secondary": [
+        [
+          "Emil Ruder · 1956 exhibition design",
+          "https://wiedler.ch/felix/books/story/209"
+        ],
+        [
+          "CoType · RM Neue",
+          "https://cotypefoundry.com/our-fonts/rm-neue"
+        ]
       ]
     }
   ],

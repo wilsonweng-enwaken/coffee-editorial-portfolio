@@ -64,12 +64,53 @@ def map_base():
 def label_boxes(locations, points):
     """Choose a free label position without moving the geographic point."""
     occupied = [(x - 7, y - 7, x + 7, y + 7) for x, y in points]
-    boxes = []
-    for location, (x, y) in zip(locations, points):
+    # Give the crowded European cluster two staggered columns on the combined map.
+    # Reserve their space before placing other labels. Geographic points stay fixed.
+    preferred = {}
+    if len({p["series"] for p in locations}) > 1:
+        for i, key in enumerate(("varberg", "hamburg", "room-les-deux-magots", "st-margrethen",
+                                 "room-caffe-florian", "naples", "lisbon-kiosks", "room-a-brasileira")):
+            preferred[key] = (550 if i < 5 else 514, 131 + i * 23, True)
+        for i, key in enumerate(("muonio", "room-cafe-aalto", "vienna", "sarajevo", "thessaloniki", "turkiye")):
+            preferred[key] = (688, 136 + i * 25, False)
+        preferred.update({
+            "new-orleans": (248, 230, True), "richmond-virginia": (277, 256, True),
+            "little-havana": (289, 280, True), "xochimilco-cuemanco": (251, 305, True),
+            "room-paley-park": (310, 159, True), "costa-rica": (264, 334, True),
+            "boquete": (324, 361, True), "calarca": (364, 358, False),
+            "room-indian-coffee-house": (772, 387, True), "hamburg": (543, 154, True),
+            "room-a-brasileira": (523, 282, True), "naples": (565, 312, True),
+            "lisbon-kiosks": (514, 252, True),
+            "united-arab-emirates": (697, 287, True), "ethiopia": (652, 331, True),
+            "room-salon-de-the-rond": (974, 212, True), "aichi": (943, 265, True),
+            "south-india": (705, 353, True), "vietnam": (891, 321, False),
+            "hong-kong": (915, 289, False), "kona": (69, 388, False),
+        })
+    boxes = [None] * len(locations)
+    for index in sorted(range(len(locations)), key=lambda i: locations[i]["id"] not in preferred):
+        location = locations[index]
+        x, y = points[index]
         label = location.get("label") or location["place"]
         if len(label) > 30 and "," in label:
             label = label.split(",", 1)[0]
         label_width = max(48, 16 + len(label) * 7.7)
+        if preferred and location["id"] == "xochimilco-cuemanco":
+            label, label_width = "Xochimilco", 106
+        if preferred and location["id"] == "lisbon-kiosks":
+            label = "Lisbon kiosks"
+            label_width = 136
+        if preferred and len(label) <= 12:
+            label_width += 10
+        if location["id"] in preferred:
+            tx, ty, align_right = preferred[location["id"]]
+            x0 = tx - label_width if align_right else tx
+            trial = x0, ty - 10, x0 + label_width, ty + 10
+            if (MAP_X_MIN <= x0 and x0 + label_width <= MAP_X_MAX
+                    and all(trial[2] + 3 <= a or trial[0] - 3 >= c or trial[3] + 3 <= b or trial[1] - 3 >= d
+                            for a, b, c, d in occupied)):
+                occupied.append(trial)
+                boxes[index] = label, trial
+                continue
         candidates = []
         distances = (13, 29, 52, 75, 108, 142)
         offsets = (0, -19, 19, -39, 39, -59, 59, -79, 79, -99, 99)
@@ -78,6 +119,8 @@ def label_boxes(locations, points):
         options.extend((distance, range(-100, 101)) for distance in distances)
         # In a dense cluster, try one more band before giving up on a label.
         options.extend((distance, [v for k in range(101, 151) for v in (-k,k)]) for distance in distances)
+        # Use the margins for long labels if the central European cluster is full.
+        options.extend((distance, range(-165, 166)) for distance in (165, 185, 210, 235, 260))
         for distance, vertical_offsets in options:
             for delta_y in vertical_offsets:
                 for left in (False, True):
@@ -95,7 +138,7 @@ def label_boxes(locations, points):
             raise ValueError(f"No readable label position for {location['place']}")
         _, box = min(candidates)
         occupied.append(box)
-        boxes.append((label, box))
+        boxes[index] = label, box
     return boxes
 
 
@@ -106,7 +149,7 @@ def marker(x, y, series):
     return f'<circle class="marker" cx="{x:.1f}" cy="{y:.1f}" r="5.5" fill="{fill}"/>'
 
 
-def linked_pin(pin, point, box_data, stories, radius):
+def linked_pin(pin, point, box_data, stories, radius, combined):
     label, (left, top, right, _) = box_data
     x, y = point
     color = COLORS[pin["series"]]
@@ -115,13 +158,14 @@ def linked_pin(pin, point, box_data, stories, radius):
     titles = " · ".join(item["title"] for item in targets)
     name = f"{pin['place']} · {pin['series']} · {titles}"
     end_x = left if x < left else right
+    pointer = ' pointer-events="none"' if combined else ""
     symbol = marker(x, y, pin["series"])
-    if pin["id"] in {"costa-rica", "boquete"} and radius < 5.5:
+    if pin["series"] == SCENERY and radius < 5.5:
         symbol = f'<circle class="marker" cx="{x:.1f}" cy="{y:.1f}" r="{max(1, radius - .6):.1f}" fill="{color}" style="stroke-width:1"/>'
     return (
         f'<a href="{html.escape(href, quote=True)}" aria-label="{html.escape(name, quote=True)}">'
         f'<title>{html.escape(name)}{"" if pin["series"] == SCENERY and name.endswith(("?", "!", ".")) else "."} {html.escape(pin["scope"])}</title>'
-        f'<path d="M{x:.1f},{y:.1f}L{end_x:.1f},{top+10:.1f}" stroke="{color}" stroke-width="1" opacity=".6"/>'
+        f'<path d="M{x:.1f},{y:.1f}L{end_x:.1f},{top+10:.1f}" stroke="{color}" stroke-width="1" opacity=".6"{pointer}/>'
         f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{radius:.1f}" fill="transparent"/>'
         f'{symbol}'
         f'<rect class="label" x="{left:.1f}" y="{top:.1f}" width="{right-left:.1f}" height="20" rx="4" stroke="{color}"/>'
@@ -143,10 +187,16 @@ def draw_map(title, locations, stories, base):
         if mapped != set(stories[category]):
             raise ValueError(f"Missing or unknown map stories for {category}")
     points = [base.project(*pin["coordinates"]) for pin in locations]
+    # Lisbon's two venues project onto the same pixel. Keep the endpoints separately clickable.
+    if combined:
+        points = [(x - 6.5 if pin["id"] == "lisbon-kiosks" else x + 6.5 if pin["id"] == "room-a-brasileira" else x, y)
+                  for pin, (x, y) in zip(locations, points)]
     boxes = label_boxes(locations, points)
     shared = [pin for pin in locations if len(pin["stories"]) > 1]
     height = 566 + sum(39 + 28 * len(pin["stories"]) for pin in shared)
     subtitle = "Select a marker or label to open its story. Broad locations use representative positions."
+    if combined:
+        subtitle += ' The two Lisbon markers are separated for clarity.'
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="{height}" viewBox="0 0 1120 {height}" role="group" aria-labelledby="map-title map-desc">',
         f'<title id="map-title">{html.escape(title)}</title>',
@@ -205,7 +255,7 @@ def draw_map(title, locations, stories, base):
             if pin["series"] == category:
                 x, y = point
                 nearest = min((hypot(x - a, y - b) for j, (a, b) in enumerate(points) if j != i), default=28)
-                out.append(linked_pin(pin, point, box, stories, min(14, nearest / 2)))
+                out.append(linked_pin(pin, point, box, stories, min(14, nearest / 2), combined))
         out.append("</g>")
     out.append('<text x="42" y="552" fill="#435b51" font-size="11">Land outlines · Natural Earth</text>')
     y = 566
