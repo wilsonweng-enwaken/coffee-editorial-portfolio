@@ -37,6 +37,7 @@ Coffee stories about the places, rituals and rooms people share.
 - **Buenos Aires, Argentina** · [The smallest sign](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/buenos-aires-fileteado/README.md)
 - **Boquete, Panama** · [Who put jasmine in the coffee?](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/boquete-geisha/README.md)
 - **Muonio, Finland** · [A century of campfire coffee](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/finland-campfire-coffee/README.md)
+- **Spain** · [The order is a sentence](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/spain-the-order-is-a-sentence/README.md)
 - **St. Margrethen, Switzerland** · [10 tiny Swiss views](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/swiss-cream-lids/README.md)
 
 ## Room for Coffee

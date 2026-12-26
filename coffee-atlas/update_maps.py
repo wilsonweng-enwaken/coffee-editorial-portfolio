@@ -81,6 +81,7 @@ def label_boxes(locations, points):
             "room-indian-coffee-house": (772, 387, True), "hamburg": (543, 154, True),
             "room-a-brasileira": (523, 282, True), "naples": (565, 312, True),
             "lisbon-kiosks": (514, 252, True),
+            "room-caffe-florian": (538, 223, True), "madrid": (558, 264, False),
             "united-arab-emirates": (697, 287, True), "ethiopia": (652, 331, True),
             "room-salon-de-the-rond": (974, 212, True), "aichi": (943, 265, True),
             "south-india": (705, 353, True), "vietnam": (891, 321, False),
@@ -94,6 +95,8 @@ def label_boxes(locations, points):
         if len(label) > 30 and "," in label:
             label = label.split(",", 1)[0]
         label_width = max(48, 16 + len(label) * 7.7)
+        if preferred and location["id"] == "room-caffe-florian":
+            label_width = 178
         if preferred and location["id"] == "xochimilco-cuemanco":
             label, label_width = "Xochimilco", 106
         if preferred and location["id"] == "lisbon-kiosks":

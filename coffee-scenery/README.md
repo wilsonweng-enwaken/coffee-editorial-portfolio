@@ -49,4 +49,6 @@ Visual stories about coffee, people and place.
 
 - [Finland · A century of campfire coffee](finland-campfire-coffee/README.md) — 6 frames · [design study](inspiration/posts/finland-campfire-coffee.md)
 
+- [Spain · The order is a sentence](spain-the-order-is-a-sentence/README.md) — 6 frames · [design study](inspiration/posts/spain-the-order-is-a-sentence.md)
+
 - [Switzerland · 10 tiny Swiss views](swiss-cream-lids/README.md) — 6 frames · [design study](inspiration/posts/swiss-cream-lids.md)

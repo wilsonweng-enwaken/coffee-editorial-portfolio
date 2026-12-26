@@ -28,6 +28,7 @@ END = "<!-- coffee-scenery-map:end -->"
 
 # Keep labels clear of neighboring pins at a world-map scale.
 LABEL_OFFSETS = {
+    "madrid": (-15, 20),
     "st-margrethen": (-29, -22),
     "united-arab-emirates": (14, 8),
     "south-india": (-13, 45),

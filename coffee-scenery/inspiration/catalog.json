@@ -2013,6 +2013,90 @@
       "case_study": "coffee-scenery/inspiration/posts/finland-campfire-coffee.md"
     },
     {
+      "id": "spain-the-order-is-a-sentence",
+      "repo": "spain-the-order-is-a-sentence",
+      "title": "The order is a sentence",
+      "place": "Spain",
+      "date": "2026-12-25",
+      "awards": [
+        "D2006"
+      ],
+      "refs": [
+        "D2006-01",
+        "D2006-02",
+        "D2006-03"
+      ],
+      "daily": [
+        "uiux-build-100-websites"
+      ],
+      "summary": "Four ways to order coffee lead to a fifth word for time at the table.",
+      "provenance": "The 25 December production notes cite Mark Porter and The Guardian design team, plus the directory by @uiux.build shared by @uxintace and reviewed on 17 December.",
+      "applications": [
+        [
+          "1",
+          "Un café, por favor",
+          "A two-line request opens onto the corner of Café del Príncipe. A question in italics sits between the headline and the street.",
+          "The reader can hear an order before the story names a drink.",
+          "The Madrid façade dates to a 2009 photograph. The café has since closed."
+        ],
+        [
+          "2",
+          "Con leche",
+          "Con leche occupies the same heading space. The glass sits in front of a tosta in Dos Hermanas.",
+          "Breakfast supplies a context for the milk without a recipe chart.",
+          "One table shows one breakfast."
+        ],
+        [
+          "3",
+          "Cortado",
+          "The glass fills most of the frame. The word cortado stays as large as the words on the previous page.",
+          "Two adjacent milk drinks invite a comparison. The definition describes a little milk.",
+          "The image gives no measured ratio or precise location."
+        ],
+        [
+          "4",
+          "Con hielo",
+          "The crop keeps both cups and the tall glass of ice on the tray in Bilbao.",
+          "Before reading the pouring instruction, you can count the vessels and see that the ice arrives separately.",
+          "One tray cannot establish how every café serves the order."
+        ],
+        [
+          "5",
+          "Carajillo",
+          "Two glasses sit on a blue table in Castellón. The caption names the regional cremat preparation.",
+          "The shift in colour draws attention to the layers in the glass.",
+          "The photograph shows the finished drink. The flame belongs to the written account."
+        ],
+        [
+          "6",
+          "Sobremesa",
+          "The camera steps back to a square in Seville. Sobremesa occupies the position previously held by the drinks.",
+          "The last page invites the reader to name the time spent together after a meal.",
+          "The square illustrates a setting. The photograph cannot establish what anyone ordered or how long they stayed."
+        ]
+      ],
+      "examples": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "frame_count": 6,
+      "provenance_status": "documented",
+      "media": "Six photographs credited individually on Wikimedia Commons, cropped and graded for the carousel.",
+      "panels": [
+        "coffee-scenery/spain-the-order-is-a-sentence/panels/01_Un_cafe_por_favor.png",
+        "coffee-scenery/spain-the-order-is-a-sentence/panels/02_Con_leche.png",
+        "coffee-scenery/spain-the-order-is-a-sentence/panels/03_Cortado.png",
+        "coffee-scenery/spain-the-order-is-a-sentence/panels/04_Con_hielo.png",
+        "coffee-scenery/spain-the-order-is-a-sentence/panels/05_Carajillo.png",
+        "coffee-scenery/spain-the-order-is-a-sentence/panels/06_Sobremesa.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/spain-the-order-is-a-sentence.md"
+    },
+    {
       "id": "swiss-cream-lids",
       "repo": "swiss-cream-lids",
       "title": "10 tiny Swiss views",
@@ -2811,6 +2895,28 @@
           "https://cotypefoundry.com/our-fonts/rm-neue"
         ]
       ]
+    },
+    {
+      "id": "uiux-build-100-websites",
+      "title": "100 websites for designers",
+      "reviewed": "2026-12-17",
+      "creator": "@uiux.build · shared by @uxintace",
+      "url": "https://www.instagram.com/p/DgNTAGXiLew/?img_index=11",
+      "observed": [
+        "An oversized count introduces ten groups of ten links. A repeated page structure accommodates changing headings."
+      ],
+      "lesson": "Hold the heading and image frame steady so readers can compare two orders.",
+      "limit": "Based on the 17 December review of the directory. The directory supplied the page structure. It did not prescribe the photographic treatment.",
+      "examples": [
+        {
+          "label": "Selected image 11 · 3D Design Resources",
+          "url": "https://www.instagram.com/p/DgNTAGXiLew/?img_index=11"
+        }
+      ],
+      "applications": [
+        "spain-the-order-is-a-sentence"
+      ],
+      "secondary": []
     }
   ],
   "award_profiles": "awards/profiles.json",

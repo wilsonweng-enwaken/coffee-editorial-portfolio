@@ -345,5 +345,18 @@
     "stories": [
       "swiss-cream-lids"
     ]
+  },
+  {
+    "id": "madrid",
+    "place": "Madrid, Spain",
+    "label": "Madrid",
+    "coordinates": [
+      -3.700467,
+      40.416625
+    ],
+    "scope": "Representative pin at Plaza de Canalejas, the Madrid setting of panel 01. Later scenes span Spain. https://www.esmadrid.com/en/restaurants/principe and https://es.wikipedia.org/wiki/Plaza_de_Canalejas",
+    "stories": [
+      "spain-the-order-is-a-sentence"
+    ]
   }
 ]

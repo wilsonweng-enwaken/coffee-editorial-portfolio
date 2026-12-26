@@ -1,0 +1,80 @@
+[
+  {
+    "panel": 1,
+    "file": "panels/01_Un_cafe_por_favor.png",
+    "title": "Café del Príncipe-2009.jpg",
+    "author": "Tamorlan",
+    "place": "Madrid, Spain",
+    "date": "2009-08-15",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_del_Pr%C3%ADncipe-2009.jpg",
+    "treatment": "Cover crop, warm limestone color grade, slight contrast reduction, added masthead and type",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "sha256": "c9332893974eca4e56038a5d8bd45ad7e8c999403569d793831c6e48f8e281e9"
+  },
+  {
+    "panel": 2,
+    "file": "panels/02_Con_leche.png",
+    "title": "Café con leche y una tosta de jamón ibérico con aceite y tomate.jpg",
+    "author": "Cayetano",
+    "place": "Dos Hermanas, Sevilla, Spain",
+    "date": "2008-05-01",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_con_leche_y_una_tosta_de_jam%C3%B3n_ib%C3%A9rico_con_aceite_y_tomate.jpg",
+    "treatment": "Cover crop, warm limestone color grade, added masthead and type",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sha256": "16fefaee813c55f105139bef0be3a1daaf53705a706f35ada3a16f0b496746be"
+  },
+  {
+    "panel": 3,
+    "file": "panels/03_Cortado.png",
+    "title": "Café cortado - Alfonso Salgueiro.jpg",
+    "author": "Alfonso Salgueiro Lora",
+    "place": "Spain (exact location unstated)",
+    "date": "2010-02-04",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_cortado_-_Alfonso_Salgueiro.jpg",
+    "treatment": "Cover crop, warm limestone color grade, added masthead and type",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "sha256": "bc76f2d100ae9f92da3fd3d671991dee3dc61f3711a59749474141d4669b3ca3"
+  },
+  {
+    "panel": 4,
+    "file": "panels/04_Con_hielo.png",
+    "title": "Cafés con hielo - Bilbao - Guggenheim.jpg",
+    "author": "Mover el Bigote",
+    "place": "Bistro Guggenheim, Bilbao, Spain",
+    "date": "2011-11-27",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9s_con_hielo_-_Bilbao_-_Guggenheim.jpg",
+    "treatment": "Cover crop, warm limestone color grade, added masthead and type; receipt text in the photograph remains visible",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "sha256": "84c3bcb9d38219be308176662e3ae3e73cc798424338998578296bd9b4fad147"
+  },
+  {
+    "panel": 5,
+    "file": "panels/05_Carajillo.png",
+    "title": "Carajillo cremat (Castellón, España).jpg",
+    "author": "Juan Emilio Prades Bel",
+    "place": "Castellón, Spain",
+    "date": "2025-03-15",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Carajillo_cremat_(Castell%C3%B3n,_Espa%C3%B1a).jpg",
+    "treatment": "Cover crop, warm limestone color grade, added masthead and type",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "5603cecdcd75a976d074da859d119d667d6a7a7ab1168f3fd9f029d5156643c1"
+  },
+  {
+    "panel": 6,
+    "file": "panels/06_Sobremesa.png",
+    "title": "Cafe life in a square in Seville with a church in the background (49159375028).jpg",
+    "author": "Winniepix",
+    "place": "Seville, Spain",
+    "date": "2018-11-30",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cafe_life_in_a_square_in_Seville_with_a_church_in_the_background_(49159375028).jpg",
+    "treatment": "Cover crop, warm limestone color grade, added masthead and type; December lights visible in the source photograph",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "sha256": "147c069bbbe088075b7d2692f12a5eeaf90918aeb8343cfe119513f44abc4e05"
+  }
+]

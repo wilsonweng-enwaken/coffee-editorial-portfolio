@@ -41,6 +41,7 @@ Visual stories about the rituals, places, and people around a cup of coffee. Eac
 | Argentina · Buenos Aires | [The smallest sign](coffee-scenery/buenos-aires-fileteado/README.md) |
 | Panama · Boquete | [Who put jasmine in the coffee?](coffee-scenery/boquete-geisha/README.md) |
 | Finland · Muonio | [A century of campfire coffee](coffee-scenery/finland-campfire-coffee/README.md) |
+| Spain · Madrid | [The order is a sentence](coffee-scenery/spain-the-order-is-a-sentence/README.md) |
 | Switzerland · St. Margrethen | [10 tiny Swiss views](coffee-scenery/swiss-cream-lids/README.md) |
 
 ## Room for Coffee

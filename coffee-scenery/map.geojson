@@ -476,6 +476,23 @@
           47.45188
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "madrid",
+      "properties": {
+        "title": "Madrid, Spain",
+        "description": "Representative pin at Plaza de Canalejas, the Madrid setting of panel 01. Later scenes span Spain. https://www.esmadrid.com/en/restaurants/principe and https://es.wikipedia.org/wiki/Plaza_de_Canalejas<br><br><a href=\"https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/spain-the-order-is-a-sentence/README.md\" target=\"_blank\" rel=\"noopener\">The order is a sentence</a>",
+        "marker-color": "#9e472d",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.700467,
+          40.416625
+        ]
+      }
     }
   ]
 }
