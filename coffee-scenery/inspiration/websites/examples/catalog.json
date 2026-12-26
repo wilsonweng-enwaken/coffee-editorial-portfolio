@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-23",
+  "updated": "2026-12-26",
   "categories": {
     "C": "Color and contrast",
     "L": "Layout and space",
@@ -679,6 +679,27 @@
       "relationship": "Documented case",
       "study": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/posts/finland-campfire-coffee.md",
       "study_name": "Finland · A century of campfire coffee"
+    },
+    {
+      "name": "RM Neue · 10 Zürcher Maler",
+      "creator": "@cotypefoundry",
+      "url": "https://www.instagram.com/p/Dg9gJ9BjKhq/?img_index=7",
+      "published": null,
+      "reviewed": "2026-12-26",
+      "locator": "Image 7 · the giant 10 and a column of ten names",
+      "primary": "T",
+      "secondary": "L",
+      "observation": "The black 10 fills the sheet above a single line of type. Beneath the 1, a narrow red list lets you count ten painters.",
+      "lesson": "Make a number double as an image. Give readers a list to check and one gap to discover.",
+      "test": "At phone size, does the viewer see a ten before spotting the foil lid inside the zero?",
+      "scope": "Opening overview and selected image 7 inspected in Safari. The Swiss album uses original lid drawings over archive photographs. No poster artwork reused.",
+      "application": "swiss-cream-lids",
+      "source_study": "cotype-rm-neue",
+      "id": "ig-Dg9gJ9BjKhq",
+      "format": "Post",
+      "relationship": "Documented case",
+      "study": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/posts/swiss-cream-lids.md",
+      "study_name": "Switzerland · 10 tiny Swiss views"
     }
   ]
 }

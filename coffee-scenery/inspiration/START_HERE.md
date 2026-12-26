@@ -90,3 +90,7 @@ Look for the pot in [Finland 02](posts/finland-campfire-coffee.md), then turn to
 ### Keep the clock with the amount · 24 December 2026
 
 Start with [the three windows](websites/reviews/2026-12-24-espresso-coffee-10-3-v1.md) on panel 09. Cover the times and try to explain why the amount halves. Then open [the two appearances of 200 mg](websites/reviews/2026-12-24-espresso-coffee-10-4-10-5-v1.md) on 04 and 05. Which people and which time period does each label describe? Both studies are retrospective.
+
+### Give the cover a second job · 26 December 2026
+
+Open the [Swiss album](posts/swiss-cream-lids.md) at 04. Name the missing view using 01, then check 05. The [CoType study](daily/cotype-rm-neue.md) shows why the list sits under the one. The [seven checks](websites/reviews/2026-12-26-coffee-scenery-swiss-cream-lids-v1.md) separate W021, an original source, from the later comparison with Boquete.

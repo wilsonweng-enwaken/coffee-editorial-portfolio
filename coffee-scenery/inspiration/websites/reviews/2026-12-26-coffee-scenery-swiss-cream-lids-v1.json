@@ -1,0 +1,194 @@
+{
+  "id": "swiss-cream-lids",
+  "series": "Coffee Scenery",
+  "title": "Switzerland · 10 tiny Swiss views",
+  "place": "Switzerland",
+  "date": "2026-12-26",
+  "reviewed": "2026-12-26",
+  "revision": 1,
+  "category_version": 1,
+  "case": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/a9877a58ab524fc7c0a6499ebf2cba696a129100/coffee-scenery/inspiration/posts/swiss-cream-lids.md",
+  "gallery": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/a9877a58ab524fc7c0a6499ebf2cba696a129100/coffee-scenery/swiss-cream-lids/README.md",
+  "artwork": [
+    {
+      "panel": 1,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/a9877a58ab524fc7c0a6499ebf2cba696a129100/coffee-scenery/swiss-cream-lids/panels/01_Ten_tiny_Swiss_views.png",
+      "sha256": "801e140880165ff7b03c552c56d775c0af883e8946eb109010ddd9e29b8b7882"
+    },
+    {
+      "panel": 2,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/a9877a58ab524fc7c0a6499ebf2cba696a129100/coffee-scenery/swiss-cream-lids/panels/02_Beside_the_cup.png",
+      "sha256": "28dcf99d0479ec78b6136adee57832c0ac5c3287c8e563448b76203fdfb3cc9e"
+    },
+    {
+      "panel": 3,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/a9877a58ab524fc7c0a6499ebf2cba696a129100/coffee-scenery/swiss-cream-lids/panels/03_The_foil_lid.png",
+      "sha256": "dcfbd78f4479ec58e16c1a5201a0ccb00e4fea035086367bae98307f660ee9df"
+    },
+    {
+      "panel": 4,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/a9877a58ab524fc7c0a6499ebf2cba696a129100/coffee-scenery/swiss-cream-lids/panels/04_One_missing.png",
+      "sha256": "a351d87987a9b859b0fc8e4a8310dc6d00b0a497f88cda7863c54c9bd54f4a06"
+    },
+    {
+      "panel": 5,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/a9877a58ab524fc7c0a6499ebf2cba696a129100/coffee-scenery/swiss-cream-lids/panels/05_The_swap.png",
+      "sha256": "29fcf270612cb595f0871b2603f86e5cd11febdd203560c1e8e74db259bdeb2e"
+    },
+    {
+      "panel": 6,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/a9877a58ab524fc7c0a6499ebf2cba696a129100/coffee-scenery/swiss-cream-lids/panels/06_The_eleventh_lid.png",
+      "sha256": "3fbcbd1b0747171da91c73da5e3ea6bb1ac837b1e6029c855627ab5cbff0c02f"
+    }
+  ],
+  "references": [
+    {
+      "name": "CoType Foundry · Instagram · RM Neue poster tributes · image 7",
+      "url": "https://www.instagram.com/p/Dg9gJ9BjKhq/?img_index=7"
+    },
+    {
+      "name": "D&AD · Typography · Universal Sans · Black Pencil",
+      "url": "https://www.dandad.org/work/d-ad-awards-archive/universal-sans"
+    },
+    {
+      "name": "Felix Wiedler · book 209 · 10 Zürcher Maler · Kunsthalle Basel",
+      "url": "https://wiedler.ch/felix/books/story/209"
+    },
+    {
+      "name": "Family Type · Universal Sans · the design",
+      "url": "https://universalsans.com/"
+    },
+    {
+      "name": "CoType Foundry · RM Neue",
+      "url": "https://cotypefoundry.com/our-fonts/rm-neue"
+    },
+    {
+      "name": "Thomas Stephens · SWI swissinfo.ch · Lifting the lid on a peculiar Swiss passion",
+      "url": "https://www.swissinfo.ch/eng/swiss-oddities/lifting-the-lid-on-a-peculiar-swiss-passion/91188158"
+    },
+    {
+      "name": "Swiss Camera Museum, Vevey · Escapism · Roger Eberhard",
+      "url": "https://www.cameramuseum.ch/wp-content/uploads/2022/08/escapism-press-release-gb.pdf"
+    },
+    {
+      "name": "W021 · Google Fonts · Intermediate weights",
+      "url": "https://developers.google.com/fonts/docs/css2"
+    }
+  ],
+  "question": "What could make someone save the foil lid from their coffee cream?",
+  "lesson": "Draw the number as an image. Turn the list into a key. Let a missing place in the album lead back to the cover.",
+  "limit": "The illustrated ten-lid album is original. The historical views predate the collecting craze. The two café photographs show separate places and dates. The exchange is hypothetical. Boquete enlarges a card inside the original picture. The Swiss drawing changes both the medium and the scene, so the label on 03 matters. The comparison follows production. Reader tests remain proposals.",
+  "categories": {
+    "C": {
+      "panels": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "Red identifies the numbered tabs and the solution. Yellow surrounds the illustration on 03 and returns in the Appenzell awning on 06.",
+      "benefit": "The index is easy to find again.",
+      "test": "Does the empty position remain clear in grayscale?",
+      "web": []
+    },
+    "L": {
+      "panels": [
+        1,
+        4
+      ],
+      "evidence": "Visual reading",
+      "decision": "A landscape lid sits inside the zero. The red list and the question sit apart under a single line of type.",
+      "benefit": "The zero identifies the object. Readers who return from 04 can use the list as a key.",
+      "test": "At one glance does the eye read 10 before spotting the foil?",
+      "web": []
+    },
+    "T": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "Helvetica Neue in tight bold carries the questions. Medium text tells the story. Short bold labels anchor the red index.",
+      "benefit": "Readers learn a long local word without losing the meaning.",
+      "test": "Can you read the long word and its definition at phone width?",
+      "web": [
+        {
+          "id": "W021",
+          "listing": 21,
+          "relationship": "Influence",
+          "evidence_url": "https://developers.google.com/fonts/docs/css2"
+        }
+      ]
+    },
+    "R": {
+      "panels": [
+        1,
+        4,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "Ten positions repeat the same rim and tab. A dashed ring interrupts the second row at 07. The final strip adds a new empty space.",
+      "benefit": "An interruption creates a reason to look closely.",
+      "test": "Can someone identify the gap with the printed numbers hidden?",
+      "web": []
+    },
+    "P": {
+      "panels": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "The arrow points to the cyclist in the intact table scene. The yellow field on 03 announces a change to illustration. Two café photographs bookend ten historical prints.",
+      "benefit": "The viewer can distinguish the original foil in St. Margrethen from the invented Staubbach design.",
+      "test": "Can a reader tell which lid is photographed and which we designed?",
+      "web": []
+    },
+    "D": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "evidence": "Visual reading",
+      "decision": "On 02 an arrow locates the portion. On 03 the dimension line spans the circular rim of the drawing. Position 07 on the album corresponds to a lake view.",
+      "benefit": "The scale of a tiny image becomes tangible.",
+      "test": "Is 35–38 mm understood as a typical diameter rather than the size on screen?",
+      "web": []
+    },
+    "S": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Visual reading",
+      "decision": "The cover keeps the key. Find the foil, read the size, check the gap, see Lucerne, then nominate a view for 11.",
+      "benefit": "The reader gets to play the collector.",
+      "test": "Does a reader return to the cover to solve the missing view?",
+      "web": []
+    }
+  },
+  "comparisons": [
+    {
+      "id": "Boquete · Who put jasmine in the coffee?",
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/a9877a58ab524fc7c0a6499ebf2cba696a129100/coffee-scenery/boquete-geisha/README.md",
+      "category": "P",
+      "panel": 2,
+      "relationship": "Comparison"
+    }
+  ]
+}

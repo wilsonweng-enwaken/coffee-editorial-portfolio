@@ -45,3 +45,5 @@ The red 07 breaks free of the tab and sits over a broad view of Lucerne. The jum
 The amber awning in Appenzell brings back the yellow of 03. Ten thumbnails leave room for one more idea. The invitation to pick a local view moves the collector’s question to the reader’s own street. The photograph shows a different café in 2017. The eleventh lid is an invitation.
 
 **Next test**  Show the cover at phone size and turn to 04. Ask the reader to name the missing place before opening 05. Record whether the reader went back to the red list.
+
+[Seven design checks](../websites/reviews/2026-12-26-coffee-scenery-swiss-cream-lids-v1.md) · [The ten-name poster](../daily/cotype-rm-neue.md)

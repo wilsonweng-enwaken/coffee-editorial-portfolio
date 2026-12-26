@@ -13,6 +13,28 @@
   "meaning": "Each file covers one published design revision. A comparison identifies a way to study the work. An influence requires an explicit source. Tests are proposals.",
   "records": [
     {
+      "id": "swiss-cream-lids",
+      "series": "Coffee Scenery",
+      "title": "Switzerland · 10 tiny Swiss views",
+      "date": "2026-12-26",
+      "reviewed": "2026-12-26",
+      "revision": 1,
+      "category_version": 1,
+      "case": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/a9877a58ab524fc7c0a6499ebf2cba696a129100/coffee-scenery/inspiration/posts/swiss-cream-lids.md",
+      "lesson": "Draw the number as an image. Turn the list into a key. Let a missing place in the album lead back to the cover.",
+      "data": "2026-12-26-coffee-scenery-swiss-cream-lids-v1.json",
+      "guide": "2026-12-26-coffee-scenery-swiss-cream-lids-v1.md",
+      "web": [
+        {
+          "category": "T",
+          "id": "W021",
+          "listing": 21,
+          "relationship": "Influence",
+          "evidence_url": "https://developers.google.com/fonts/docs/css2"
+        }
+      ]
+    },
+    {
       "id": "espresso-coffee-10-4-10-5",
       "series": "Espresso Coffee",
       "title": "§§10.4–10.5 · How Much Coffee Is Too Much?",
@@ -510,5 +532,5 @@
       ]
     }
   ],
-  "through": "2026-12-24"
+  "through": "2026-12-26"
 }

@@ -6,7 +6,19 @@ Find a decision to study, then follow the original link to its selected frame. R
 
 C Color and contrast · L Layout and space · T Typography · R Pattern and rhythm · P Photography and image treatment · D Diagrams and notation · S Sequence and pacing
 
-31 examples · Updated 2026-12-23
+32 examples · Updated 2026-12-26
+
+## [RM Neue · 10 Zürcher Maler](https://www.instagram.com/p/Dg9gJ9BjKhq/?img_index=7)
+
+@cotypefoundry · Image 7 · the giant 10 and a column of ten names · Reviewed 2026-12-26
+
+**Typography · Layout and space**
+
+The black 10 fills the sheet above a single line of type. Beneath the 1, a narrow red list lets you count ten painters. Make a number double as an image. Give readers a list to check and one gap to discover.
+
+**Try it**  At phone size, does the viewer see a ten before spotting the foil lid inside the zero?
+
+Opening overview and selected image 7 inspected in Safari. The Swiss album uses original lid drawings over archive photographs. No poster artwork reused. [Documented case · Switzerland · 10 tiny Swiss views](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/posts/swiss-cream-lids.md)
 
 ## [Mountain / Refuge](https://www.instagram.com/p/Dgy2N-ngLT7/?img_index=7)
 
