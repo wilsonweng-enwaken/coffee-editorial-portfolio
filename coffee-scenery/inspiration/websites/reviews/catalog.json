@@ -35,6 +35,39 @@
       ]
     },
     {
+      "id": "spain-the-order-is-a-sentence",
+      "series": "Coffee Scenery",
+      "title": "Spain · The order is a sentence",
+      "date": "2026-12-25",
+      "reviewed": "2026-12-26",
+      "revision": 1,
+      "category_version": 1,
+      "case": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/c92ee52bb398f417459b0728b02d2d25b0739ad5/coffee-scenery/inspiration/posts/spain-the-order-is-a-sentence.md",
+      "lesson": "Keep each order name in one position. By the time sobremesa arrives in that position, the reader expects a drink and finds a word for staying instead.",
+      "data": "2026-12-26-coffee-scenery-spain-the-order-is-a-sentence-v1.json",
+      "guide": "2026-12-26-coffee-scenery-spain-the-order-is-a-sentence-v1.md",
+      "web": [
+        {
+          "category": "C",
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "T",
+          "id": "W021",
+          "listing": 21,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "P",
+          "id": "W071",
+          "listing": 71,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    {
       "id": "espresso-coffee-10-4-10-5",
       "series": "Espresso Coffee",
       "title": "§§10.4–10.5 · How Much Coffee Is Too Much?",

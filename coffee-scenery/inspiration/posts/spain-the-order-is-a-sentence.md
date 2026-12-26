@@ -45,3 +45,5 @@ The camera steps back to a square in Seville. Sobremesa occupies the position pr
 <img src="../../../coffee-scenery/spain-the-order-is-a-sentence/panels/06_Sobremesa.png" width="340" alt="Tables and umbrellas of a café in a Seville square with a church behind them and people seated in the afternoon light. The heading &quot;SOBREMESA&quot; gives the RAE definition of the time spent at the table after eating, followed by a question about which order to say first.">
 
 **Try it**  Cover the explanations in 02 and 03. Ask which features of the photographs help readers distinguish the drinks and what they still need the dictionary to explain.
+
+[Seven design checks](../websites/reviews/2026-12-26-coffee-scenery-spain-the-order-is-a-sentence-v1.md) · [The original directory](../daily/uiux-build-100-websites.md)

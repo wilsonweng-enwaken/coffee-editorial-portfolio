@@ -152,7 +152,7 @@ An oversized count introduces ten groups of ten links. A repeated page structure
 
 **Try it**  Look up Spline twice. Can you distinguish an interaction study from a material study?
 
-All panels reviewed. The linked directory retains all 100 appearances and 99 names. [Directory source · Website collection](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/tree/main/coffee-scenery/inspiration/websites)
+All panels reviewed. The linked directory retains all 100 appearances and 99 names. [Documented case · Spain · The order is a sentence](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/posts/spain-the-order-is-a-sentence.md)
 
 ## [Arte Collective · Black Friday collection](https://www.instagram.com/p/DgDSKqZjqnh/?img_index=4)
 

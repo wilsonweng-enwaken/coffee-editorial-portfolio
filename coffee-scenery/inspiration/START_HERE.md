@@ -94,3 +94,7 @@ Start with [the three windows](websites/reviews/2026-12-24-espresso-coffee-10-3-
 ### Give the cover a second job · 26 December 2026
 
 Open the [Swiss album](posts/swiss-cream-lids.md) at 04. Name the missing view using 01, then check 05. The [CoType study](daily/cotype-rm-neue.md) shows why the list sits under the one. The [seven checks](websites/reviews/2026-12-26-coffee-scenery-swiss-cream-lids-v1.md) separate W021, an original source, from the later comparison with Boquete.
+
+### Use a fixed heading to set up a surprise · 25 December 2026
+
+Look at the [Spanish orders](posts/spain-the-order-is-a-sentence.md) on 02–05. Predict what occupies the same space on 06. Read the [directory study](daily/uiux-build-100-websites.md) for the source and the [seven checks](websites/reviews/2026-12-26-coffee-scenery-spain-the-order-is-a-sentence-v1.md) for the test.

@@ -1,0 +1,172 @@
+{
+  "id": "spain-the-order-is-a-sentence",
+  "series": "Coffee Scenery",
+  "title": "Spain · The order is a sentence",
+  "place": "Spain",
+  "date": "2026-12-25",
+  "reviewed": "2026-12-26",
+  "revision": 1,
+  "category_version": 1,
+  "case": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/c92ee52bb398f417459b0728b02d2d25b0739ad5/coffee-scenery/inspiration/posts/spain-the-order-is-a-sentence.md",
+  "gallery": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/c92ee52bb398f417459b0728b02d2d25b0739ad5/coffee-scenery/spain-the-order-is-a-sentence/README.md",
+  "artwork": [
+    {
+      "panel": 1,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/c92ee52bb398f417459b0728b02d2d25b0739ad5/coffee-scenery/spain-the-order-is-a-sentence/panels/01_Un_cafe_por_favor.png",
+      "sha256": "c9332893974eca4e56038a5d8bd45ad7e8c999403569d793831c6e48f8e281e9"
+    },
+    {
+      "panel": 2,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/c92ee52bb398f417459b0728b02d2d25b0739ad5/coffee-scenery/spain-the-order-is-a-sentence/panels/02_Con_leche.png",
+      "sha256": "16fefaee813c55f105139bef0be3a1daaf53705a706f35ada3a16f0b496746be"
+    },
+    {
+      "panel": 3,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/c92ee52bb398f417459b0728b02d2d25b0739ad5/coffee-scenery/spain-the-order-is-a-sentence/panels/03_Cortado.png",
+      "sha256": "bc76f2d100ae9f92da3fd3d671991dee3dc61f3711a59749474141d4669b3ca3"
+    },
+    {
+      "panel": 4,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/c92ee52bb398f417459b0728b02d2d25b0739ad5/coffee-scenery/spain-the-order-is-a-sentence/panels/04_Con_hielo.png",
+      "sha256": "84c3bcb9d38219be308176662e3ae3e73cc798424338998578296bd9b4fad147"
+    },
+    {
+      "panel": 5,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/c92ee52bb398f417459b0728b02d2d25b0739ad5/coffee-scenery/spain-the-order-is-a-sentence/panels/05_Carajillo.png",
+      "sha256": "5603cecdcd75a976d074da859d119d667d6a7a7ab1168f3fd9f029d5156643c1"
+    },
+    {
+      "panel": 6,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/c92ee52bb398f417459b0728b02d2d25b0739ad5/coffee-scenery/spain-the-order-is-a-sentence/panels/06_Sobremesa.png",
+      "sha256": "147c069bbbe088075b7d2692f12a5eeaf90918aeb8343cfe119513f44abc4e05"
+    }
+  ],
+  "references": [
+    {
+      "name": "@uiux.build / @uxintace · Top 100 Websites Every Designer Must Know · reviewed 2026-12-17 snapshot",
+      "url": "https://www.instagram.com/p/DgNTAGXiLew/?img_index=11"
+    },
+    {
+      "name": "D&AD Black Pencil 2006 · Mark Porter / The Guardian design team · The Guardian Relaunch issue · D2006-01/02/03",
+      "url": "https://www.dandad.org/work/d-ad-awards-archive/the-guardian-relaunch-issue"
+    },
+    {
+      "name": "Real Academia Española · café / carajillo / sobremesa",
+      "url": "https://dle.rae.es/café"
+    },
+    {
+      "name": "Spain.info · Bebidas españolas típicas del verano",
+      "url": "https://www.spain.info/es/descubrir-espana/receta-para-verano-espana-bebidas-refrescantes/"
+    }
+  ],
+  "question": "What does a Spanish coffee order actually specify?",
+  "lesson": "Keep each order name in one position. By the time sobremesa arrives in that position, the reader expects a drink and finds a word for staying instead.",
+  "limit": "These six photographs span different years and several places. The order of the panels is an editorial choice. The date on the Madrid photograph is 15 August 2009 according to its camera metadata. The last scene illustrates a possible setting for sobremesa. The Vienna and website comparisons were made after the artwork. Reader tests remain proposals.",
+  "categories": {
+    "C": {
+      "panels": [
+        1,
+        5
+      ],
+      "evidence": "Documented",
+      "decision": "A blue tabletop changes the palette on 05, while the terracotta rule stays in place.",
+      "benefit": "The masthead and counter still belong to the same series.",
+      "test": "Can you find the active dot against the paper when the photograph is very bright?",
+      "web": [
+        {
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "L": {
+      "panels": [
+        1,
+        2,
+        5
+      ],
+      "evidence": "Documented",
+      "decision": "The headline wraps on 01. The photographs on 02 and 05 begin on the same line.",
+      "benefit": "Readers can compare the glasses without hunting for the next picture.",
+      "test": "Alternate 02 and 05 quickly. Does the eye have to move to find the new name?",
+      "web": []
+    },
+    "T": {
+      "panels": [
+        2,
+        3
+      ],
+      "evidence": "Documented",
+      "decision": "Large condensed capitals name the order. The italic line on 03 introduces the dictionary wording.",
+      "benefit": "People can practise the name before reading the definition.",
+      "test": "At phone size, which line becomes difficult first, the italic explanation or the credit?",
+      "web": [
+        {
+          "id": "W021",
+          "listing": 21,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "R": {
+      "panels": [
+        1,
+        4,
+        6
+      ],
+      "evidence": "Documented",
+      "decision": "A highlighted dot moves across six positions while the printed counter advances.",
+      "benefit": "The next page can be anticipated even when a viewer joins on 04.",
+      "test": "Show only 04. Can readers tell how many panels remain?",
+      "web": []
+    },
+    "P": {
+      "panels": [
+        4
+      ],
+      "evidence": "Documented",
+      "decision": "Two cups and a separate glass of ice share the tray in Bilbao.",
+      "benefit": "The glass helps the reader work out what to do with the hot coffee.",
+      "test": "Hide the sentence and ask where the coffee goes next.",
+      "web": [
+        {
+          "id": "W071",
+          "listing": 71,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "D": {
+      "panels": [
+        4,
+        5
+      ],
+      "evidence": "Documented",
+      "decision": "A ruled strip carries the place and year directly beneath each photograph.",
+      "benefit": "Readers can distinguish Bilbao in 2011 from Castellón in 2025.",
+      "test": "After reading 04 and 05, can someone match each place to the correct serving?",
+      "web": []
+    },
+    "S": {
+      "panels": [
+        5,
+        6
+      ],
+      "evidence": "Documented",
+      "decision": "The close view of two glasses gives way to a square full of tables.",
+      "benefit": "The last word expands the subject from a drink to the time shared after a meal.",
+      "test": "Ask readers to describe sobremesa in their own words without looking back.",
+      "web": []
+    }
+  },
+  "comparisons": [
+    {
+      "id": "Vienna · A handle on the news",
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/c92ee52bb398f417459b0728b02d2d25b0739ad5/coffee-scenery/vienna/README.md",
+      "category": "L",
+      "panel": 1,
+      "relationship": "Comparison"
+    }
+  ]
+}

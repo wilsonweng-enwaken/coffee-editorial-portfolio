@@ -546,13 +546,13 @@
       "lesson": "Keep original group labels and give readers a second way to find a useful idea.",
       "test": "Look up Spline twice. Can you distinguish an interaction study from a material study?",
       "scope": "All panels reviewed. The linked directory retains all 100 appearances and 99 names.",
-      "application": null,
-      "source_study": null,
+      "application": "spain-the-order-is-a-sentence",
+      "source_study": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/tree/main/coffee-scenery/inspiration/websites",
       "id": "ig-DgNTAGXiLew",
       "format": "Post",
-      "relationship": "Directory source",
-      "study": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/tree/main/coffee-scenery/inspiration/websites",
-      "study_name": "Website collection"
+      "relationship": "Documented case",
+      "study": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/posts/spain-the-order-is-a-sentence.md",
+      "study_name": "Spain · The order is a sentence"
     },
     {
       "name": "The Canal Residence",
