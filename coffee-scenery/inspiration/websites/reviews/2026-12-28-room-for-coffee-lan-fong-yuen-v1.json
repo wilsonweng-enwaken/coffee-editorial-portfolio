@@ -1,0 +1,168 @@
+{
+  "id": "room-for-coffee-lan-fong-yuen",
+  "series": "Room for Coffee",
+  "title": "Is this the whole café?",
+  "place": "Lan Fong Yuen 蘭芳園, 2 Gage Street, Central, Hong Kong",
+  "date": "2026-12-28",
+  "reviewed": "2026-12-28",
+  "revision": 1,
+  "category_version": 1,
+  "case": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/dd50a42a3b8bc7c5ca3f93303d85fda5b21c352d/design-library/cases/lan-fong-yuen.md",
+  "gallery": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/dd50a42a3b8bc7c5ca3f93303d85fda5b21c352d/stories/lan-fong-yuen/README.md",
+  "artwork": [
+    {
+      "panel": 1,
+      "url": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/dd50a42a3b8bc7c5ca3f93303d85fda5b21c352d/stories/lan-fong-yuen/panels/01_The_whole_cafe.png",
+      "sha256": "8d0e603c7be62d1bbf30a05223dc947b0e298017106e45f27e3d4aa70f488fb5"
+    },
+    {
+      "panel": 2,
+      "url": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/dd50a42a3b8bc7c5ca3f93303d85fda5b21c352d/stories/lan-fong-yuen/panels/02_The_coffee_stall.png",
+      "sha256": "d90d959bab1b4de21f4e9bbf4ae14c921110a3813fef83a5216599c37adf0913"
+    },
+    {
+      "panel": 3,
+      "url": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/dd50a42a3b8bc7c5ca3f93303d85fda5b21c352d/stories/lan-fong-yuen/panels/03_Between_the_menus.png",
+      "sha256": "74db084afd0ade7a85c1b154642205007d37758df3f1f6613a99614d778926c1"
+    },
+    {
+      "panel": 4,
+      "url": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/dd50a42a3b8bc7c5ca3f93303d85fda5b21c352d/stories/lan-fong-yuen/panels/04_The_dining_room.png",
+      "sha256": "4eca4fcd6695ddf123de4004a8f7996576b753dc9be1397a7e7eb8034c1e9c66"
+    },
+    {
+      "panel": 5,
+      "url": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/dd50a42a3b8bc7c5ca3f93303d85fda5b21c352d/stories/lan-fong-yuen/panels/05_Two_ways_in.png",
+      "sha256": "fe1afb5b9aa192717259d69f9d59935266e640998c669c1ea69256b89b77efa3"
+    },
+    {
+      "panel": 6,
+      "url": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/dd50a42a3b8bc7c5ca3f93303d85fda5b21c352d/stories/lan-fong-yuen/panels/06_Coffee_and_tea.png",
+      "sha256": "55dc91ff28b43e70fec36b2ed02b24b10701bd9eaea4b0a594b01c558119362f"
+    }
+  ],
+  "references": [
+    {
+      "name": "@bgcbuildingarc · 盒中小屋饮品店 · street view, framed service and pour",
+      "url": "https://www.instagram.com/reel/DhYfj68S4GS/"
+    },
+    {
+      "name": "Riken Yamamoto · Hiroshima Nishi Fire Station, 2000 · Tomio Ohashi · P2024-06",
+      "url": "https://www.pritzkerprize.com/laureates/riken-yamamoto"
+    },
+    {
+      "name": "Hactl · family account of the first stall",
+      "url": "https://www.hactl.com/en/stories/lan-fong-yuen-an-internationally-renowned-brand-sitting-on-the-street-corner"
+    },
+    {
+      "name": "Jamie Lloyd · the passage beside the stall",
+      "url": "https://www.j3consultantshongkong.com/j3c-blog/lan-fong-yuen-milk-tea-stall-in-hong-kong-simply-iconic"
+    }
+  ],
+  "question": "How do you find a table when all you can see is a takeaway window?",
+  "lesson": "Move from a crowded street to a single opening. Then draw where someone can walk beside it. A customer can see the counter before discovering the room.",
+  "limit": "Photographs span 2008 to 2025. The cutaway describes the relationship between stall, passage and room. It gives no floor measurements, confirmed seating count or current access instructions.",
+  "comparisons": [],
+  "categories": {
+    "C": {
+      "panels": [
+        1,
+        3,
+        5
+      ],
+      "evidence": "Documented",
+      "decision": "Borrow the green paint of the bench and the red of the shop lettering. Use red again for the turn toward the dining room.",
+      "benefit": "The same colour helps connect the arrow at the door to the longer route in the drawing.",
+      "test": "Check the routes without colour. A continuous line and a broken line should still separate them.",
+      "web": [
+        {
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "L": {
+      "panels": [
+        2,
+        3,
+        5
+      ],
+      "evidence": "Documented",
+      "decision": "Put the counter beside an enlarged object study. Move back far enough in the next photograph to show the gap just to its left.",
+      "benefit": "Readers can place the window and the passage next to each other before they see a diagram.",
+      "test": "Hide the arrow. Can a reader locate the gap in both the photograph and the drawing?",
+      "web": [
+        {
+          "id": "W043",
+          "listing": 43,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "T": {
+      "panels": [
+        1,
+        5,
+        6
+      ],
+      "evidence": "Documented",
+      "decision": "Pair local characters with English names. On the closing page the characters move from identifying the café to identifying a drink.",
+      "benefit": "Readers can match the lettering to a sign or menu while following the English story.",
+      "test": "Check that 蘭芳園 and 鴛鴦 remain distinct at the width of a phone.",
+      "web": []
+    },
+    "R": {
+      "panels": [
+        1,
+        2,
+        6
+      ],
+      "evidence": "Documented",
+      "decision": "Keep the green bench as the recurring landmark. A close view of a wooden stool interrupts the two views across the market.",
+      "benefit": "Changing scale helps the reader notice furniture that disappears among the signs in a wide view.",
+      "test": "Ask which two objects frame the stall after a quick swipe.",
+      "web": []
+    },
+    "P": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "evidence": "Documented",
+      "decision": "Keep separate dates with the photographs. Pair WiNG’s exterior and interior from 21 March 2008 without splicing the two views.",
+      "benefit": "A reader can cross the threshold while recognising that the wider story spans several years.",
+      "test": "Check the two menu boards and the opening against the 2008 original before applying the arrow.",
+      "web": []
+    },
+    "D": {
+      "panels": [
+        3,
+        5
+      ],
+      "evidence": "Documented",
+      "decision": "Show where the counter stands in front of the room. Draw one short approach to the window and one longer approach beside the stall.",
+      "benefit": "A reader can distinguish a sightline to service from a route into the café.",
+      "test": "Cover the legend and ask where each person stops. Check that neither path goes through the metal counter.",
+      "web": []
+    },
+    "S": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Documented",
+      "decision": "Start with the small façade, move in on the counter and find the gap. Reveal the room in a photograph before explaining it with a drawing.",
+      "benefit": "The answer changes how much of the street the reader notices on the last page.",
+      "test": "Show only 01 and 06. Then add 03 and ask what changed in the reading of the street.",
+      "web": []
+    }
+  }
+}

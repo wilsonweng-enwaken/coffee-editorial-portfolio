@@ -83,9 +83,9 @@ def label_boxes(locations, points):
             "lisbon-kiosks": (514, 252, True),
             "room-caffe-florian": (538, 223, True), "madrid": (558, 264, False),
             "united-arab-emirates": (697, 287, True), "ethiopia": (652, 331, True),
-            "room-salon-de-the-rond": (974, 212, True), "aichi": (943, 265, True),
-            "south-india": (705, 353, True), "vietnam": (891, 321, False),
-            "hong-kong": (915, 289, False), "kona": (69, 388, False),
+            "room-salon-de-the-rond": (974, 212, True), "aichi": (943, 249, True),
+            "south-india": (705, 353, True), "vietnam": (891, 322, False),
+            "hong-kong": (916, 274, False), "room-lan-fong-yuen": (916, 298, False), "kona": (69, 388, False),
         })
     boxes = [None] * len(locations)
     for index in sorted(range(len(locations)), key=lambda i: locations[i]["id"] not in preferred):
@@ -190,16 +190,17 @@ def draw_map(title, locations, stories, base):
         if mapped != set(stories[category]):
             raise ValueError(f"Missing or unknown map stories for {category}")
     points = [base.project(*pin["coordinates"]) for pin in locations]
-    # Lisbon's two venues project onto the same pixel. Keep the endpoints separately clickable.
+    # The two stories in each of Lisbon and Hong Kong share a pixel at world scale. Keep the endpoints separately clickable.
     if combined:
-        points = [(x - 6.5 if pin["id"] == "lisbon-kiosks" else x + 6.5 if pin["id"] == "room-a-brasileira" else x, y)
+        points = [(x - 6.5 if pin["id"] == "lisbon-kiosks" else x + 6.5 if pin["id"] == "room-a-brasileira" else x,
+                   y + (6.5 if pin["id"] == "room-lan-fong-yuen" else -6.5 if pin["id"] == "hong-kong" else 0))
                   for pin, (x, y) in zip(locations, points)]
     boxes = label_boxes(locations, points)
     shared = [pin for pin in locations if len(pin["stories"]) > 1]
     height = 566 + sum(39 + 28 * len(pin["stories"]) for pin in shared)
     subtitle = "Select a marker or label to open its story. Broad locations use representative positions."
     if combined:
-        subtitle += ' The two Lisbon markers are separated for clarity.'
+        subtitle += ' Paired markers in Lisbon and Hong Kong are offset for clarity.'
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="{height}" viewBox="0 0 1120 {height}" role="group" aria-labelledby="map-title map-desc">',
         f'<title id="map-title">{html.escape(title)}</title>',

@@ -6,7 +6,19 @@ Find a decision to study, then follow the original link to its selected frame. R
 
 C Color and contrast · L Layout and space · T Typography · R Pattern and rhythm · P Photography and image treatment · D Diagrams and notation · S Sequence and pacing
 
-32 examples · Updated 2026-12-26
+33 examples · Updated 2026-12-28
+
+## [A house inside a shop · 盒中小屋饮品店](https://www.instagram.com/reel/DhYfj68S4GS/)
+
+@bgcbuildingarc · Street façade, gabled room, serving hatch, pour and lit window after dark · Reviewed 2026-12-28
+
+**Sequence and pacing · Layout and space**
+
+A glass shopfront frames a pale gable. Its timber window frames the server. The next close view follows a green stream from a tipped bowl into a white cup. Let a small action explain the opening that frames it. In Hong Kong, start with the window and then look beside it for the way to a table.
+
+**Try it**  After the close view, can someone point out both the serving window and the way in on the wider street photograph?
+
+Selected views and caption inspected in Safari. The account published the reel. The location tag alone cannot establish the venue or the designer. Hong Kong panels 01–04 use separate photographs. [Documented case · Lan Fong Yuen · Hong Kong](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/dd50a42a3b8bc7c5ca3f93303d85fda5b21c352d/design-library/cases/lan-fong-yuen.md)
 
 ## [RM Neue · 10 Zürcher Maler](https://www.instagram.com/p/Dg9gJ9BjKhq/?img_index=7)
 

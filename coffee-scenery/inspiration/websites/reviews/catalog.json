@@ -13,6 +13,33 @@
   "meaning": "Each file covers one published design revision. A comparison identifies a way to study the work. An influence requires an explicit source. Tests are proposals.",
   "records": [
     {
+      "id": "room-for-coffee-lan-fong-yuen",
+      "series": "Room for Coffee",
+      "title": "Is this the whole café?",
+      "date": "2026-12-28",
+      "reviewed": "2026-12-28",
+      "revision": 1,
+      "category_version": 1,
+      "case": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/dd50a42a3b8bc7c5ca3f93303d85fda5b21c352d/design-library/cases/lan-fong-yuen.md",
+      "lesson": "Move from a crowded street to a single opening. Then draw where someone can walk beside it. A customer can see the counter before discovering the room.",
+      "data": "2026-12-28-room-for-coffee-lan-fong-yuen-v1.json",
+      "guide": "2026-12-28-room-for-coffee-lan-fong-yuen-v1.md",
+      "web": [
+        {
+          "category": "C",
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "L",
+          "id": "W043",
+          "listing": 43,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    {
       "id": "swiss-cream-lids",
       "series": "Coffee Scenery",
       "title": "Switzerland · 10 tiny Swiss views",
@@ -565,5 +592,5 @@
       ]
     }
   ],
-  "through": "2026-12-26"
+  "through": "2026-12-28"
 }

@@ -52,3 +52,4 @@ Coffee stories about the places, rituals and rooms people share.
 - **Salon de Thé ROND, The National Art Center, Tokyo, Japan** · [006 · How do you get up there?](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/salon-de-the-rond/README.md)
 - **Caffè Florian, Piazza San Marco, Venice, Italy** · [007 · One coffee, three ceilings.](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/caffe-florian/README.md)
 - **Les Deux Magots, Saint-Germain-des-Prés, Paris, France** · [008 · Where will she sit?](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/les-deux-magots/README.md)
+- **Lan Fong Yuen 蘭芳園, 2 Gage Street, Central, Hong Kong** · [009 · Is this the whole café?](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/lan-fong-yuen/README.md)
