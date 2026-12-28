@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "repository": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio",
   "website_library": {
     "guide": "websites/README.md",
@@ -13,9 +13,9 @@
     "listings": 100,
     "distinct_names": 99,
     "category_version": 1,
-    "reviewed": "2026-12-26",
-    "review_count": 16,
-    "inspiration_examples": 32
+    "reviewed": "2026-12-28",
+    "review_count": 17,
+    "inspiration_examples": 33
   },
   "records": [
     {

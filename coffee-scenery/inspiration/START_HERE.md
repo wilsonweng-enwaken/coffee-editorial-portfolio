@@ -98,3 +98,7 @@ Open the [Swiss album](posts/swiss-cream-lids.md) at 04. Name the missing view u
 ### Use a fixed heading to set up a surprise · 25 December 2026
 
 Look at the [Spanish orders](posts/spain-the-order-is-a-sentence.md) on 02–05. Predict what occupies the same space on 06. Read the [directory study](daily/uiux-build-100-websites.md) for the source and the [seven checks](websites/reviews/2026-12-26-coffee-scenery-spain-the-order-is-a-sentence-v1.md) for the test.
+
+### Find the passage · 28 December 2026
+
+Open [Lan Fong Yuen](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/dd50a42a3b8bc7c5ca3f93303d85fda5b21c352d/stories/lan-fong-yuen/README.md) at 03. Cover the arrow and point to the way in. Compare your choice with route B on 05. The [architectural case](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/dd50a42a3b8bc7c5ca3f93303d85fda5b21c352d/design-library/cases/lan-fong-yuen.md) explains the two destinations. The [seven checks](websites/reviews/2026-12-28-room-for-coffee-lan-fong-yuen-v1.md) show which details the crop needs to keep.
