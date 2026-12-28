@@ -7,9 +7,18 @@ Visual stories about coffee, people and place.
 <!-- coffee-scenery-map:start -->
 ## Explore the map
 
-[![World map showing the places covered by Coffee Scenery. Select to open the interactive map.](story-map.svg)](https://raw.githubusercontent.com/wilsonweng-enwaken/coffee-editorial-portfolio/main/coffee-scenery/story-map.svg)
+**[Explore Coffee Scenery on the web](https://enwaken-studio.wilson9272.chatgpt.site/?series=scenery)** · [Both coffee series](https://enwaken-studio.wilson9272.chatgpt.site/?series=coffee) · [Stories by title](#stories)
 
-[Open the interactive map](https://raw.githubusercontent.com/wilsonweng-enwaken/coffee-editorial-portfolio/main/coffee-scenery/story-map.svg) and select a pin to read its story. [CDN copy](https://cdn.jsdelivr.net/gh/wilsonweng-enwaken/coffee-editorial-portfolio@main/coffee-scenery/story-map.svg) · [Browse stories by title](#stories).
+Zoom into a region or country and select a label to read the story.
+
+[Lightweight map (SVG)](https://raw.githubusercontent.com/wilsonweng-enwaken/coffee-editorial-portfolio/main/coffee-scenery/story-map.svg) · [CDN copy](https://cdn.jsdelivr.net/gh/wilsonweng-enwaken/coffee-editorial-portfolio@main/coffee-scenery/story-map.svg)
+
+<details>
+<summary>Preview the world map</summary>
+
+[![Coffee Scenery locations around the world. Open the lightweight map.](story-map.svg)](https://raw.githubusercontent.com/wilsonweng-enwaken/coffee-editorial-portfolio/main/coffee-scenery/story-map.svg)
+
+</details>
 <!-- coffee-scenery-map:end -->
 
 ## Stories

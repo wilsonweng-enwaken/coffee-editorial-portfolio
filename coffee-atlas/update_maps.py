@@ -46,6 +46,10 @@ def story_catalog(room_root):
         )
     scenery_stories = {}
     for entry in read_json(PORTFOLIO / "coffee-scenery/inspiration/catalog.json")["records"]:
+        if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", entry["id"]):
+            raise ValueError(f"Invalid Coffee Scenery ID {entry['id']!r}")
+        if entry["id"].startswith("room-") and entry["id"][5:] in room_stories:
+            raise ValueError(f"Duplicate web story ID {entry['id']}")
         if entry["id"] in scenery_stories:
             raise ValueError(f"Duplicate Coffee Scenery ID {entry['id']}")
         scenery_stories[entry["id"]] = {**entry, "url": f"{PORTFOLIO_URL}/blob/main/coffee-scenery/{entry['repo']}/README.md"}
@@ -276,12 +280,14 @@ def draw_map(title, locations, stories, base):
     return "\n".join(out) + "\n"
 
 
-def story_index(stories, category, relative=False):
+def story_index(stories, category, web_atlas, relative=False):
+    """Use catalog IDs for web pages and keep a separate link to the original gallery."""
     rows = []
     for entry in stories[category].values():
         href = entry["gallery"] if relative else entry["url"]
         title = f"{entry['episode']} · {entry['title']}" if category == ROOM else entry["title"]
-        rows.append(f"- **{entry['place']}** · [{title}]({href})")
+        slug = ("room-" if category == ROOM else "") + entry["id"]
+        rows.append(f"- **{entry['place']}** · [{title}]({web_atlas}stories/{slug}/) · [GitHub]({href})")
     return "\n".join(rows)
 
 
@@ -293,6 +299,7 @@ def main():
     room_root = args.room_root
     stories, room_pins, scenery_pins = story_catalog(room_root)
     base = map_base()
+    web = base.WEB_ATLAS
     room_only = {ROOM: stories[ROOM]}
     room_readme = room_root / "README.md"
     room_text = room_readme.read_text(encoding="utf-8")
@@ -300,7 +307,7 @@ def main():
     end = "<!-- room-story-index:end -->"
     if room_text.count(start) != 1 or room_text.count(end) != 1:
         raise ValueError("Room for Coffee README must contain one story-index block")
-    room_index = f"{start}\n## Stories\n\n{story_index(room_only, ROOM, relative=True)}\n{end}"
+    room_index = f"{start}\n## Stories\n\n{story_index(room_only, ROOM, web, relative=True)}\n{end}"
     room_text = room_text[:room_text.index(start)] + room_index + room_text[room_text.index(end)+len(end):]
     outputs = {
         room_readme: room_text,
@@ -308,13 +315,18 @@ def main():
         PORTFOLIO / "coffee-atlas/story-map.svg": draw_map("Coffee Atlas", scenery_pins + room_pins, stories, base),
         PORTFOLIO / "coffee-atlas/README.md": (
             "# Coffee Atlas\n\nCoffee stories about the places, rituals and rooms people share.\n\n"
-            f"[![World map of Coffee Scenery and Room for Coffee. Select to open the interactive map.](story-map.svg)]({DIRECT_ATLAS_MAP})\n\n"
-            f"[Open the interactive map]({DIRECT_ATLAS_MAP}) and select a pin or label to read its story. "
-            "Use **Both**, **Coffee Scenery**, or **Room for Coffee** to filter the map. "
-            "Green circles mark Coffee Scenery and terracotta squares mark Room for Coffee. "
-            f"Broad locations use representative positions. [CDN copy]({ATLAS_MAP})\n\n"
-            f"## Coffee Scenery\n\n[Series archive](../coffee-scenery/README.md)\n\n{story_index(stories, SCENERY)}\n\n"
-            f"## Room for Coffee\n\n[Series archive]({ROOM_URL})\n\n{story_index(stories, ROOM)}\n"
+            f"**[Open the Enwaken Studio atlas]({web})** · English / 中文\n\n"
+            f"Explore [art locations]({web}?series=art) and [Bible studies]({web}bible/) alongside stories of coffee and architecture.\n\n"
+            f"[Both coffee series]({web}?series=coffee) · [Coffee Scenery]({web}?series=scenery) · [Room for Coffee]({web}?series=room)\n\n"
+            "Zoom into a region or country and select a label to read the story. "
+            "Regional stories use representative locations.\n\n"
+            "[Coffee Scenery stories](#coffee-scenery) · [Room for Coffee stories](#room-for-coffee) · "
+            f"[Lightweight map (SVG)]({DIRECT_ATLAS_MAP}) · [CDN copy]({ATLAS_MAP})\n\n"
+            "<details>\n<summary>Preview the world map</summary>\n\n"
+            f"[![Coffee Scenery and Room for Coffee locations. Open the lightweight map.](story-map.svg)]({DIRECT_ATLAS_MAP})\n\n"
+            "Green circles mark Coffee Scenery and terracotta squares mark Room for Coffee.\n\n</details>\n\n"
+            f"## Coffee Scenery\n\n[Series archive](../coffee-scenery/README.md)\n\n{story_index(stories, SCENERY, web)}\n\n"
+            f"## Room for Coffee\n\n[Series archive]({ROOM_URL})\n\n{story_index(stories, ROOM, web)}\n"
         ),
     }
     for path, content in outputs.items():

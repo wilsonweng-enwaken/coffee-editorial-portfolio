@@ -14,6 +14,7 @@ from pathlib import Path
 
 SCENERY = Path(__file__).resolve().parents[1]
 REPO = "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio"
+WEB_ATLAS = "https://enwaken-studio.wilson9272.chatgpt.site/"
 # The CDN serves the standalone map as SVG so browsers can follow its links.
 MAP_URL = (
     "https://cdn.jsdelivr.net/gh/wilsonweng-enwaken/coffee-editorial-portfolio@main"
@@ -219,9 +220,18 @@ def main():
     block = f"""{BEGIN}
 ## Explore the map
 
-[![World map showing the places covered by Coffee Scenery. Select to open the interactive map.](story-map.svg)]({DIRECT_MAP_URL})
+**[Explore Coffee Scenery on the web]({WEB_ATLAS}?series=scenery)** · [Both coffee series]({WEB_ATLAS}?series=coffee) · [Stories by title](#stories)
 
-[Open the interactive map]({DIRECT_MAP_URL}) and select a pin to read its story. [CDN copy]({MAP_URL}) · [Browse stories by title](#stories).
+Zoom into a region or country and select a label to read the story.
+
+[Lightweight map (SVG)]({DIRECT_MAP_URL}) · [CDN copy]({MAP_URL})
+
+<details>
+<summary>Preview the world map</summary>
+
+[![Coffee Scenery locations around the world. Open the lightweight map.](story-map.svg)]({DIRECT_MAP_URL})
+
+</details>
 {END}"""
     if readme.count(BEGIN) != 1 or readme.count(END) != 1:
         raise ValueError("Expected one map section in the Coffee Scenery README")

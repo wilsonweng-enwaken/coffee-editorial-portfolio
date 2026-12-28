@@ -2,11 +2,13 @@
 
 Three series by Wilson Weng on how coffee is made, experienced, and understood. The work combines research, editorial writing, and visual storytelling.
 
-[Explore Coffee Atlas](coffee-atlas/README.md) to find Coffee Scenery and Room for Coffee stories on one map.
+**[Explore the Enwaken Studio atlas](https://enwaken-studio.wilson9272.chatgpt.site/)** · [Browse the story index on GitHub](coffee-atlas/README.md)
+
+Zoom into a region or country, then select a label to read the story. Browse [both coffee series](https://enwaken-studio.wilson9272.chatgpt.site/?series=coffee) or explore the [Bible studies and their artworks](https://enwaken-studio.wilson9272.chatgpt.site/bible/).
 
 ## Coffee Scenery
 
-[Explore stories on the world map](coffee-scenery/README.md#explore-the-map)
+[Coffee Scenery on the map](https://enwaken-studio.wilson9272.chatgpt.site/?series=scenery) · [Series archive](coffee-scenery/README.md#explore-the-map)
 
 [Design inspiration archive: sources, award studies and applied lessons](coffee-scenery/inspiration/README.md)
 
@@ -48,7 +50,7 @@ Visual stories about the rituals, places, and people around a cup of coffee. Eac
 
 Architecture from a seat at the table. See how a café gallery, a park, a spiral aisle or an empty chair shapes a coffee break.
 
-[Explore Room for Coffee and its map](https://github.com/wilsonweng-enwaken/room-for-coffee) · [Architectural design library](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/design-library/README.md)
+[Room for Coffee on the map](https://enwaken-studio.wilson9272.chatgpt.site/?series=room) · [Series archive](https://github.com/wilsonweng-enwaken/room-for-coffee) · [Architectural design library](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/design-library/README.md)
 
 ## Espresso Coffee
 
