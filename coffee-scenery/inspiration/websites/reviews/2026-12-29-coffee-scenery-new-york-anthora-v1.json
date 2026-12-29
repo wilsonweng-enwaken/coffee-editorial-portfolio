@@ -1,0 +1,206 @@
+{
+  "id": "new-york-anthora",
+  "series": "Coffee Scenery",
+  "title": "New York · Why does the coffee cup look Greek?",
+  "place": "New York City, USA",
+  "date": "2026-12-29",
+  "reviewed": "2026-12-29",
+  "revision": 1,
+  "category_version": 1,
+  "case": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/9692a0608e235c0a312100d46e99769cec508201/coffee-scenery/inspiration/posts/new-york-anthora.md",
+  "gallery": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/9692a0608e235c0a312100d46e99769cec508201/coffee-scenery/new-york-anthora/README.md",
+  "artwork": [
+    {
+      "panel": 1,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/9692a0608e235c0a312100d46e99769cec508201/coffee-scenery/new-york-anthora/panels/01_Why_Greek.png",
+      "sha256": "527e97459b9e74f9bb05075efe1508797a086b0cd813afc2b08b9e2bf49136e1"
+    },
+    {
+      "panel": 2,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/9692a0608e235c0a312100d46e99769cec508201/coffee-scenery/new-york-anthora/panels/02_The_counter.png",
+      "sha256": "7abfe3037347398879866a5282942b5cdebad6944befeeedac751d5458da6e82"
+    },
+    {
+      "panel": 3,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/9692a0608e235c0a312100d46e99769cec508201/coffee-scenery/new-york-anthora/panels/03_The_paper_cup.png",
+      "sha256": "272fbf1caed825c7a2c0a52b8f4bdaebdbb6d11b16c87588fe859ed4bb82e511"
+    },
+    {
+      "panel": 4,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/9692a0608e235c0a312100d46e99769cec508201/coffee-scenery/new-york-anthora/panels/04_Two_names.png",
+      "sha256": "df1d57c1af2b87d4deba13ae056052f66db51a626a846ed9291d4b31bd2cc378"
+    },
+    {
+      "panel": 5,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/9692a0608e235c0a312100d46e99769cec508201/coffee-scenery/new-york-anthora/panels/05_On_the_sidewalk.png",
+      "sha256": "a5f1c1762698cfe6b901fb8fab672ef2ce3d3a4e18df4e7881d61a0cdc11f442"
+    },
+    {
+      "panel": 6,
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/9692a0608e235c0a312100d46e99769cec508201/coffee-scenery/new-york-anthora/panels/06_Six_words.png",
+      "sha256": "78a1ea514bc336ca4eb6fe42b0f2dbdd7b8bfc4fb88c476a74da0b1135279170"
+    }
+  ],
+  "references": [
+    {
+      "name": "Studio Innate · Instagram · Late Night Session · Vol. 8",
+      "url": "https://www.instagram.com/p/DgpW6kqCCfk/?img_index=6"
+    },
+    {
+      "name": "D&AD · Made Thought · G . F Smith · Black Pencil",
+      "url": "https://www.dandad.org/work/d-ad-awards-archive/g-f-smith"
+    },
+    {
+      "name": "Made Thought · G.F Smith · identity",
+      "url": "https://madethought.com/work/gf-smith/"
+    },
+    {
+      "name": "Mockup World · design library · W041 · packaging and print",
+      "url": "https://www.mockupworld.co/"
+    },
+    {
+      "name": "Associated Press via CBS News · NY Coffee Cup Creator Leslie Buck Dies at 87",
+      "url": "https://www.cbsnews.com/news/ny-coffee-cup-creator-leslie-buck-dies-at-87/"
+    },
+    {
+      "name": "NY Coffee Cup · The story of the New York cup",
+      "url": "https://nycoffeecup.com/pages/the-amazing-story-of-the-worlds-greatest-coffee-cup"
+    },
+    {
+      "name": "The Metropolitan Museum of Art · Terracotta neck-amphora · 41.162.2",
+      "url": "https://www.metmuseum.org/art/collection/search/254169"
+    },
+    {
+      "name": "Estiator · A Seinfeld Legend, Tom’s Restaurant Lives On",
+      "url": "https://www.estiator.com/a-seinfeld-legend-toms-restaurant-lives-on/"
+    }
+  ],
+  "question": "Why does New York’s coffee cup look Greek?",
+  "lesson": "On the cover, a white meander runs around the rim. On 03 it spans the page. The bottom line adds one word per panel until a message on disposable packaging reads like a welcome from the diner.",
+  "limit": "The amphora is a comparison object. The cup photograph has no stated location. No depicted vendor is identified as using it. The naming anecdote is attributed. The Swiss album, Happy Hues and Google Fonts are later comparisons. The proposed tests do not measure audience response.",
+  "categories": {
+    "C": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "evidence": "Documented",
+      "decision": "The cup supplies blue and the taxi supplies yellow. Orange marks the print edge, the cover arc and the offset on the steaming cups.",
+      "benefit": "Blue identifies the cup before the copy explains it.",
+      "test": "Can readers follow the growing greeting in grayscale?",
+      "web": [
+        {
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "L": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Documented",
+      "decision": "A recurring line carries one more word at each turn. The vertical Brooklyn location leaves the customer and cart unobstructed.",
+      "benefit": "A reader can follow the customer at the cart and still find the next word in the same place.",
+      "test": "Does the street label leave the shop and queue legible?",
+      "web": []
+    },
+    "T": {
+      "panels": [
+        1,
+        5,
+        6
+      ],
+      "evidence": "Documented",
+      "decision": "The last word of the cover question switches from a heavy sans serif to a lighter serif. The closing line echoes that change of voice.",
+      "benefit": "The change of type puts the emphasis on “Greek?” as the question to carry into the story.",
+      "test": "At phone size, are the two words of the comparison distinct?",
+      "web": [
+        {
+          "id": "W021",
+          "listing": 21,
+          "relationship": "Comparison"
+        }
+      ]
+    },
+    "R": {
+      "panels": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "evidence": "Documented",
+      "decision": "The Greek key moves from a narrow rim to a full-width strip. Three steaming cups return on the last photograph.",
+      "benefit": "A repeat ties the artifact to the photograph.",
+      "test": "Can readers match the narrow rim to the large pattern?",
+      "web": []
+    },
+    "P": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Documented",
+      "decision": "The street view on 01 gives way to a full-width illustrated border on 03. On 04 the border appears on a photograph of a real cup.",
+      "benefit": "A reader can compare what is visible from a distance with what appears up close.",
+      "test": "At phone size, can you trace the same turn in the white line on 01, 03 and 04?",
+      "web": [
+        {
+          "id": "W041",
+          "listing": 41,
+          "relationship": "Influence",
+          "evidence_url": "https://www.mockupworld.co/"
+        }
+      ]
+    },
+    "D": {
+      "panels": [
+        3,
+        4
+      ],
+      "evidence": "Documented",
+      "decision": "The photograph of the Met’s amphora and the separate cup photograph sit over the words AMPHORA and ANTHORA.",
+      "benefit": "Each word points to one object. The paired labels make the spelling difference easy to locate.",
+      "test": "Cover both labels. Can you identify the two handles on the jar and then on the print?",
+      "web": []
+    },
+    "S": {
+      "panels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "evidence": "Documented",
+      "decision": "One word of the greeting appears per swipe. The last word, YOU, arrives as the diner window comes back into view.",
+      "benefit": "The viewer discovers the same welcome as someone turning a cup in their hand.",
+      "test": "At which frame can the reader guess the final word?",
+      "web": []
+    }
+  },
+  "comparisons": [
+    {
+      "id": "Switzerland · 10 tiny Swiss views",
+      "url": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/9692a0608e235c0a312100d46e99769cec508201/coffee-scenery/swiss-cream-lids/README.md",
+      "category": "S",
+      "panel": 6,
+      "relationship": "Comparison"
+    }
+  ]
+}

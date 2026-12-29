@@ -6,7 +6,19 @@ Find a decision to study, then follow the original link to its selected frame. R
 
 C Color and contrast · L Layout and space · T Typography · R Pattern and rhythm · P Photography and image treatment · D Diagrams and notation · S Sequence and pacing
 
-33 examples · Updated 2026-12-28
+34 examples · Updated 2026-12-29
+
+## [Late Night Session · Vol. 8](https://www.instagram.com/p/DgpW6kqCCfk/?img_index=6)
+
+@studioinnate · Image 6 of 8 · enlarged upper left detail of the first poster · Reviewed 2026-12-29
+
+**Photography and image treatment · Typography**
+
+A small code and barcode on the full sheet fill a frame in the detail. Black ink bridges a gray ground and a grainy orange arc. The broken edges become visible up close. Repeat a printed detail at two distances. Let a small mark carry new information when enlarged.
+
+**Try it**  Can the reader match the close-up with the object and say what the new scale reveals?
+
+Opening poster and selected detail inspected in Safari. Studio Innate credits the Ink Bleed Generator and Lockup Vol. 1–3. New York uses independently drawn graphics and local photos. [Documented case · New York · The Anthora cup](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/posts/new-york-anthora.md)
 
 ## [A house inside a shop · 盒中小屋饮品店](https://www.instagram.com/reel/DhYfj68S4GS/)
 

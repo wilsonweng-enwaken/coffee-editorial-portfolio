@@ -13,6 +13,40 @@
   "meaning": "Each file covers one published design revision. A comparison identifies a way to study the work. An influence requires an explicit source. Tests are proposals.",
   "records": [
     {
+      "id": "new-york-anthora",
+      "series": "Coffee Scenery",
+      "title": "New York · Why does the coffee cup look Greek?",
+      "date": "2026-12-29",
+      "reviewed": "2026-12-29",
+      "revision": 1,
+      "category_version": 1,
+      "case": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/9692a0608e235c0a312100d46e99769cec508201/coffee-scenery/inspiration/posts/new-york-anthora.md",
+      "lesson": "On the cover, a white meander runs around the rim. On 03 it spans the page. The bottom line adds one word per panel until a message on disposable packaging reads like a welcome from the diner.",
+      "data": "2026-12-29-coffee-scenery-new-york-anthora-v1.json",
+      "guide": "2026-12-29-coffee-scenery-new-york-anthora-v1.md",
+      "web": [
+        {
+          "category": "C",
+          "id": "W034",
+          "listing": 34,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "T",
+          "id": "W021",
+          "listing": 21,
+          "relationship": "Comparison"
+        },
+        {
+          "category": "P",
+          "id": "W041",
+          "listing": 41,
+          "relationship": "Influence",
+          "evidence_url": "https://www.mockupworld.co/"
+        }
+      ]
+    },
+    {
       "id": "room-for-coffee-lan-fong-yuen",
       "series": "Room for Coffee",
       "title": "Is this the whole café?",
@@ -592,5 +626,5 @@
       ]
     }
   ],
-  "through": "2026-12-28"
+  "through": "2026-12-29"
 }

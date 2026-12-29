@@ -102,3 +102,9 @@ Look at the [Spanish orders](posts/spain-the-order-is-a-sentence.md) on 02–05.
 ### Find the passage · 28 December 2026
 
 Open [Lan Fong Yuen](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/dd50a42a3b8bc7c5ca3f93303d85fda5b21c352d/stories/lan-fong-yuen/README.md) at 03. Cover the arrow and point to the way in. Compare your choice with route B on 05. The [architectural case](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/dd50a42a3b8bc7c5ca3f93303d85fda5b21c352d/design-library/cases/lan-fong-yuen.md) explains the two destinations. The [seven checks](websites/reviews/2026-12-28-room-for-coffee-lan-fong-yuen-v1.md) show which details the crop needs to keep.
+
+### Choose a graphic lesson before the first layout · 29 December 2026
+
+Start with one thing the reader should notice. Find the exact image in the [reference library](websites/examples/README.md), name the change it suggests and identify the panels that will show the difference. View them at phone size. Record the result and separate any later comparisons from the original source.
+
+Try [Studio Innate’s sixth image](daily/studio-innate-late-night-session-8.md) alongside [New York](posts/new-york-anthora.md). Can you still recognise the rim of the small cup on 01 when its pattern fills 03? The [seven checks](websites/reviews/2026-12-29-coffee-scenery-new-york-anthora-v1.md) explain how that shift in scale works.

@@ -37,6 +37,7 @@ Evaluate whether a design made the story clearer. Record corrections and user fe
 | 2026-11-27 | Each new episode should apply at least one named award-library principle and document its usefulness. | Documented series production guidance; Vietnam starts the explicit source-to-panel sequence. |
 | 2026-12-04 | Real place photographs and footage become the foundation; select them before fixing the story. | Miami photographic revision and user direction. |
 | 2026-12-05 | Grade documentary photos and integrate explanatory diagrams, original illustrations and concise text; target about six frames when the story warrants it. | Hong Kong revision and latest production guidance. |
+| 2026-12-29 | Choose a graphic design lesson before the first layout. Identify the exact source, the frames it changes and the reader benefit. Test the result at phone size. | [New York · compare the rim on 01, 03 and 04](posts/new-york-anthora.md) |
 | 2026-12-14 | Default delivery is a carousel with caption, hashtags and alt text. | A reel requires an explicit request. |
 | 2026-12-05 | Reel and carousel use the same dimensions; distinguish their captions where needed. | Revised Miami and Hong Kong delivery checks. |
 | 2026-12-05 | Build a central online inspiration archive with per-post award, daily-link and application records; keep minimal local essentials and remove verified duplicates. | User archive request; this directory. |

@@ -45,3 +45,5 @@ The last word, YOU, arrives under an open view into the diner. Three steaming cu
 <img src="../../../coffee-scenery/new-york-anthora/panels/06_Six_words.png" width="340" alt="Six words to take away. Through Tom’s Restaurant window a server stands between tables under warm lamps. Above the diners, a red neon sign reads RESTAURANT. The greeting from the cup is complete. WE ARE HAPPY TO SERVE YOU. What everyday object says home to you?">
 
 **Try it**  Hide the captions. Can you match a bend of the white line in 03 to the one around the cup in 01? Ask what becomes easier to see in the enlargement.
+
+[Seven design checks](../websites/reviews/2026-12-29-coffee-scenery-new-york-anthora-v1.md) · [Studio Innate source study](../daily/studio-innate-late-night-session-8.md)

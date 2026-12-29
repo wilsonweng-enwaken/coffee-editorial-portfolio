@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "categories": {
     "C": "Color and contrast",
     "L": "Layout and space",
@@ -721,6 +721,27 @@
       "relationship": "Documented case",
       "study": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/dd50a42a3b8bc7c5ca3f93303d85fda5b21c352d/design-library/cases/lan-fong-yuen.md",
       "study_name": "Lan Fong Yuen · Hong Kong"
+    },
+    {
+      "name": "Late Night Session · Vol. 8",
+      "creator": "@studioinnate",
+      "url": "https://www.instagram.com/p/DgpW6kqCCfk/?img_index=6",
+      "published": "2026-12-07",
+      "reviewed": "2026-12-29",
+      "locator": "Image 6 of 8 · enlarged upper left detail of the first poster",
+      "primary": "P",
+      "secondary": "T",
+      "observation": "A small code and barcode on the full sheet fill a frame in the detail. Black ink bridges a gray ground and a grainy orange arc. The broken edges become visible up close.",
+      "lesson": "Repeat a printed detail at two distances. Let a small mark carry new information when enlarged.",
+      "test": "Can the reader match the close-up with the object and say what the new scale reveals?",
+      "scope": "Opening poster and selected detail inspected in Safari. Studio Innate credits the Ink Bleed Generator and Lockup Vol. 1–3. New York uses independently drawn graphics and local photos.",
+      "application": "new-york-anthora",
+      "source_study": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/daily/studio-innate-late-night-session-8.md",
+      "id": "ig-DgpW6kqCCfk",
+      "format": "Post",
+      "relationship": "Documented case",
+      "study": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/posts/new-york-anthora.md",
+      "study_name": "New York · The Anthora cup"
     }
   ]
 }
