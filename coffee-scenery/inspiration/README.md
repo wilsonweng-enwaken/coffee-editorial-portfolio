@@ -8,7 +8,7 @@ A traceable record of how cultural stories become visual stories: **award preced
 
 ## Every published episode
 
-The table includes all 29 episodes currently archived. Follow a case study for source examples, visual summaries, exact panel decisions and finished images. Early attribution gaps remain explicit. Publication here means archived on GitHub; it does not assert that an Instagram post is live.
+The table includes all 30 episodes currently archived. Follow a case study for source examples, visual summaries, exact panel decisions and finished images. Early attribution gaps remain explicit. Publication here means archived on GitHub; it does not assert that an Instagram post is live.
 
 | Episode / case study | 1 · Award winner | 2 · Daily reference | 3 · Application |
 |---|---|---|---|
@@ -41,6 +41,7 @@ The table includes all 29 episodes currently archived. Follow a case study for s
 | [Finland · A century of campfire coffee](posts/finland-campfire-coffee.md) | [Peter Zumthor · 2009 · Therme Vals](awards/P2009.md) | [@willtoulan · Mountain / Refuge, image 7](daily/will-toulan-mountain-refuge.md) | A dotted line leads to a kettle. A wide view and a close view hold the date in place across a century. |
 | [Spain · The order is a sentence](posts/spain-the-order-is-a-sentence.md) | [Mark Porter and The Guardian design team · 2006](awards/D2006.md) | [@uiux.build via @uxintace · image 11](daily/uiux-build-100-websites.md) | A fixed heading makes four orders easy to compare. The final heading names time at the table. |
 | [Switzerland · 10 tiny Swiss views](posts/swiss-cream-lids.md) | [Family Type and Twomuch Studio · 2020 · Universal Sans](awards/D2020B.md) | [@cotypefoundry · RM Neue, image 7](daily/cotype-rm-neue.md) | A landscape sits inside the zero. The names under the one let readers find the missing view. |
+| [New York · Why does New York’s coffee cup look Greek?](posts/new-york-anthora.md) | [Ben Parker and Made Thought · 2015](awards/D2015B.md) | [Studio Innate · image 6](daily/studio-innate-late-night-session-8.md) | A small border fills the page. A six-word greeting supplies the pace. |
 
 ## Three paths into the archive
 

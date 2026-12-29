@@ -493,6 +493,23 @@
           40.416625
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "id": "new-york",
+      "properties": {
+        "title": "Tom’s Restaurant, Manhattan, New York City",
+        "description": "Opening photograph at Broadway and West 112th Street. The story also visits Brooklyn. https://commons.wikimedia.org/?curid=24267895<br><br><a href=\"https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/new-york-anthora/README.md\" target=\"_blank\" rel=\"noopener\">Why does New York’s coffee cup look Greek?</a>",
+        "marker-color": "#9e472d",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.965582,
+          40.805486
+        ]
+      }
     }
   ]
 }

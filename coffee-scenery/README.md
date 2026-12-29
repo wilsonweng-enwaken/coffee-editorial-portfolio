@@ -11,12 +11,12 @@ Visual stories about coffee, people and place.
 
 Zoom into a region or country and select a label to read the story.
 
-[Lightweight map (SVG)](https://raw.githubusercontent.com/wilsonweng-enwaken/coffee-editorial-portfolio/main/coffee-scenery/story-map.svg) · [CDN copy](https://cdn.jsdelivr.net/gh/wilsonweng-enwaken/coffee-editorial-portfolio@main/coffee-scenery/story-map.svg)
+[Interactive map (SVG)](https://cdn.jsdelivr.net/gh/wilsonweng-enwaken/coffee-editorial-portfolio@main/coffee-scenery/story-map.svg) · [Raw SVG](https://raw.githubusercontent.com/wilsonweng-enwaken/coffee-editorial-portfolio/main/coffee-scenery/story-map.svg)
 
 <details>
 <summary>Preview the world map</summary>
 
-[![Coffee Scenery locations around the world. Open the lightweight map.](story-map.svg)](https://raw.githubusercontent.com/wilsonweng-enwaken/coffee-editorial-portfolio/main/coffee-scenery/story-map.svg)
+[![Coffee Scenery locations around the world. Open the lightweight map.](story-map.svg)](https://cdn.jsdelivr.net/gh/wilsonweng-enwaken/coffee-editorial-portfolio@main/coffee-scenery/story-map.svg)
 
 </details>
 <!-- coffee-scenery-map:end -->
@@ -61,3 +61,4 @@ Zoom into a region or country and select a label to read the story.
 - [Spain · The order is a sentence](spain-the-order-is-a-sentence/README.md) — 6 frames · [design study](inspiration/posts/spain-the-order-is-a-sentence.md)
 
 - [Switzerland · 10 tiny Swiss views](swiss-cream-lids/README.md) — 6 frames · [design study](inspiration/posts/swiss-cream-lids.md)
+- [New York · Why does New York’s coffee cup look Greek?](new-york-anthora/README.md) — 6 frames · [design study](inspiration/posts/new-york-anthora.md)

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "repository": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio",
   "website_library": {
     "guide": "websites/README.md",
@@ -2182,6 +2182,92 @@
         "coffee-scenery/swiss-cream-lids/panels/06_The_eleventh_lid.png"
       ],
       "case_study": "coffee-scenery/inspiration/posts/swiss-cream-lids.md"
+    },
+    {
+      "studio_available": false,
+      "id": "new-york-anthora",
+      "repo": "new-york-anthora",
+      "title": "Why does New York’s coffee cup look Greek?",
+      "place": "New York City, USA",
+      "date": "2026-12-29",
+      "awards": [
+        "D2015B"
+      ],
+      "refs": [
+        "D2015B-01",
+        "D2015B-06",
+        "D2015B-07",
+        "D2015B-08"
+      ],
+      "daily": [
+        "studio-innate-late-night-session-8"
+      ],
+      "summary": "A border, a two-handled jar and a six-word greeting travel from a diner to a street cart.",
+      "provenance": "The 29 December study credits Studio Innate, Ben Parker and Made Thought, and Mockup World (W041).",
+      "applications": [
+        [
+          "1",
+          "Why does New York’s coffee cup look Greek?",
+          "A drawn cup tilts over the taxi outside Tom’s Restaurant. Its white border is barely a finger wide.",
+          "The reader can spot the clue before hearing the history.",
+          "The illustration was added to the street photograph."
+        ],
+        [
+          "2",
+          "At the counter",
+          "Inside the diner, the blue ceiling lights echo the blue headline field. The location sits below the counter.",
+          "The sales pitch has a customer and a setting.",
+          "The 2024 interior illustrates the setting of an earlier story."
+        ],
+        [
+          "3",
+          "A flag to go",
+          "The border stretches across the page above and below three gold cups.",
+          "A pattern glimpsed on a curved object can now be followed from end to end.",
+          "The strip is an illustrated detail."
+        ],
+        [
+          "4",
+          "Amphora / Anthora",
+          "The handles of the Met’s amphora sit beside the printed vessel. Each name sits directly below its picture.",
+          "Readers can compare both the handles and the spelling.",
+          "The vase illustrates a type. The naming story comes from a published account."
+        ],
+        [
+          "5",
+          "Sidewalk service",
+          "The location turns along the right edge, clear of the customer at a Brooklyn cart.",
+          "The path from a diner to a morning commute becomes visible.",
+          "The photograph gives no evidence of this cart’s cup supplier."
+        ],
+        [
+          "6",
+          "Six words to take away",
+          "The last word, YOU, arrives under an open view into the diner. Three steaming cups return above it.",
+          "The marks seen on the package become a greeting addressed to the reader.",
+          "The sentence belongs to the classic cup. Variants exist."
+        ]
+      ],
+      "examples": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "frame_count": 6,
+      "provenance_status": "documented",
+      "media": "Six credited photographs, original illustrations and a two-image comparison on 04.",
+      "panels": [
+        "coffee-scenery/new-york-anthora/panels/01_Why_Greek.png",
+        "coffee-scenery/new-york-anthora/panels/02_The_counter.png",
+        "coffee-scenery/new-york-anthora/panels/03_The_paper_cup.png",
+        "coffee-scenery/new-york-anthora/panels/04_Two_names.png",
+        "coffee-scenery/new-york-anthora/panels/05_On_the_sidewalk.png",
+        "coffee-scenery/new-york-anthora/panels/06_Six_words.png"
+      ],
+      "case_study": "coffee-scenery/inspiration/posts/new-york-anthora.md"
     }
   ],
   "daily_references": [
@@ -2915,6 +3001,32 @@
       ],
       "applications": [
         "spain-the-order-is-a-sentence"
+      ],
+      "secondary": []
+    },
+    {
+      "id": "studio-innate-late-night-session-8",
+      "title": "Late Night Session · Vol. 8",
+      "reviewed": "2026-12-29",
+      "creator": "@studioinnate",
+      "url": "https://www.instagram.com/p/DgpW6kqCCfk/?img_index=6",
+      "observed": [
+        "A small code and barcode on the full sheet fill a frame in the detail. Black ink bridges a gray ground and a grainy orange arc. The broken edges become visible up close."
+      ],
+      "lesson": "Repeat a printed detail at two distances. Let a small mark carry new information when enlarged.",
+      "limit": "The production study examined images 1 and 6 of 8. The grain and the illustrations in New York were made independently.",
+      "examples": [
+        {
+          "label": "Opening poster",
+          "url": "https://www.instagram.com/p/DgpW6kqCCfk/?img_index=1"
+        },
+        {
+          "label": "Selected detail · 6 of 8",
+          "url": "https://www.instagram.com/p/DgpW6kqCCfk/?img_index=6"
+        }
+      ],
+      "applications": [
+        "new-york-anthora"
       ],
       "secondary": []
     }

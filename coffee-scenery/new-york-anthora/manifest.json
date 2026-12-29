@@ -1,0 +1,83 @@
+{
+  "id": "new-york-anthora",
+  "title": "New York · Why does the coffee cup look Greek?",
+  "date": "2026-12-29",
+  "revision": 1,
+  "format": "Carousel",
+  "frame_count": 6,
+  "panels": [
+    {
+      "path": "coffee-scenery/new-york-anthora/panels/01_Why_Greek.png",
+      "size": 2354834,
+      "sha": "3c7e877ff73e5f2c67d702c67163c7c2d7fb23f6",
+      "sha256": "527e97459b9e74f9bb05075efe1508797a086b0cd813afc2b08b9e2bf49136e1",
+      "printed_index": 1,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "Why does New York’s coffee cup look Greek?"
+    },
+    {
+      "path": "coffee-scenery/new-york-anthora/panels/02_The_counter.png",
+      "size": 2719552,
+      "sha": "0f91765ba2d9ca9db6cfd880513334707fb6e134",
+      "sha256": "7abfe3037347398879866a5282942b5cdebad6944befeeedac751d5458da6e82",
+      "printed_index": 2,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "At the counter"
+    },
+    {
+      "path": "coffee-scenery/new-york-anthora/panels/03_The_paper_cup.png",
+      "size": 2097061,
+      "sha": "bb60f5594ac5358f7807380286cbf8a20511ed9f",
+      "sha256": "272fbf1caed825c7a2c0a52b8f4bdaebdbb6d11b16c87588fe859ed4bb82e511",
+      "printed_index": 3,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "A flag to go"
+    },
+    {
+      "path": "coffee-scenery/new-york-anthora/panels/04_Two_names.png",
+      "size": 2708588,
+      "sha": "5aaf5b70d31c0c8b9e51e96d9bedf59e478b71b5",
+      "sha256": "df1d57c1af2b87d4deba13ae056052f66db51a626a846ed9291d4b31bd2cc378",
+      "printed_index": 4,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "Amphora / Anthora"
+    },
+    {
+      "path": "coffee-scenery/new-york-anthora/panels/05_On_the_sidewalk.png",
+      "size": 3052086,
+      "sha": "dfe19a6d24cc080269c8e0ef428f5a64e475661a",
+      "sha256": "a5f1c1762698cfe6b901fb8fab672ef2ce3d3a4e18df4e7881d61a0cdc11f442",
+      "printed_index": 5,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "Sidewalk service"
+    },
+    {
+      "path": "coffee-scenery/new-york-anthora/panels/06_Six_words.png",
+      "size": 2796112,
+      "sha": "e14f0b9f91dd9bb895a3d901727787c9b43a9f7c",
+      "sha256": "78a1ea514bc336ca4eb6fe42b0f2dbdd7b8bfc4fb88c476a74da0b1135279170",
+      "printed_index": 6,
+      "printed_total": 6,
+      "width": 1080,
+      "height": 1350,
+      "title": "Six words to take away"
+    }
+  ],
+  "credits": [
+    "rights-and-credits.md",
+    "photo-credits.json"
+  ],
+  "caption": "caption.txt",
+  "alt_text": "alt-text.txt",
+  "sources": "design-notes.md"
+}

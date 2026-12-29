@@ -45,6 +45,7 @@ Visual stories about the rituals, places, and people around a cup of coffee. Eac
 | Finland · Muonio | [A century of campfire coffee](coffee-scenery/finland-campfire-coffee/README.md) |
 | Spain · Madrid | [The order is a sentence](coffee-scenery/spain-the-order-is-a-sentence/README.md) |
 | Switzerland · St. Margrethen | [10 tiny Swiss views](coffee-scenery/swiss-cream-lids/README.md) |
+| New York City | [Why does New York’s coffee cup look Greek?](coffee-scenery/new-york-anthora/README.md) |
 
 ## Room for Coffee
 

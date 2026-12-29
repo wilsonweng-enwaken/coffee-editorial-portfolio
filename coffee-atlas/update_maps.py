@@ -80,7 +80,7 @@ def label_boxes(locations, points):
         preferred.update({
             "new-orleans": (248, 230, True), "richmond-virginia": (277, 256, True),
             "little-havana": (289, 280, True), "xochimilco-cuemanco": (251, 305, True),
-            "room-paley-park": (310, 159, True), "costa-rica": (264, 334, True),
+            "new-york": (366, 220, False), "room-paley-park": (271, 206, True), "costa-rica": (264, 334, True),
             "boquete": (324, 361, True), "calarca": (364, 358, False),
             "room-indian-coffee-house": (772, 387, True), "hamburg": (543, 154, True),
             "room-a-brasileira": (523, 282, True), "naples": (565, 312, True),
@@ -98,6 +98,8 @@ def label_boxes(locations, points):
         label = location.get("label") or location["place"]
         if len(label) > 30 and "," in label:
             label = label.split(",", 1)[0]
+        if preferred and location["id"] == "new-york":
+            label = "Anthora · New York"
         label_width = max(48, 16 + len(label) * 7.7)
         if preferred and location["id"] == "room-caffe-florian":
             label_width = 178
@@ -194,9 +196,9 @@ def draw_map(title, locations, stories, base):
         if mapped != set(stories[category]):
             raise ValueError(f"Missing or unknown map stories for {category}")
     points = [base.project(*pin["coordinates"]) for pin in locations]
-    # The two stories in each of Lisbon and Hong Kong share a pixel at world scale. Keep the endpoints separately clickable.
+    # The two stories in each of Lisbon, New York and Hong Kong share a pixel at world scale. Keep the endpoints separately clickable.
     if combined:
-        points = [(x - 6.5 if pin["id"] == "lisbon-kiosks" else x + 6.5 if pin["id"] == "room-a-brasileira" else x,
+        points = [(x - 6.5 if pin["id"] in ("lisbon-kiosks", "room-paley-park") else x + 6.5 if pin["id"] in ("room-a-brasileira", "new-york") else x,
                    y + (6.5 if pin["id"] == "room-lan-fong-yuen" else -6.5 if pin["id"] == "hong-kong" else 0))
                   for pin, (x, y) in zip(locations, points)]
     boxes = label_boxes(locations, points)
@@ -204,7 +206,7 @@ def draw_map(title, locations, stories, base):
     height = 566 + sum(39 + 28 * len(pin["stories"]) for pin in shared)
     subtitle = "Select a marker or label to open its story. Broad locations use representative positions."
     if combined:
-        subtitle += ' Paired markers in Lisbon and Hong Kong are offset for clarity.'
+        subtitle += ' Nearby markers are offset in Lisbon, New York and Hong Kong.'
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="{height}" viewBox="0 0 1120 {height}" role="group" aria-labelledby="map-title map-desc">',
         f'<title id="map-title">{html.escape(title)}</title>',
@@ -287,6 +289,9 @@ def story_index(stories, category, web_atlas, relative=False):
         href = entry["gallery"] if relative else entry["url"]
         title = f"{entry['episode']} · {entry['title']}" if category == ROOM else entry["title"]
         slug = ("room-" if category == ROOM else "") + entry["id"]
+        if entry.get("studio_available", True) is False:
+            rows.append(f"- **{entry['place']}** · [{title}]({href})")
+            continue
         rows.append(f"- **{entry['place']}** · [{title}]({web_atlas}stories/{slug}/) · [GitHub]({href})")
     return "\n".join(rows)
 
@@ -321,9 +326,9 @@ def main():
             "Zoom into a region or country and select a label to read the story. "
             "Regional stories use representative locations.\n\n"
             "[Coffee Scenery stories](#coffee-scenery) · [Room for Coffee stories](#room-for-coffee) · "
-            f"[Lightweight map (SVG)]({DIRECT_ATLAS_MAP}) · [CDN copy]({ATLAS_MAP})\n\n"
+            f"[Interactive map (SVG)]({ATLAS_MAP}) · [Raw SVG]({DIRECT_ATLAS_MAP})\n\n"
             "<details>\n<summary>Preview the world map</summary>\n\n"
-            f"[![Coffee Scenery and Room for Coffee locations. Open the lightweight map.](story-map.svg)]({DIRECT_ATLAS_MAP})\n\n"
+            f"[![Coffee Scenery and Room for Coffee locations. Open the lightweight map.](story-map.svg)]({ATLAS_MAP})\n\n"
             "Green circles mark Coffee Scenery and terracotta squares mark Room for Coffee.\n\n</details>\n\n"
             f"## Coffee Scenery\n\n[Series archive](../coffee-scenery/README.md)\n\n{story_index(stories, SCENERY, web)}\n\n"
             f"## Room for Coffee\n\n[Series archive]({ROOM_URL})\n\n{story_index(stories, ROOM, web)}\n"

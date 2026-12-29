@@ -10,12 +10,12 @@ Explore [art locations](https://enwaken-studio.wilson9272.chatgpt.site/?series=a
 
 Zoom into a region or country and select a label to read the story. Regional stories use representative locations.
 
-[Coffee Scenery stories](#coffee-scenery) · [Room for Coffee stories](#room-for-coffee) · [Lightweight map (SVG)](https://raw.githubusercontent.com/wilsonweng-enwaken/coffee-editorial-portfolio/main/coffee-atlas/story-map.svg) · [CDN copy](https://cdn.jsdelivr.net/gh/wilsonweng-enwaken/coffee-editorial-portfolio@main/coffee-atlas/story-map.svg)
+[Coffee Scenery stories](#coffee-scenery) · [Room for Coffee stories](#room-for-coffee) · [Interactive map (SVG)](https://cdn.jsdelivr.net/gh/wilsonweng-enwaken/coffee-editorial-portfolio@main/coffee-atlas/story-map.svg) · [Raw SVG](https://raw.githubusercontent.com/wilsonweng-enwaken/coffee-editorial-portfolio/main/coffee-atlas/story-map.svg)
 
 <details>
 <summary>Preview the world map</summary>
 
-[![Coffee Scenery and Room for Coffee locations. Open the lightweight map.](story-map.svg)](https://raw.githubusercontent.com/wilsonweng-enwaken/coffee-editorial-portfolio/main/coffee-atlas/story-map.svg)
+[![Coffee Scenery and Room for Coffee locations. Open the lightweight map.](story-map.svg)](https://cdn.jsdelivr.net/gh/wilsonweng-enwaken/coffee-editorial-portfolio@main/coffee-atlas/story-map.svg)
 
 Green circles mark Coffee Scenery and terracotta squares mark Room for Coffee.
 
@@ -54,6 +54,7 @@ Green circles mark Coffee Scenery and terracotta squares mark Room for Coffee.
 - **Muonio, Finland** · [A century of campfire coffee](https://enwaken-studio.wilson9272.chatgpt.site/stories/finland-campfire-coffee/) · [GitHub](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/finland-campfire-coffee/README.md)
 - **Spain** · [The order is a sentence](https://enwaken-studio.wilson9272.chatgpt.site/stories/spain-the-order-is-a-sentence/) · [GitHub](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/spain-the-order-is-a-sentence/README.md)
 - **St. Margrethen, Switzerland** · [10 tiny Swiss views](https://enwaken-studio.wilson9272.chatgpt.site/stories/swiss-cream-lids/) · [GitHub](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/swiss-cream-lids/README.md)
+- **New York City, USA** · [Why does New York’s coffee cup look Greek?](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/new-york-anthora/README.md)
 
 ## Room for Coffee
 

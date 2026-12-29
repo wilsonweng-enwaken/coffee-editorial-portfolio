@@ -1,0 +1,134 @@
+[
+  {
+    "title": "Toms Restaurant (6338859758).jpg",
+    "creator": "InSapphoWeTrust",
+    "source": "https://commons.wikimedia.org/wiki/File:Toms_Restaurant_(6338859758).jpg",
+    "short_source": "https://commons.wikimedia.org/?curid=24267895",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Toms_Restaurant_%286338859758%29.jpg",
+    "license": "CC BY-SA 2.0",
+    "date": "2011-10-30",
+    "notes": "A taxi passes the neon sign. The blue paper cup on this cover is an editorial drawing.",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "location": "Tom’s Restaurant, Morningside Heights, Manhattan, New York City",
+    "frames": "01",
+    "treatment": "Wide crop with stronger neon and a shaded top. Added a drawn cup above the photograph, print grain and type.",
+    "reviewed": "2026-12-29",
+    "sha256": "0317f2620c6efd3af6b3581fa4a3edaba69b1e695461b9bd4b0b08851f5fa85e",
+    "dimensions": [
+      1600,
+      1063
+    ],
+    "panel": 1,
+    "panel_path": "panels/01_Why_Greek.png"
+  },
+  {
+    "title": "Inside Tom's Restaurant 2880 Broadway NYC.jpg",
+    "creator": "DocteurCosmos",
+    "source": "https://commons.wikimedia.org/wiki/File:Inside_Tom%27s_Restaurant_2880_Broadway_NYC.jpg",
+    "short_source": "https://commons.wikimedia.org/?curid=154724492",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Inside_Tom%27s_Restaurant_2880_Broadway_NYC.jpg",
+    "license": "CC BY 4.0",
+    "date": "2024-10-31",
+    "notes": "Inside the Broadway diner. People in the original photograph have softened faces. This is a contemporary view.",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "location": "Tom’s Restaurant, Morningside Heights, Manhattan, New York City",
+    "frames": "02",
+    "treatment": "Kept the booths and blue ceiling strip. Lowered saturation, lifted the midtones and added a location line and grain.",
+    "reviewed": "2026-12-29",
+    "sha256": "f0644f4865065b8a26ba2ffb9795a8a98462e560ffde99240ee9488ccd908d28",
+    "dimensions": [
+      2048,
+      1536
+    ],
+    "panel": 2,
+    "panel_path": "panels/02_The_counter.png"
+  },
+  {
+    "title": "Terracotta neck-amphora (jar) · 41.162.2",
+    "creator": "The Metropolitan Museum of Art",
+    "date": "c. 510–500 BCE · object",
+    "source": "https://www.metmuseum.org/art/collection/search/254169",
+    "short_source": "https://www.metmuseum.org/art/collection/search/254169",
+    "original_url": "https://images.metmuseum.org/CRDImages/gr/original/DP114427.jpg",
+    "location": "Greek, Attic · The Met, New York",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "notes": "Rogers Fund, 1941. Exposure date unknown. Example of the vessel type, with no direct link to Buck’s drawing.",
+    "frames": "04",
+    "treatment": "Cropped to show both handles. Added a slight warm tone and fine grain. Set beside a separate photograph of the paper cup.",
+    "reviewed": "2026-12-29",
+    "sha256": "029735d96114d2501db5ae4537bc1724eb2ad6dea597fe999fa1ac55eeaee2ad",
+    "dimensions": [
+      4000,
+      4000
+    ],
+    "panel": 4,
+    "panel_path": "panels/04_Two_names.png"
+  },
+  {
+    "title": "We are happy to serve you",
+    "creator": "banjo d",
+    "source": "https://www.flickr.com/photos/dblue/161423448/",
+    "short_source": "https://www.flickr.com/photos/dblue/161423448",
+    "original_url": "https://live.staticflickr.com/19/161423448_37d63e8d1a_b.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "location": "Location unstated on Flickr",
+    "date": "2006-06-05",
+    "notes": "Blue cup with amphora, two gold bands of type beside it and a second cup behind. The greeting and three cups match the classic design. Manufacturer unverified.",
+    "sha256": "20cd356a556fc6c1c52a84f8a6a307dbf91749718575f92dcf474bf8b37865c9",
+    "dimensions": [
+      1024,
+      786
+    ],
+    "frames": "04",
+    "treatment": "Tight vertical crop on the foreground cup. Lifted the blue and added grain. The photographer does not identify the location.",
+    "reviewed": "2026-12-29",
+    "panel": 4,
+    "panel_path": "panels/04_Two_names.png"
+  },
+  {
+    "title": "Breakfast cart - Williamsburg (49399941183).jpg",
+    "creator": "Mig Gilbert from Brighton",
+    "source": "https://commons.wikimedia.org/wiki/File:Breakfast_cart_-_Williamsburg_(49399941183).jpg",
+    "short_source": "https://commons.wikimedia.org/?curid=111019833",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Breakfast_cart_-_Williamsburg_%2849399941183%29.jpg",
+    "license": "CC BY-SA 2.0",
+    "date": "2020-01-10",
+    "notes": "A red street breakfast cart shows a steaming cup graphic beside a person in a black jacket. No specific paper cup is identifiable.",
+    "location": "Williamsburg, Brooklyn, New York City, USA",
+    "sha256": "3a2d8a29919f0b844900e62605f1e646a258b4e911c0f9da6868a56a0d47b135",
+    "dimensions": [
+      3829,
+      5812
+    ],
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "frames": "05",
+    "treatment": "Retained the customer and the cart. A darker top and bottom give the street lettering contrast. Added type and grain.",
+    "reviewed": "2026-12-29",
+    "panel": 5,
+    "panel_path": "panels/05_On_the_sidewalk.png"
+  },
+  {
+    "title": "Tom's Restaurant, NYC.jpg",
+    "creator": "Rick Dikeman",
+    "source": "https://commons.wikimedia.org/wiki/File:Tom%27s_Restaurant,_NYC.jpg",
+    "short_source": "https://commons.wikimedia.org/?curid=524749",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Tom%27s_Restaurant%2C_NYC.jpg",
+    "license": "CC BY-SA 3.0",
+    "date": "2000",
+    "notes": "The restaurant window in 2000. This use follows the CC BY-SA 3.0 option on the file page.",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "location": "Tom’s Restaurant, Morningside Heights, Manhattan, New York City",
+    "frames": "06",
+    "treatment": "Tightened the crop to the lit window and sign. Increased the red glow, added print texture and three steaming cups.",
+    "reviewed": "2026-12-29",
+    "sha256": "b9406ff2a8c59e79db6887af6c75fbbed55ba05fd9a01f447b46873b12303de5",
+    "dimensions": [
+      3419,
+      2207
+    ],
+    "panel": 6,
+    "panel_path": "panels/06_Six_words.png"
+  }
+]

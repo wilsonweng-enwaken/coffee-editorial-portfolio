@@ -29,6 +29,7 @@ END = "<!-- coffee-scenery-map:end -->"
 
 # Keep labels clear of neighboring pins at a world-map scale.
 LABEL_OFFSETS = {
+    "new-york": (-21, -45),
     "madrid": (-15, 20),
     "st-margrethen": (-29, -22),
     "united-arab-emirates": (14, 8),
@@ -224,12 +225,12 @@ def main():
 
 Zoom into a region or country and select a label to read the story.
 
-[Lightweight map (SVG)]({DIRECT_MAP_URL}) · [CDN copy]({MAP_URL})
+[Interactive map (SVG)]({MAP_URL}) · [Raw SVG]({DIRECT_MAP_URL})
 
 <details>
 <summary>Preview the world map</summary>
 
-[![Coffee Scenery locations around the world. Open the lightweight map.](story-map.svg)]({DIRECT_MAP_URL})
+[![Coffee Scenery locations around the world. Open the lightweight map.](story-map.svg)]({MAP_URL})
 
 </details>
 {END}"""
