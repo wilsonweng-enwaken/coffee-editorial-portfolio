@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "repository": "https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio",
   "website_library": {
     "guide": "websites/README.md",
@@ -15,7 +15,11 @@
     "category_version": 1,
     "reviewed": "2026-12-29",
     "review_count": 18,
-    "inspiration_examples": 34
+    "inspiration_examples": 34,
+    "room_rotation_guide": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/design-library/spatial/rotation.md",
+    "room_rotation_data": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/design-library/spatial/rotation.json",
+    "room_portfolio_guide": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/design-library/spatial/precedents.md",
+    "room_portfolio_data": "https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/design-library/spatial/precedents.json"
   },
   "records": [
     {

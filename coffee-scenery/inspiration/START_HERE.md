@@ -49,6 +49,14 @@ python3 coffee-scenery/inspiration/tools/fetch_asset.py \
 
 ## Classify references across media
 
+### Choose a precedent for Room for Coffee
+
+Start with the [laureate rotation](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/design-library/spatial/rotation.md). Work back from the newest unused profile. Check the [rotation data](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/design-library/spatial/rotation.json) for completed credits in `used`. A proposed episode number reserves a place in the sequence. Only a completed case establishes use.
+
+Match its profile ID to the [portfolio records](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/design-library/spatial/precedents.json). Choose an exact view and describe one thing a person could experience there. Then find a coffee space that makes that effect visible. Check who designed each place. Select a separate graphic lesson and test its effect at phone size.
+
+For an example of a later comparison, start at [P1979-02](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/design-library/spatial/precedents.md#p1979-02) and [compare the two ways of showing direction](websites/README.md#chair-direction). Record that connection separately from the influences credited to the original episode.
+
 Use the [seven design categories](websites/README.md#seven-ways-into-the-archive) for older and new examples. Keep each source’s own group, date, exact location and credit. Classify the decision being made. Separate a proposed test or comparison from a documented influence. The [website index](websites/catalog.json) uses the same categories as the episode studies. Retain the website library pointer when extending the main catalog.
 
 ### Start from a shared example

@@ -324,3 +324,15 @@ Category version 1 retained. The [seven checks](reviews/2026-12-28-room-for-coff
 **Sequence**  Hide the last frame and ask a reader to finish the greeting. Compare with [the Swiss album](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/swiss-cream-lids/README.md). The album sends you back to the cover to find a missing picture. The cup makes you look ahead for a missing word.
 
 Category version 1 retained. The [selected detail by Studio Innate](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/daily/studio-innate-late-night-session-8.md), Made Thought’s G . F Smith project and Mockup World (W041) informed the design. The [review](https://github.com/wilsonweng-enwaken/coffee-editorial-portfolio/blob/main/coffee-scenery/inspiration/websites/reviews/2026-12-29-coffee-scenery-new-york-anthora-v1.md) separates those sources from later comparisons.
+
+<a name="chair-direction"></a>
+
+## 30 December 2026 · Which way does the chair face?
+
+**Photography and notation**  In [Richard Payne’s photograph of Philip Johnson’s Glass House](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/design-library/spatial/precedents.md#p1979-02), two dark chair backs face a low glass table. Try tracing the front edge of each seat. Can the chair backs tell you where a guest would look?
+
+Compare [Paris, panel 03](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/les-deux-magots/panels/03_Side_by_side.png). The two guests sit side by side and turn their heads towards each other. In [panel 04](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/stories/les-deux-magots/panels/04_Turn_the_chairs.png), solid arrows show how the chairs face. A dotted curve shows a possible glance. The street stays along the top of both plans so readers can see what changed.
+
+**Try it**  Cover the key on 04. Ask someone to point to the street and then follow the glance. If the two directions blur together, label them directly. As with [Dimensions, W099](https://www.dimensions.com/), check what the source allows you to measure. These views support a comparison of orientation. They give no reliable aisle width.
+
+This is a later comparison for the [Paris review](reviews/2026-12-19-room-for-coffee-les-deux-magots-v1.md). The Glass House photograph and W099 are teaching examples here. The original case retains its recorded influences.

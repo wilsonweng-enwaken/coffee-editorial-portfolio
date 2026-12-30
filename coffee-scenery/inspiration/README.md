@@ -6,6 +6,8 @@ A traceable record of how cultural stories become visual stories: **award preced
 
 [Website library · 100 listings](websites/README.md) · [Seven design questions](websites/README.md#seven-ways-into-the-archive) · [Website data](websites/catalog.json)
 
+For architecture, browse [Pritzker portfolios from 1979](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/design-library/spatial/precedents.md) or [choose the next Room for Coffee study](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/design-library/spatial/rotation.md). The [award guide](awards/README.md) explains which references the two collections share.
+
 ## Every published episode
 
 The table includes all 30 episodes currently archived. Follow a case study for source examples, visual summaries, exact panel decisions and finished images. Early attribution gaps remain explicit. Publication here means archived on GitHub; it does not assert that an Instagram post is live.

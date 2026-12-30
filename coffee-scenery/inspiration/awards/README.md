@@ -6,6 +6,10 @@ Research and visual review dates are recorded per reference (primarily November 
 
 [Archive](../README.md) · [Machine-readable profiles](profiles.json) · [Reference records](references.jsonl)
 
+## Looking for an earlier Pritzker laureate?
+
+The [Room for Coffee portfolios](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/design-library/spatial/precedents.md) go back to 1979. They share the 600 Pritzker views from 1997–2026 with this collection and add 169 earlier views. The [rotation](https://github.com/wilsonweng-enwaken/room-for-coffee/blob/main/design-library/spatial/rotation.md) tracks which profiles have appeared in a finished story and which still need source material. The two collections overlap, so count each view ID once.
+
 | ID | Award / year | Winner or credited winning team | Scope | Examples |
 |---|---|---|---|---|
 | P1997 | Pritzker 1997 | [Sverre Fehn](P1997.md) | Pritzker laureate | 20 |
